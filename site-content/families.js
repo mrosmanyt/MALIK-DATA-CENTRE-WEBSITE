@@ -101,6 +101,20 @@ module.exports = [
     related: ["gemini-pro", "google-ai-ultra", "microsoft-office-365"]
   },
   {
+    slug: "pubg-uc", logo: "pubg.svg", name: "PUBG UC", cat: "entertainment", icon: "fa-solid fa-gamepad",
+    ids: ["pubg-uc-475"], official: "https://www.pubgmobile.com/",
+    extraKeywords: "PUBG UC Pakistan, buy PUBG UC, PUBG UC price in Pakistan, PUBG Mobile UC top up, cheap UC Pakistan, PUBG UC 475",
+    intro: "PUBG Mobile UC (Unknown Cash) for your own account: 475 UC for Rs 1,650, topped up directly into your PUBG account. We only need your PUBG Player ID (your account number) — no login, no password and no other details.",
+    bestFor: ["PUBG Mobile players who want UC for skins, crates and the Royale Pass", "Players who do not want to share their account login with anyone", "Anyone in Pakistan who cannot pay in the in-game store directly"],
+    included: ["475 UC credited to your own PUBG account", "Only your PUBG Player ID needed — never your login or password", "Order confirmed and delivered over WhatsApp", "Pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank, bank transfer or USDT"],
+    faqs: [
+      ["What do you need from me to deliver the UC?", "Only your PUBG Player ID — the account number shown in your PUBG Mobile profile. We never ask for your login, password or any other account access."],
+      ["How much UC do I get and what does it cost?", "475 UC for Rs 1,650. That is the full price you pay us — no extra charges on top."],
+      ["How is the UC delivered?", "Once your payment and Player ID are confirmed on WhatsApp, the UC is topped up directly into your PUBG account and we confirm it with you on WhatsApp."]
+    ],
+    related: ["capcut-pro", "canva-pro", "chatgpt-go"]
+  },
+  {
     slug: "antigravity", logo: "google.svg", name: "Google Antigravity", cat: "ai-coding", icon: "fa-solid fa-rocket",
     ids: ["antigravity-18m", "antigravity-12m"], official: "https://antigravity.google/",
     extraKeywords: "Google Antigravity Pakistan, buy Antigravity, Antigravity price in Pakistan, Antigravity standalone plan",
