@@ -87,6 +87,33 @@ module.exports = [
     related: ["gemini-pro", "higgsfield", "kling-ai"]
   },
   {
+    slug: "google-storage", logo: "google.svg", name: "Google Storage 5TB", cat: "vpn-security", icon: "fa-brands fa-google-drive",
+    ids: ["google-storage-5tb-18m"], official: "https://one.google.com/",
+    extraKeywords: "Google Drive storage Pakistan, buy Google storage, 5TB Google storage price, Google Photos storage, Gmail storage full, Google One storage Pakistan",
+    intro: "A storage-only Google plan: 5TB of Google space for 18 months, with no AI subscription attached. Buy it when your Drive, Gmail or Google Photos is full and all you need is room.",
+    bestFor: ["Photographers and video creators storing large files", "Families backing up photos and videos in Google Photos", "Businesses whose Gmail and Drive have run out of space"],
+    included: ["5TB of Google storage", "18 months of validity in one payment", "Storage shared across Google Drive, Gmail and Google Photos", "No AI plan or bundle required", "Setup help on WhatsApp"],
+    faqs: [
+      ["Is this the same as Gemini Pro or Google AI Pro?", "No. This is storage only: 5TB of Google space for 18 months. It does not add Gemini AI features. If you want Gemini with storage, see our Gemini Pro plans."],
+      ["Where does the 5TB show up?", "Google storage is one pool shared by Drive, Gmail and Google Photos, so the 5TB covers files, email attachments and photo backups together."],
+      ["How long does the plan last?", "18 months from activation, paid once at Rs 4,500. There is no monthly bill from us."]
+    ],
+    related: ["gemini-pro", "google-ai-ultra", "microsoft-office-365"]
+  },
+  {
+    slug: "antigravity", logo: "google.svg", name: "Google Antigravity", cat: "ai-coding", icon: "fa-solid fa-rocket",
+    ids: ["antigravity-18m", "antigravity-12m"], official: "https://antigravity.google/",
+    extraKeywords: "Google Antigravity Pakistan, buy Antigravity, Antigravity price in Pakistan, Antigravity standalone plan",
+    intro: "Google Antigravity on its own, without buying a Google AI Ultra bundle. Pick the 18-month plan or the 1-year plan; both are standalone Antigravity access for clients who only want Antigravity.",
+    bestFor: ["Developers who want Antigravity's agentic coding workspace", "Buyers who only need Antigravity, not the full Ultra bundle", "Builders testing AI agents on real projects"],
+    included: ["Google Antigravity access", "18-month or 1-year plan (see plans above)", "Standalone: no Google AI Ultra bundle required", "Setup help on WhatsApp"],
+    faqs: [
+      ["Is this the same as Google AI Ultra?", "No. Antigravity is also included inside Google AI Ultra, but this listing is Antigravity on its own. Buy it when Antigravity is the only thing you need."],
+      ["Which length should I pick?", "The 18-month plan is Rs 4,300 and works out cheaper per month. The 1-year plan is Rs 3,500 if you want the shorter commitment."]
+    ],
+    related: ["google-ai-ultra", "gemini-pro", "cursor-pro"]
+  },
+  {
     slug: "super-grok", logo: "grok.svg", name: "SuperGrok + X Premium+", cat: "ai-chat", icon: "fa-brands fa-x-twitter",
     ids: ["grok-1m", "grok-bot-premium-1m", "grok-heavy-1m"], official: "https://x.ai/grok",
     intro: "X Premium+ includes SuperGrok, xAI's assistant with real-time X search, plus the blue verification badge and an ad-free X experience. Pick Grok Premium or Grok Bot + Grok Premium for everyday use, or Grok Heavy for xAI's most powerful model and the highest limits.",

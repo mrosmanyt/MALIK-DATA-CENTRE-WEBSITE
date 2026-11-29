@@ -156,6 +156,42 @@ const TOOLS_DATABASE = [
         icon: `<svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Google Gemini"><defs><linearGradient id="mdcGemGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4285F4"/><stop offset=".55" stop-color="#9B72CB"/><stop offset="1" stop-color="#D96570"/></linearGradient></defs><path fill="url(#mdcGemGrad)" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>`
     },
     {
+        id: "google-storage-5tb-18m",
+        name: "Google Storage 5TB",
+        category: "vpn-security",
+        duration: "18 Months Plan",
+        price: 4500,
+        originalPrice: 4500,
+        setup: "Delivered on WhatsApp",
+        desc: "Google storage only: 5TB of Google space for Drive, Gmail and Google Photos for 18 months. For clients who only need storage, not an AI plan.",
+        specs: ["5TB Google Storage", "18 Months Validity", "Drive, Gmail & Google Photos Space", "Setup Help on WhatsApp"],
+        icon: `<svg width="24" height="24" fill="#4285F4" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>`
+    },
+    {
+        id: "antigravity-18m",
+        name: "Google Antigravity",
+        category: "ai-coding",
+        duration: "18 Months Plan",
+        price: 4300,
+        originalPrice: 4300,
+        setup: "Delivered on WhatsApp",
+        desc: "Standalone Google Antigravity plan for 18 months. For clients who only want Antigravity, without buying a Google AI Ultra bundle.",
+        specs: ["Google Antigravity Access", "18 Months Validity", "Standalone Plan, No Ultra Bundle", "Setup Help on WhatsApp"],
+        icon: `<svg width="24" height="24" fill="#4285F4" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>`
+    },
+    {
+        id: "antigravity-12m",
+        name: "Google Antigravity",
+        category: "ai-coding",
+        duration: "12 Months Plan",
+        price: 3500,
+        originalPrice: 3500,
+        setup: "Delivered on WhatsApp",
+        desc: "Standalone Google Antigravity plan for 1 year. For clients who only want Antigravity, without buying a Google AI Ultra bundle.",
+        specs: ["Google Antigravity Access", "12 Months Validity", "Standalone Plan, No Ultra Bundle", "Setup Help on WhatsApp"],
+        icon: `<svg width="24" height="24" fill="#4285F4" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>`
+    },
+    {
         id: "google-veo3-extension-ultra",
         name: "Veo 3 Extension Based Ultra Official Plan",
         category: "ai-chat",
