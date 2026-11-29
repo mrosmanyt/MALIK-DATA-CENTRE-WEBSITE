@@ -1,87 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.malikdatacentre.store/</loc><lastmod>2026-11-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/</loc><lastmod>2026-11-28</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/</loc><lastmod>2026-11-22</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-podcasters-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-muse-ai-tokens-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-token-refill-guide.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-31-billion-tokens-pack.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-tokens-for-developers-and-agencies.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/cheapest-muse-ai-tokens-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-tokens-vs-subscription.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.malikdatacentre.store/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.malikdatacentre.store/design/</loc><lastmod>2026-10-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/chatgpt-go/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/chatgpt-go/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.malikdatacentre.store/tools/chatgpt-plus/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/chatgpt-business/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/gemini-plus/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/gemini-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/google-ai-ultra/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/super-grok/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/vidiq-max/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/chatgpt-business/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/gemini-plus/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/gemini-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/google-ai-ultra/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/google-storage/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/antigravity/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/super-grok/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/vidiq-max/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.malikdatacentre.store/tools/capcut-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/canva-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/adobe-creative-cloud/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/cursor-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/lovable-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/replit-core/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/n8n-starter/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/gumloop-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/warp-build/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/wispr-flow/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/manus-ai/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/gamma-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/notion-business/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/grammarly-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/elevenlabs-creator/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/heygen/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/higgsfield/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/kling-ai/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/cinem-ai/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/picsart-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/youtube-premium/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/amazon-prime-video/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/xbox-gift/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/linkedin-premium/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/udemy/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/edx/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/coursera-plus/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-youtube-premium-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/zoom-pro/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/microsoft-office-365/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/windows-pro-key/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/nordvpn/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/surfshark-vpn/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/hma-vpn/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/claude-api-tokens/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/claude-codex/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/render/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/codex-api/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/muse-ai/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/envato/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/stealthgpt/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/storyblocks/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/academi-cx/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/genspark/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/ideogram/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/artlist/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/quillbot/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/wink/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/dreamface/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/kalakar/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/adobe-express/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/granola/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/framer/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/linear/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/bolt-new/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/resend/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/arize/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/tools/pangram/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.malikdatacentre.store/comparisons/gemini-pro-vs-google-ai-ultra/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/comparisons/cursor-vs-replit-vs-lovable/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/comparisons/elevenlabs-vs-heygen/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/comparisons/nordvpn-vs-surfshark/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/comparisons/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/canva-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/adobe-creative-cloud/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/cursor-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/lovable-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/replit-core/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/n8n-starter/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/gumloop-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/warp-build/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/wispr-flow/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/manus-ai/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/gamma-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/notion-business/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/grammarly-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/elevenlabs-creator/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/heygen/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/higgsfield/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/kling-ai/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/cinem-ai/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/picsart-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/youtube-premium/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/amazon-prime-video/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/xbox-gift/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/linkedin-premium/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/udemy/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/edx/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/coursera-plus/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/zoom-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/microsoft-office-365/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/windows-pro-key/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/nordvpn/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/surfshark-vpn/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/hma-vpn/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/claude-api-tokens/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/claude-codex/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/render/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/codex-api/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/muse-ai/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/envato/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/stealthgpt/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/storyblocks/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/academi-cx/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/genspark/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/ideogram/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/artlist/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/quillbot/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/wink/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/dreamface/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/kalakar/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/adobe-express/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/granola/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/framer/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/linear/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/bolt-new/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/resend/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/arize/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/tools/pangram/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.malikdatacentre.store/comparisons/gemini-pro-vs-google-ai-ultra/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/comparisons/cursor-vs-replit-vs-lovable/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/comparisons/elevenlabs-vs-heygen/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/comparisons/nordvpn-vs-surfshark/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/comparisons/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/refund-policy/</loc><lastmod>2026-10-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.malikdatacentre.store/delivery-policy/</loc><lastmod>2026-10-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.malikdatacentre.store/frequently-asked-questions/</loc><lastmod>2026-10-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -117,10 +111,82 @@
   <url><loc>https://www.malikdatacentre.store/tours/usa-visa-interview-preparation/</loc><lastmod>2026-10-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.malikdatacentre.store/tours/azerbaijan-trc-investment/</loc><lastmod>2026-10-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.malikdatacentre.store/tours/business-registration-pakistan/</loc><lastmod>2026-10-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.malikdatacentre.store/buy-ai-tools-in-pakistan/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.malikdatacentre.store/buy-ai-tools-online/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.malikdatacentre.store/about/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/cursor-pro-vs-bolt-new-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.malikdatacentre.store/buy-ai-tools-in-pakistan/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.malikdatacentre.store/buy-ai-tools-online/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.malikdatacentre.store/about/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/replit-pro-vs-free-is-it-worth-it.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/replit-pro-price-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-replit-pro-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-google-drive-storage-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-antigravity-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/google-drive-storage-price-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/antigravity-price-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/cheapest-muse-ai-tokens-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-muse-ai-tokens-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-31-billion-tokens-pack.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-token-refill-guide.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-tokens-for-developers-and-agencies.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-tokens-vs-subscription.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-architects-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-hr-teams-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-marketers-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-podcasters-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-researchers-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-sales-teams-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/bolt-new-pro-price-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/cursor-pro-vs-bolt-new-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/framer-pro-price-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-adobe-creative-cloud-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-chatgpt-business-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-gemini-plus-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-linkedin-premium-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-notion-business-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-youtube-premium-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-gamma-pro-for-presentations-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-gemini-plus-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-manus-pro-for-research-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-supergrok-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/supergrok-vs-gemini-pro-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-accountants-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-lawyers-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/cursor-pro-vs-lovable-pro-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/cursor-pro-vs-replit-core-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/edx-premium-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/elevenlabs-vs-heygen-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/grammarly-pro-vs-quillbot-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/higgsfield-vs-kling-ai-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-capcut-pro-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-chatgpt-go-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-manus-pro-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-supergrok-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-claude-pro-for-coding-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/manus-pro-vs-genspark-plus-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-tokens-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/n8n-vs-gumloop-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/picsart-pro-vs-canva-pro-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/render-credits-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/udemy-personal-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/warp-build-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-ecommerce-sellers-in-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/canva-pro-vs-adobe-express-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-google-ai-ultra-in-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-gemini-pro-for-study-in-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/supergrok-vs-chatgpt-plus-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-content-writers-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-social-media-managers-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/chatgpt-go-vs-gemini-plus-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/claude-api-vs-codex-api-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/claude-pro-vs-chatgpt-plus-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-gemini-pro-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-capcut-pro-for-reels-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/nordvpn-price-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/storyblocks-price-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/windows-10-11-pro-key-price-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-doctors-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-real-estate-agents-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-video-editors-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/surfshark-vs-hma-vpn-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/xbox-gift-card-price-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/stealthgpt-vs-quillbot.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/stealthgpt-pro-price-in-pakistan.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/pangram-pro-price-in-pakistan.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -129,24 +195,25 @@
   <url><loc>https://www.malikdatacentre.store/blog/cinem-ai-price-in-pakistan.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/buy-resend-pro-online.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/buy-arize-pro-online.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-adobe-creative-cloud-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/best-ai-video-tools-in-pakistan.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-developers-in-pakistan.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/arize-price-in-pakistan.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/resend-price-in-pakistan.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/wink-standard-price-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/surfshark-vpn-price-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/storyblocks-vs-envato.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/hma-vpn-price-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-linkedin-premium-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/gumloop-pro-price-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-notion-business-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/buy-linear-business-online.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/buy-ideogram-plus-online.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/buy-granola-business-online.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-gamma-pro-for-presentations-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-gemini-plus-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/amazon-prime-video-price-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-manus-pro-for-research-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/academi-cx-pro-price-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-teachers-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/chatgpt-business-price-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/google-ai-ultra-vs-gemini-pro-video-creators.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-veo-3-in-google-flow.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/ideogram-price-in-pakistan.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/wispr-flow-pro-price-in-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/n8n-starter-price-in-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/manus-pro-price-in-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -158,11 +225,10 @@
   <url><loc>https://www.malikdatacentre.store/blog/buy-bolt-new-pro-online.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/artlist-pro-price-in-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/gemini-plus-price-in-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/supergrok-vs-gemini-pro-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/claude-pro-price-in-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/chatgpt-plus-vs-chatgpt-go-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/chatgpt-plus-vs-chatgpt-go-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/vidiq-price-in-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-chatgpt-plus-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-chatgpt-plus-in-pakistan.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/zoom-pro-price-in-pakistan.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/picsart-pro-price-in-pakistan.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/microsoft-365-price-in-pakistan.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -173,6 +239,7 @@
   <url><loc>https://www.malikdatacentre.store/blog/buy-udemy-personal-plan-online.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/buy-muse-ai-tokens-online.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-small-shops-in-pakistan.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/chatgpt-plus-price-in-pakistan.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/where-to-buy-ai-tools-online-2026.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/super-grok-price-in-pakistan.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/replit-core-price-in-pakistan.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -186,7 +253,7 @@
   <url><loc>https://www.malikdatacentre.store/blog/kling-ai-price-in-pakistan.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/heygen-price-in-pakistan.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/gemini-pro-price-in-pakistan.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/capcut-pro-price-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/capcut-pro-price-in-pakistan.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/adobe-creative-cloud-price-in-pakistan.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/quillbot-premium-price-in-pakistan.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/blog/nordvpn-vs-surfshark-pakistan.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -215,67 +282,9 @@
   <url><loc>https://www.malikdatacentre.store/blog/capcut-pro-review.html</loc><lastmod>2026-09-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.malikdatacentre.store/privacy.html</loc><lastmod>2026-10-25</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.malikdatacentre.store/terms.html</loc><lastmod>2026-10-25</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.malikdatacentre.store/llms.txt</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/llms-full.txt</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.malikdatacentre.store/llm.txt</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/arize-price-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-accountants-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-architects-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-content-writers-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-doctors-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-ecommerce-sellers-in-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-hr-teams-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-lawyers-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-marketers-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-real-estate-agents-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-researchers-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-sales-teams-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-social-media-managers-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-teachers-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/best-ai-tools-for-video-editors-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/bolt-new-pro-price-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/canva-pro-price-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/canva-pro-vs-adobe-express-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/chatgpt-business-price-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/chatgpt-go-vs-gemini-plus-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/chatgpt-plus-price-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/claude-api-vs-codex-api-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/claude-pro-vs-chatgpt-plus-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/cursor-pro-vs-lovable-pro-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/cursor-pro-vs-replit-core-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/edx-premium-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/elevenlabs-vs-heygen-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/framer-pro-price-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/google-ai-ultra-vs-gemini-pro-video-creators.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/grammarly-pro-vs-quillbot-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/higgsfield-vs-kling-ai-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-capcut-pro-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-chatgpt-business-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-chatgpt-go-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-gemini-plus-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-gemini-pro-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-google-ai-ultra-in-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-manus-pro-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-buy-supergrok-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-capcut-pro-for-reels-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-claude-pro-for-coding-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-gemini-pro-for-study-in-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-supergrok-in-pakistan.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/how-to-use-veo-3-in-google-flow.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/ideogram-price-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/manus-pro-vs-genspark-plus-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/muse-ai-tokens-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/n8n-vs-gumloop-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/nordvpn-price-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/picsart-pro-vs-canva-pro-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/render-credits-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/resend-price-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/storyblocks-price-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/supergrok-vs-chatgpt-plus-pakistan.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/surfshark-vs-hma-vpn-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/udemy-personal-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/veo-3-price-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/warp-build-price-in-pakistan.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/windows-10-11-pro-key-price-in-pakistan.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.malikdatacentre.store/blog/xbox-gift-card-price-in-pakistan.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.malikdatacentre.store/llms.txt</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.malikdatacentre.store/llms-full.txt</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.malikdatacentre.store/llm.txt</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/canva-pro-price-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.malikdatacentre.store/blog/veo-3-price-in-pakistan.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>
