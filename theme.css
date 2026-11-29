@@ -458,3 +458,13 @@ body .btn-success, body .btn-buy, body .pg-plan .btn-buy, body .pg-cta .btn-succ
 body .btn-primary:hover, body .btn-gradient:hover, body .btn-success:hover, body .btn-buy:hover { transform: translateY(-2px); filter: brightness(1.07); }
 .article-body blockquote { border-left: 4px solid transparent !important; border-image: var(--grad-brand) 1 !important; }
 @media (max-width: 480px) { .mdc-hero-eyebrow { font-size: .66rem !important; letter-spacing: .06em !important; text-align: center; } }
+
+/* Owner fix 2026-11-29: order buttons must stay perfectly still on hover.
+   The translateY(-2px) hover lift made Buy Now flicker/blink under the cursor
+   (button moves out from under the pointer, hover drops, button returns, repeat). */
+body .btn-primary:hover, body .btn-gradient:hover, body .btn-success:hover,
+body .btn-buy:hover, body .btn-buy-now:hover, body .mdc-co-submit:hover,
+body .mdc-cart-checkout:hover, body .mdc-co-wa:hover {
+    transform: none !important;
+    filter: none !important;
+}
