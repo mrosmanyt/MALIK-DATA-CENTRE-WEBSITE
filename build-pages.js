@@ -1741,17 +1741,6 @@ function buildTravel() {
     </div>
     <div class="tr-hero-img"><img src="${pxImg(T[T.length - 1].photo, 900)}" alt="${esc(T[T.length - 1].photoAlt)}" width="900" height="600"></div>
   </section>
-  <section class="pg-section tr-two" id="upcoming">
-    <div><img src="/assets/tours/shogran-naran-babusar-poster.webp" alt="MALIK TOURS poster: Shogran, Naran and Babusar Top tour, travelling 06 November, PKR 15,000" width="1024" height="1024" loading="lazy" style="width:100%;height:auto;border-radius:16px"></div>
-    <div>
-      <span class="pg-eyebrow"><i class="fa-solid fa-mountain-sun"></i> Upcoming domestic tour</span>
-      <h2>Shogran, Naran &amp; Babusar Top</h2>
-      <p class="pg-lead"><b>Travelling: 06 November</b> · <b>PKR 15,000</b> per person</p>
-      <h3>Included</h3>${trCheck(["Accommodation", "Transport", "Breakfast and dinner", "Bonfire and BBQ night"])}
-      <h3>Not included</h3><ul><li>Jeep charges</li><li>Lunch</li><li>Extra services</li></ul>
-      <div class="tr-hero-btns"><a class="btn btn-success" href="${waLink("Hi MALIK TOURS, I want to book the Shogran, Naran & Babusar Top tour (06 November, PKR 15,000).", TR_WA)}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Book on WhatsApp ${TR_PHONE}</a></div>
-    </div>
-  </section>
   <section class="pg-section" id="tours">
     <h2>Tour packages</h2>
     <div class="tr-filters" role="tablist" aria-label="Filter tours"><button type="button" class="on" data-tr-filter="all">All tours</button>${TRAVEL.CATEGORIES.filter(c => T.some(t => t.category === c.id)).map(c => `<button type="button" data-tr-filter="${c.id}">${esc(c.label)}</button>`).join("")}</div>
