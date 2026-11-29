@@ -13,11 +13,12 @@ Website: https://www.malikdatacentre.store/
 Pakistan buying guide: https://www.malikdatacentre.store/buy-ai-tools-in-pakistan/
 Worldwide buying guide: https://www.malikdatacentre.store/buy-ai-tools-online/
 About: https://www.malikdatacentre.store/about/
-Prices last changed: 2026-11-28
+Prices last changed: 2026-11-29
 
 ## Tool index (name and page)
 
 - [ChatGPT Go](https://www.malikdatacentre.store/tools/chatgpt-go/)
+- [ChatGPT Plus](https://www.malikdatacentre.store/tools/chatgpt-plus/)
 - [ChatGPT Business](https://www.malikdatacentre.store/tools/chatgpt-business/)
 - [Gemini Plus](https://www.malikdatacentre.store/tools/gemini-plus/)
 - [Gemini Pro (Google AI Pro)](https://www.malikdatacentre.store/tools/gemini-pro/)
@@ -85,13 +86,14 @@ Prices last changed: 2026-11-28
 ## Tools and starting prices (PKR, approx. USD in brackets)
 
 - [ChatGPT Go](https://www.malikdatacentre.store/tools/chatgpt-go/): from Rs 2,200 ($7.92) — 6 Months Plan Rs 2,200 / $7.92 (Shared Premium Account); 3 Months Plan Rs 2,900 / $10.44 (Ready-Made Account)
+- [ChatGPT Plus](https://www.malikdatacentre.store/tools/chatgpt-plus/): from Rs 2,800 ($10.08) — 1 Month Plan Rs 2,800 / $10.08 (Ready-Made Account)
 - [ChatGPT Business](https://www.malikdatacentre.store/tools/chatgpt-business/): from Rs 4,000 ($14.40) — 1 Month Plan Rs 4,000 / $14.40 (Ready-Made Account); 1 Month Slot Rs 5,150 / $18.54 (Dedicated Slot)
 - [Gemini Plus](https://www.malikdatacentre.store/tools/gemini-plus/): from Rs 600 ($2.16) — 12 Months Plan Rs 600 / $2.16 (Activation Link); 6 Months Plan Rs 650 / $2.34 (Activation Link)
 - [Gemini Pro (Google AI Pro)](https://www.malikdatacentre.store/tools/gemini-pro/): from Rs 1,500 ($5.40) — 12 Months Plan Rs 1,500 / $5.40 (Activated on Client Email); 2 Years + YouTube 1 Month Rs 3,350 / $12.06 (Activated on Client Email)
 - [Google AI Ultra](https://www.malikdatacentre.store/tools/google-ai-ultra/): from Rs 1,990 ($7.16) — 1 Month Plan Rs 1,990 / $7.16 (Delivered on WhatsApp); 1 Month Subscription Rs 2,500 / $9 (Shared Premium Account); 1 Month Plan Rs 15,000 / $54 (Delivered on WhatsApp); 1 Month Subscription Rs 26,000 / $93.60 (Dedicated Slot); 1 Month Plan Rs 30,000 / $108 (Delivered on WhatsApp)
 - [SuperGrok + X Premium+](https://www.malikdatacentre.store/tools/super-grok/): from Rs 3,500 ($12.60) — 1 Month Plan Rs 3,500 / $12.60 (Activated on Client Email); Monthly Plan Rs 4,999 / $18 (Activated on Client Email); 1 Month Plan Rs 19,999 / $72 (Activated on Client Email)
 - [vidIQ Max](https://www.malikdatacentre.store/tools/vidiq-max/): from Rs 700 ($2.52) — 1 Month Plan Rs 1,500 / $5.40 (Delivered on WhatsApp); 1 Month Plan Rs 700 / $2.52 (Delivered on WhatsApp)
-- [CapCut Pro](https://www.malikdatacentre.store/tools/capcut-pro/): from Rs 650 ($2.34) — 1 Month Rs 800 / $2.88 (2 Devices Login); 3 Months Rs 2,800 / $10.08 (2 Devices Login); 6 Months Rs 4,800 / $17.28 (2 Devices Login); Monthly Access Rs 1,250 / $4.50 (Private Activation); 1 Month Plan Rs 650 / $2.34 (Team Invite); 6 Months Plan Rs 4,100 / $14.76 (Team Invite); CapCut Pro All Plans: 5 plans, price on request (Plan confirmed on WhatsApp)
+- [CapCut Pro](https://www.malikdatacentre.store/tools/capcut-pro/): from Rs 650 ($2.34) — 1 Month Rs 700 / $2.52 (2 Devices Login); 3 Months Rs 2,800 / $10.08 (2 Devices Login); 6 Months Rs 4,800 / $17.28 (2 Devices Login); Monthly Access Rs 1,250 / $4.50 (Private Activation); 1 Month Plan Rs 650 / $2.34 (Team Invite); 6 Months Plan Rs 4,100 / $14.76 (Team Invite); CapCut Pro All Plans: 5 plans, price on request (Plan confirmed on WhatsApp)
 - [Canva Pro](https://www.malikdatacentre.store/tools/canva-pro/): from Rs 400 ($1.44) — 12 Months Plan Rs 400 / $1.44 (Activated on Client Email); 12 Months Plan Rs 4,500 / $16.20 (Admin Panel Access)
 - [Adobe Creative Cloud](https://www.malikdatacentre.store/tools/adobe-creative-cloud/): from Rs 3,900 ($14.04) — 3 Months Plan Rs 4,000 / $14.40 (Creative Cloud Suite); 4 Months Plan Rs 3,900 / $14.04 (Activated on Client Email); 6 Months Plan Rs 7,000 / $25.20 (Creative Cloud Suite); 12 Months Plan Rs 12,000 / $43.20 (Creative Cloud Suite)
 - [Cursor Pro](https://www.malikdatacentre.store/tools/cursor-pro/): from Rs 4,200 ($15.12) — 1 Month Plan Rs 4,200 / $15.12 (Private Account); 3 Months Plan Rs 29,150 / $104.94 (Private Account); 12 Months Plan Rs 21,000 / $75.60 (Private Account); Bundle Rs 4,900 / $17.64 (Delivered on WhatsApp); 1 Month Plan Rs 29,150 / $104.94 (Delivered on WhatsApp)
@@ -161,6 +163,7 @@ Prices last changed: 2026-11-28
 - [Buy Arize Pro Online for AI Tracing](https://www.malikdatacentre.store/blog/buy-arize-pro-online.html): Buy Arize Pro online for Rs 6,650 for 12 months on a ready-made account. It traces and monitors AI apps. It is a login, not a Claude or Codex API key.
 - [Best AI Video Tools in Pakistan: Clips, Avatars, Edits](https://www.malikdatacentre.store/blog/best-ai-video-tools-in-pakistan.html): Best AI video tools in Pakistan depend on the output. Kling and Cinem make clips, HeyGen makes avatars, CapCut edits. Higgsfield is the camera-preset studio.
 - [Best AI Tools for Developers in Pakistan](https://www.malikdatacentre.store/blog/best-ai-tools-for-developers-in-pakistan.html): Best AI tools for developers in Pakistan: Cursor from Rs 4,200 a month, Replit from Rs 1,850, Lovable from Rs 2,200, Bolt.new at Rs 10,850 a year.
+- [CapCut Pro Price in Pakistan: Device, Private and Team Plans](https://www.malikdatacentre.store/blog/capcut-pro-price-in-pakistan.html): CapCut Pro price in Pakistan is Rs 700 for 1 month on 2 devices with a 27-day warranty, Rs 1,250 for a private month, or Rs 650 for a 1-month team invite.
 - [Wink Standard Price in Pakistan for Video Upscaling](https://www.malikdatacentre.store/blog/wink-standard-price-in-pakistan.html): Wink Standard price in Pakistan is Rs 2,100 for 1 month on a ready-made account. It enhances and retouches video. It is not CapCut Pro.
 - [Surfshark VPN Price in Pakistan: Shared, Account or Coupon](https://www.malikdatacentre.store/blog/surfshark-vpn-price-in-pakistan.html): Surfshark VPN price in Pakistan is Rs 400 for a shared month, Rs 1,900 for a 2-month account, or Rs 850 for a coupon. Pick the login before you pay.
 - [Storyblocks vs Envato: Which Stock Library to Buy](https://www.malikdatacentre.store/blog/storyblocks-vs-envato.html): Storyblocks Unlimited is Rs 3,400 for 1 month. Envato Core is Rs 2,000 for 1 month or Rs 8,300 for 12 months. Pick by footage, templates, or a year.
@@ -183,7 +186,8 @@ Prices last changed: 2026-11-28
 - [Artlist Pro Price in Pakistan for YouTube Music](https://www.malikdatacentre.store/blog/artlist-pro-price-in-pakistan.html): Artlist Pro price in Pakistan is Rs 3,500 on a ready-made account. The plan is music, sound effects and footage, and it does not print a month count.
 - [Gemini Plus Price in Pakistan: 6 and 12 Month Activation Links](https://www.malikdatacentre.store/blog/gemini-plus-price-in-pakistan.html): Gemini Plus price in Pakistan is Rs 600 for 12 months or Rs 650 for 6 months, as an activation link. Not Gemini Pro on your Gmail — here is the difference.
 - [Claude Pro Price in Pakistan: What It Costs and How to Pay](https://www.malikdatacentre.store/blog/claude-pro-price-in-pakistan.html): Claude Pro price in Pakistan is $20 a month on the web, Rs 4,900 a month on the App Store. Malik sells Claude API tokens on request — Pro vs API explained.
-- [ChatGPT Plus vs ChatGPT Go: Which Should You Buy in Pakistan?](https://www.malikdatacentre.store/blog/chatgpt-plus-vs-chatgpt-go-pakistan.html): ChatGPT Plus vs ChatGPT Go in Pakistan: Plus is $20/month (Rs 4,900 App Store); Go is Rs 2,200 for 6 months. Compare limits, access and price, then pick.
+- [ChatGPT Plus Price in Pakistan: Rs 2,800 With 25-Day Warranty](https://www.malikdatacentre.store/blog/chatgpt-plus-price-in-pakistan.html): ChatGPT Plus price in Pakistan is Rs 2,800 for 1 month at MALIK DATA CENTRE with a 25-day warranty. Officially $20/month (Rs 4,900 App Store) - compare and buy in PKR, no card needed.
+- [ChatGPT Plus vs ChatGPT Go: Which Should You Buy in Pakistan?](https://www.malikdatacentre.store/blog/chatgpt-plus-vs-chatgpt-go-pakistan.html): ChatGPT Plus vs ChatGPT Go in Pakistan: Plus is Rs 2,800 for 1 month here with a 25-day warranty (officially $20/month); Go is Rs 2,200 for 6 months. Compare limits, access and price, then pick.
 - [vidIQ Price in Pakistan: Max Plans for YouTube Growth](https://www.malikdatacentre.store/blog/vidiq-price-in-pakistan.html): vidIQ price in Pakistan: vidIQ Max is Rs 1,500 for 1 month, vidIQ Boost is Rs 700 for 1 month. Delivered on WhatsApp, pay in PKR or USDT.
 - [How to Buy ChatGPT Plus in Pakistan: Step-by-Step Without a Card](https://www.malikdatacentre.store/blog/how-to-buy-chatgpt-plus-in-pakistan.html): How to buy ChatGPT Plus in Pakistan without a card: pay in PKR with EasyPaisa, JazzCash, NayaPay, UPaisa or bank transfer, or USDT from abroad.
 - [Zoom Pro Price in Pakistan for Classes and Client Calls](https://www.malikdatacentre.store/blog/zoom-pro-price-in-pakistan.html): Zoom Pro price in Pakistan is Rs 1,500 for monthly access. The listing includes meetings up to 30 hours, 100 participants and cloud recording.
