@@ -217,7 +217,7 @@
        ====================================================================== */
     document.addEventListener("DOMContentLoaded", () => {
         const on = (k) => !(window.MDC_CMS && window.MDC_CMS.extra && !window.MDC_CMS.extra(k));   // switches in the admin panel
-        if (on("toasts")) initToasts();
+        /* Order pop-up toasts DISABLED 2026-11-29 (owner request): no auto pop-ups/blinking on arrival — visitors click Buy Now and go straight to WhatsApp with their query. if (on("toasts")) initToasts(); */
         if (on("counter")) initLiveCounter();
         if (on("countdown")) initCountdown();
         initCoupons();

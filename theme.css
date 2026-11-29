@@ -305,7 +305,7 @@ h1, h2, h3, .section-title, .hero-title { font-family: 'Inter', system-ui, sans-
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
 .mdc-deal-text i { animation: none !important; }
 /* Static status dots: a blinking dot inside the catalog repainted the whole section every frame */
-.dot, .mdc-live-counter .dot, .status-dot, .live-dot { animation: none !important; box-shadow: none !important; }
+.dot, .mdc-live-counter .dot, .status-dot, .live-dot, .badge-dot, .mdc-toast-sub .vd { animation: none !important; box-shadow: none !important; }
 
 /* Postly tool pages */
 .pg-footer-grid { grid-template-columns: 1.3fr repeat(5, 1fr); }
