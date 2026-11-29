@@ -1508,15 +1508,15 @@ const TOOLS_DATABASE = [
         icon: `<img src="/assets/logos/google-gemini.svg" alt="Gemini logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
     },
     {
-        id: "gemini-pro-2y-yt-1m",
-        name: "Gemini Pro 2 Years + YouTube Premium",
+        id: "gemini-pro-18m",
+        name: "Gemini Pro 18 Months",
         category: "ai-chat",
-        duration: "2 Years + YouTube 1 Month",
-        price: 3350,
-        originalPrice: 3350,
+        duration: "18 Months Plan",
+        price: 2400,
+        originalPrice: 2400,
         setup: "Activated on Client Email",
-        desc: "Gemini Pro for 2 years plus YouTube Premium for 1 month, both activated on your own email.",
-        specs: ["Gemini Pro for 2 years", "YouTube Premium for 1 month", "Activated on your email", "Warranty covers the stated access"],
+        desc: "Google AI Pro (Gemini Pro) for 18 months, activated on your own Google email. Use the Gemini app with Pro features and Google Workspace integration.",
+        specs: ["Gemini Pro for 18 months", "18 Months Validity", "Activated on your email", "Warranty covers the stated access"],
         icon: `<img src="/assets/logos/google-gemini.svg" alt="Gemini logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
     },
     {

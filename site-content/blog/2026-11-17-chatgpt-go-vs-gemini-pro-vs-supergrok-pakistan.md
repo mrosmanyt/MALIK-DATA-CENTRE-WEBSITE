@@ -22,7 +22,7 @@ The wider catalog is on [buy AI tools in Pakistan](/buy-ai-tools-in-pakistan/). 
 | Starts at | Rs 2,200 | Rs 1,500 | Rs 3,500 |
 | Length at that price | 6 months | 12 months | 1 month |
 | Access | Shared premium account | Activated on your email | Activated on your account |
-| Also listed | 3 months at Rs 2,900, ready-made | 2 years plus 1 month of YouTube Premium at Rs 3,350 | Bot plus Premium at Rs 4,999, Grok Heavy at Rs 19,999 |
+| Also listed | 3 months at Rs 2,900, ready-made | 18 months at Rs 2,400 | Bot plus Premium at Rs 4,999, Grok Heavy at Rs 19,999 |
 
 ChatGPT Go at Rs 2,200 is the lowest chat price in this table, and it is shared. Gemini Pro at Rs 1,800 is a longer plan on your own Gmail. SuperGrok at Rs 3,500 is a month of Grok Premium on your account, not a shared login.
 
@@ -34,7 +34,7 @@ A student-only version of the Go versus Gemini choice is already published as [C
 
 ## Which one to buy
 
-**Choose Gemini Pro** when your work already lives in Gmail, Docs, Drive or Sheets. Both listed lengths are activated on your Google account. The 12-month plan is Rs 1,500. The 2-year plan is Rs 3,350 and includes 1 month of YouTube Premium. Use the [Gemini Pro page](/tools/gemini-pro/) to confirm which Google features are in the plan you tap.
+**Choose Gemini Pro** when your work already lives in Gmail, Docs, Drive or Sheets. Both listed lengths are activated on your Google account. The 12-month plan is Rs 1,800. The 18-month plan is Rs 2,400. Use the [Gemini Pro page](/tools/gemini-pro/) to confirm which Google features are in the plan you tap.
 
 **Choose ChatGPT Go** when you want a second writing tool and you accept a shared login. The 6-month plan is Rs 2,200. The 3-month ready-made account is Rs 2,900. Do not put client contracts, identity documents or passwords in a shared chat. If you need a private ChatGPT workspace for a month, look at ChatGPT Business instead of stretching Go.
 

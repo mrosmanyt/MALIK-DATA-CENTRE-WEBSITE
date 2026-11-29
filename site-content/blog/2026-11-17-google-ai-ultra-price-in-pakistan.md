@@ -73,7 +73,7 @@ Gemini Pro is the writing and Google-apps plan. The price and the lengths are in
 | Plan | Duration | Access | Price |
 |---|---|---|---|
 | Gemini Pro | 12 months | On your Gmail | Rs 1,800 |
-| Gemini Pro + YouTube Premium | 2 years of Gemini Pro, YouTube Premium for 1 month | On your email | Rs 3,350 |
+| Gemini Pro 18 Months | 18 months of Gemini Pro | On your email | Rs 2,400 |
 
 The 12-month Gemini listing shows an original price of Rs 3,000. The side-by-side of the two families is on [Gemini Pro vs Google AI Ultra](/comparisons/gemini-pro-vs-google-ai-ultra/).
 
