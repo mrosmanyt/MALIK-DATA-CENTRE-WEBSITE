@@ -20,7 +20,20 @@ module.exports = [
       ["What is the difference between ChatGPT Go and ChatGPT Plus?", "Go is the budget tier: generous limits for everyday writing, study and research. Plus adds higher limits and more advanced models. For most students and freelancers, Go is enough."],
       ["Is this plan shared or private?", "Check the access type shown in the plan table above before ordering. If you need a private setup, ask on WhatsApp and we will confirm what is available today."]
     ],
-    related: ["chatgpt-business", "super-grok", "gemini-pro"]
+    related: ["chatgpt-plus", "chatgpt-business", "gemini-pro"]
+  },
+  {
+    slug: "chatgpt-plus", logo: "openai.svg", name: "ChatGPT Plus", cat: "ai-chat", icon: "fa-solid fa-comments",
+    ids: ["chatgpt-plus-1m"], official: "https://chatgpt.com/",
+    intro: "ChatGPT Plus is OpenAI's full personal plan: the latest models, higher limits, image generation, custom GPTs and advanced voice mode. We sell it for Rs 2,800 for 1 month with a 25-day warranty, set up for you without an international credit card, wherever you are.",
+    bestFor: ["Professionals who use ChatGPT all day for paid work", "Writers, marketers and researchers who keep hitting free or Go limits", "Anyone who wants the newest OpenAI models and the full feature set"],
+    included: ["Full ChatGPT Plus access for 1 month", "Latest OpenAI models with higher limits", "Image generation and file uploads", "Custom GPTs and Projects", "Advanced voice mode", "25-day warranty with WhatsApp support"],
+    faqs: [
+      ["How much is ChatGPT Plus here?", "Rs 2,800 for 1 month, with a 25-day warranty. That is the full price you pay us — no card charges, conversion markup or tax added on top."],
+      ["What is the difference between ChatGPT Plus and ChatGPT Go?", "Go is the budget tier: generous limits for everyday writing, study and research at Rs 2,200 for 6 months. Plus adds the latest models, higher limits and the full feature set for one month. If ChatGPT is a core work tool, Plus is the one to buy."],
+      ["Do I need an international credit card?", "No. Pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer in Pakistan, or with USDT from any other country."]
+    ],
+    related: ["chatgpt-go", "chatgpt-business", "gemini-pro"]
   },
   {
     slug: "chatgpt-business", logo: "openai.svg", name: "ChatGPT Business", cat: "ai-chat", icon: "fa-solid fa-briefcase",
@@ -470,11 +483,11 @@ module.exports = [
   },
   {
     slug: "muse-ai", logo: "muse.svg", name: "Muse AI Tokens", cat: "ai-chat", icon: "fa-solid fa-feather",
-    ids: ["muse-ai-1b", "muse-ai-31b", "muse-ai-all-plans"],
-    intro: "Muse AI token packs in two sizes, 1B and 31B tokens, paid once in PKR. Message us on WhatsApp for delivery and setup details.",
-    bestFor: ["Users who need a Muse AI token pack", "Anyone who wants to pay in PKR without a credit card"],
-    included: ["Your chosen token pack (1B or 31B)", "Setup help on WhatsApp"],
-    faqs: [["Which pack should I choose?", "Choose 1B tokens for lighter use or 31B tokens for heavy use. Ask on WhatsApp if you are unsure."]],
+    ids: ["muse-ai-1b", "muse-ai-31b", "muse-ai-refill", "muse-ai-all-plans"],
+    intro: "Muse AI token packs in two sizes: 1 billion tokens for Rs 300 and 31 billion tokens for Rs 2,000, paid once in PKR. Token refilling is also available at Rs 500 per billion tokens, added to your existing key. Message us on WhatsApp for delivery and setup details.",
+    bestFor: ["Users who need a Muse AI token pack", "Anyone who wants to pay in PKR without a credit card", "Users who want to refill an existing Muse AI key instead of buying a new pack"],
+    included: ["1B token pack - Rs 300", "31B token pack - Rs 2,000", "Token refill - Rs 500 per billion tokens, added to your existing key", "Setup help on WhatsApp"],
+    faqs: [["How much do Muse AI token packs cost?", "1 billion tokens cost Rs 300 and 31 billion tokens cost Rs 2,000, paid once in PKR. Refilling an existing key costs Rs 500 per billion tokens."], ["Which pack should I choose?", "Choose 1B tokens for lighter use or 31B tokens for heavy use. Ask on WhatsApp if you are unsure."], ["Can I refill my Muse AI tokens instead of buying a new pack?", "Yes. Refilling is Rs 500 per billion (1B) tokens and is added to your existing Muse AI key. Message us on WhatsApp with the number of billion tokens you want added."]],
     related: ["claude-api-tokens", "chatgpt-go", "super-grok"]
   },
   {
