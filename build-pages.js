@@ -1734,7 +1734,7 @@ function buildTravel() {
   <section class="tr-hero">
     <div class="tr-hero-text">
       <span class="pg-eyebrow"><i class="fa-solid fa-plane-departure"></i> MALIK TOURS · Travel &amp; Tourism</span>
-      <h1>Group tours &amp; travel packages from Pakistan</h1>
+      <h1>Air tickets, visit visas &amp; group tours from Pakistan</h1>
       <p class="pg-lead">Visa, flights, hotel, breakfast, airport transfers and city tours in one package: Azerbaijan, Uzbekistan, Thailand, Malaysia, Singapore, Sri Lanka and the Maldives. Plus visit visas, air tickets and hotel booking.</p>
       <div class="tr-hero-btns"><a class="btn btn-gradient" href="#tours"><i class="fa-solid fa-earth-asia"></i> View tour packages</a><a class="btn btn-success" href="${wa(TR_WA)}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> ${TR_PHONE}</a></div>
       <ul class="tr-hero-facts"><li><b>${T.length}</b> tour packages</li><li><b>From ${rs(from)}</b> with visa &amp; flights</li><li><b>${SV.length}</b> travel services</li></ul>
@@ -1765,7 +1765,7 @@ function buildTravel() {
 <script>document.addEventListener("click",function(e){var b=e.target.closest("[data-tr-filter]");if(!b)return;var f=b.getAttribute("data-tr-filter");document.querySelectorAll("[data-tr-filter]").forEach(function(x){x.classList.toggle("on",x===b)});document.querySelectorAll("[data-tr-cat]").forEach(function(c){c.hidden=f!=="all"&&c.getAttribute("data-tr-cat")!==f})});</script>`;
     const ld = [crumbLd([["Home", ""], ["Travel & Tours", url]]), Object.assign({ "@context": "https://schema.org" }, TR_AGENCY, { description: desc }),
       { "@context": "https://schema.org", "@type": "ItemList", itemListElement: T.map((t, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/tours/${t.slug}/`, name: t.title })) }, faqLd(TRAVEL.FAQS)].filter(Boolean);
-    write(url, page({ urlPath: url, active: "travel", tours: true, title: "MALIK TOURS: Group Tours & Travel Packages from Pakistan (2026)", desc, keywords: "tour packages from pakistan, group tours 2026, azerbaijan tour package, uzbekistan tour, thailand malaysia singapore tour, maldives package, visit visa consultancy, malik tours", extraCss: ["travel.css"], image: pxImg(T[T.length - 1].photo, 1200), jsonld: ld, body }));
+    write(url, page({ urlPath: url, active: "travel", tours: true, title: "MALIK TOURS: Air Tickets, Visit Visas & Group Tours from Pakistan (2026)", desc, keywords: "tour packages from pakistan, group tours 2026, azerbaijan tour package, uzbekistan tour, thailand malaysia singapore tour, maldives package, visit visa consultancy, malik tours", extraCss: ["travel.css"], image: pxImg(T[T.length - 1].photo, 1200), jsonld: ld, body }));
   }
   /* ---- tour pages ---- */
   T.forEach(t => {
@@ -1834,7 +1834,7 @@ function buildTravel() {
     <p style="margin-top:14px"><a class="pg-card-more" href="${rel}tours/#tours">See our tour packages <i class="fa-solid fa-arrow-right"></i></a></p></section>
 </div>`;
     const ld = [crumbLd([["Home", ""], ["Travel & Tours", "tours/"], [sv.short, url]]),
-      { "@context": "https://schema.org", "@type": "Service", name: sv.title, description: sv.intro, image: pxImg(sv.photo, 1200), areaServed: "PK", provider: TR_AGENCY }];
+      { "@context": "https://schema.org", "@type": "Service", name: sv.title, description: sv.intro, image: pxImg(sv.photo, 1200), areaServed: "PK", provider: TR_AGENCY }, faqLd(sv.faqs || [])].filter(Boolean);
     write(url, page({ urlPath: url, active: "travel", tours: true, title: `${sv.title} | MALIK TOURS`, desc, extraCss: ["travel.css"], image: pxImg(sv.photo, 1200), jsonld: ld, body }));
   });
 }

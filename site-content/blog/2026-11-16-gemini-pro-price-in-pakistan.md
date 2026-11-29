@@ -1,14 +1,14 @@
 ---
 title: Gemini Pro Price in Pakistan: 1 Year on Your Gmail
 slug: gemini-pro-price-in-pakistan
-description: Gemini Pro price in Pakistan is Rs 1,500 for 1 year on your Gmail, or Rs 3,350 for 2 years plus 1 month of YouTube Premium.
+description: Gemini Pro price in Pakistan is Rs 1,800 for 1 year on your Gmail, or Rs 3,350 for 2 years plus 1 month of YouTube Premium.
 date: 2026-11-16
 updated: 2026-11-16
 category: Buying Guide
 icon: fa-solid fa-star-of-life
 keywords: gemini pro price in pakistan, google ai pro pakistan, gemini pro on your gmail, gemini pro 1 year price, gemini pro vs ultra, buy gemini pro pakistan
 tools: gemini-pro, google-ai-ultra
-answer: Gemini Pro at Malik Data Centre is Rs 1,500 for 12 months on your own Gmail, or Rs 3,350 for 2 years of Gemini Pro plus 1 month of YouTube Premium. The 12-month listing shows an original price of Rs 3,000. Google lists Google AI Pro at $19.99 a month (official). Our year is a promotional activation on your Gmail, not that monthly bill. For heavy video, buy Google AI Ultra instead.
+answer: Gemini Pro at Malik Data Centre is Rs 1,800 for 12 months on your own Gmail, or Rs 3,350 for 2 years of Gemini Pro plus 1 month of YouTube Premium. The 12-month listing shows an original price of Rs 3,000. Google lists Google AI Pro at $19.99 a month (official). Our year is a promotional activation on your Gmail, not that monthly bill. For heavy video, buy Google AI Ultra instead.
 ---
 
 Students, freelancers and anyone who already lives in Gmail and Google Docs look up the Gemini Pro price when they want a stronger Gemini model without a dollar card. This is the Gemini Pro price in Pakistan for the plans we activate on your own Gmail, what Google's public AI Pro plan costs, and the point where you should stop and buy Google AI Ultra instead. It is for writing, study and everyday Google work. It is not a video-production plan.
@@ -19,7 +19,7 @@ Both Gemini Pro rows are on our [Gemini Pro page](/tools/gemini-pro/). Both are 
 
 | Plan | Duration | What the listing includes | Price |
 |---|---|---|---|
-| Gemini Pro | 12 months | Google AI Pro / Gemini Pro on your email, Gmail and Docs integration | Rs 1,500 |
+| Gemini Pro | 12 months | Google AI Pro / Gemini Pro on your email, Gmail and Docs integration | Rs 1,800 |
 | Gemini Pro + YouTube Premium | 2 years of Gemini Pro, plus YouTube Premium for 1 month | Both on your email | Rs 3,350 |
 
 The 12-month plan's listed original price is Rs 3,000. The 2-year bundle's price and original price are both Rs 3,350, so that row has no separate discount figure.
@@ -113,7 +113,7 @@ Keep the screenshot of the plan page with your payment screenshot. If something 
 
 ### What is the Gemini Pro price in Pakistan?
 
-Rs 1,500 for 12 months on your own Gmail, or Rs 3,350 for 2 years of Gemini Pro plus 1 month of YouTube Premium, also on your email. The 12-month listing shows an original price of Rs 3,000. Google's plans page lists Google AI Pro at $19.99 a month (official).
+Rs 1,800 for 12 months on your own Gmail, or Rs 3,350 for 2 years of Gemini Pro plus 1 month of YouTube Premium, also on your email. The 12-month listing shows an original price of Rs 3,000. Google's plans page lists Google AI Pro at $19.99 a month (official).
 
 ### Gemini Pro Pakistan mein kitne ka hai?
 

@@ -37,7 +37,7 @@ When the free pool runs out, Gmail can stop receiving mail and Photos stops back
 
 Buy this plan if your problem is space, not AI. Typical buyers are photographers and videographers storing client work, families backing up phones into Google Photos, offices whose shared Drive is full, and anyone whose Gmail shows the "storage full" warning.
 
-If you also want Gemini AI features, look at [Gemini Pro](/tools/gemini-pro/) instead: the 1-year plan is Rs 1,500 and bundles Google AI Pro with Google storage. The difference is simple. Gemini Pro is an AI plan that includes some storage. This listing is the opposite: a large 5TB pool for 18 months with no AI attached. Buy the one that matches the problem you actually have.
+If you also want Gemini AI features, look at [Gemini Pro](/tools/gemini-pro/) instead: the 1-year plan is Rs 1,800 and bundles Google AI Pro with Google storage. The difference is simple. Gemini Pro is an AI plan that includes some storage. This listing is the opposite: a large 5TB pool for 18 months with no AI attached. Buy the one that matches the problem you actually have.
 
 ## How to order
 

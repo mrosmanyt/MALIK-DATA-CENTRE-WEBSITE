@@ -8,7 +8,7 @@ category: Comparison
 icon: fa-solid fa-scale-balanced
 keywords: chatgpt go vs gemini pro, chatgpt or gemini for students, best ai for students pakistan, gemini pro price in pakistan, chatgpt go price in pakistan, ai for university students pakistan
 tools: chatgpt-go, gemini-pro
-answer: For most students in Pakistan, Gemini Pro is the better value. Our Gemini Pro 1 Year plan costs Rs 1,500, runs on your own Google account, and bring Gemini into Docs, Gmail and Drive. ChatGPT Go costs Rs 2,200 for 6 months on a shared account and suits students who prefer ChatGPT for writing and quick explanations, as long as they keep personal data out of it.
+answer: For most students in Pakistan, Gemini Pro is the better value. Our Gemini Pro 1 Year plan costs Rs 1,800, runs on your own Google account, and bring Gemini into Docs, Gmail and Drive. ChatGPT Go costs Rs 2,200 for 6 months on a shared account and suits students who prefer ChatGPT for writing and quick explanations, as long as they keep personal data out of it.
 ---
 
 If you are a university student in Pakistan, you have probably used the free versions of ChatGPT and Gemini and hit their limits during assignment week. This comparison of ChatGPT Go vs Gemini Pro is for students who want to pay for one AI plan, not both, and want to know which one gives more help for the money. We compare price in PKR, access type, study features and the honest trade-offs.
@@ -32,11 +32,11 @@ Gemini Pro costs less per month in our catalog, because our Gemini plan runs for
 | Plan | Duration | Access type | Our price |
 |---|---|---|---|
 | ChatGPT Go | 6 months | Shared premium account | Rs 2,200 |
-| Gemini Pro 1 Year | 12 months | Activated on your own email | Rs 1,500 |
+| Gemini Pro 1 Year | 12 months | Activated on your own email | Rs 1,800 |
 
 A few honest notes on these plans:
 
-- The Rs 1,500 Gemini Pro plan is activated on your own Google email.
+- The Rs 1,800 Gemini Pro plan is activated on your own Google email.
 - Long-term Gemini plans are promotional stock, so availability changes. Confirm on WhatsApp before you pay.
 
 You can see live plans on the [Gemini Pro page](/tools/gemini-pro/) and the [ChatGPT Go page](/tools/chatgpt-go/).
@@ -99,7 +99,7 @@ The best plan depends on how you study, not only on the price.
 | Research or thesis student | Gemini Pro | Deep Research and long-document analysis |
 | Business, commerce or data student | Either | ChatGPT Go for data analysis, Gemini for Sheets |
 | Student who mainly needs writing help | ChatGPT Go | Easy explanations and quick drafting |
-| Student on the tightest budget | Gemini Pro (Rs 1,500) | Lower cost per month than ChatGPT Go, for 12 months |
+| Student on the tightest budget | Gemini Pro (Rs 1,800) | Lower cost per month than ChatGPT Go, for 12 months |
 
 Many students also add a grammar tool for final proofreading. If your English writing matters for grades or scholarship applications, see [Grammarly Pro](/tools/grammarly-pro/).
 

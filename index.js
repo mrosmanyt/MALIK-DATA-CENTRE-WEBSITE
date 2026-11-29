@@ -148,7 +148,7 @@ const TOOLS_DATABASE = [
         name: "Gemini Pro 1 Year",
         category: "ai-chat",
         duration: "12 Months Plan",
-        price: 1500,
+        price: 1800,
         originalPrice: 3000,
         setup: "Activated on Client Email",
         desc: "Google AI Pro (Gemini Pro) for 1 year, activated on your own Google email. Use the Gemini app with Pro features and Google Workspace integration.",

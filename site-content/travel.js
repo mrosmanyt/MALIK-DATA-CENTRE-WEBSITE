@@ -149,6 +149,7 @@ const CATEGORIES = [
 const SERVICES = [
   {
     slug: "visit-visa-consultancy",
+    faqs: [["Which countries do you handle visit visas for?", "We prepare visit visa files for all major destinations, including the UAE, Saudi Arabia, Qatar, Thailand, Malaysia, Singapore, Azerbaijan, Uzbekistan and the USA (B1/B2), among others."], ["What documents do I need to start?", "Your passport and CNIC to start. We then send you a country-specific document checklist on WhatsApp the same day, so you know exactly what that embassy requires."], ["Do you guarantee my visa will be approved?", "No honest consultant can guarantee an embassy decision. What we do is prepare and check your file properly, so it is complete, consistent and presented the right way."], ["How do I start my visit visa case?", "Message us on WhatsApp at +92 344 5739206 with the country you want to visit and your travel dates, and we will open your case and send the checklist."]],
     title: "Visit Visa Consultancy (All Countries)",
     short: "Visit Visas",
     icon: "fa-solid fa-passport",
@@ -186,6 +187,7 @@ const SERVICES = [
   },
   {
     slug: "air-tickets",
+    faqs: [["How do I book an air ticket with MALIK TOURS?", "Message us on WhatsApp at +92 344 5739206 with your route, travel dates and passenger names exactly as on the passport or CNIC. We confirm the fare in writing before you pay, and the issued ticket is shared with you on WhatsApp."], ["What documents do I need for a ticket?", "For domestic flights in Pakistan, a CNIC is enough. For international flights you need a passport with at least 6 months validity, plus a visa for your destination where one is required."], ["Which routes and airlines can you book?", "Domestic routes across Pakistan and international routes worldwide, including Pakistan to Qatar, Dubai and Saudi Arabia and other Gulf routes, on all major airlines."], ["When do I pay for my ticket?", "Full payment is taken before the ticket is issued. Once paid, your ticket is issued and sent to you on WhatsApp."]],
     title: "International & Domestic Air Tickets",
     short: "Air Tickets",
     icon: "fa-solid fa-plane-departure",
@@ -212,6 +214,7 @@ const SERVICES = [
   },
   {
     slug: "hotel-booking",
+    faqs: [["Can you book hotels in any city?", "Yes, we book international hotels worldwide, from budget stays to 5-star properties, including Makkah and Madinah hotels for Umrah trips."], ["What do you need from me to book a hotel?", "Your city, check-in and check-out dates, number of guests and rooms, and your budget range. Message these on WhatsApp at +92 344 5739206 and we will send options with prices in writing."], ["How do I pay and get my confirmation?", "You pay after confirming the written quote, and your hotel voucher is shared with you on WhatsApp before you travel."]],
     title: "International Hotel Booking",
     short: "Hotel Booking",
     icon: "fa-solid fa-hotel",

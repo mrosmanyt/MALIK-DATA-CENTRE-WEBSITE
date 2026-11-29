@@ -54,7 +54,7 @@ Legitimate budget plans exist. Fake "lifetime" and multi-brand packs do not matc
 | Seller asks for your Gmail password to "upgrade" | Dangerous | Refuse and report |
 | Seller asks only for your email address for an invite | Normal for invitation plans | Still verify the store first |
 
-For context, current labelled prices in our store include [ChatGPT Go](/tools/chatgpt-go/) at Rs 2,200 for 6 months (shared premium account), [Canva Pro](/tools/canva-pro/) at Rs 400 for 12 months (activated on your email), and [Gemini Pro](/tools/gemini-pro/) at Rs 1,500 for 12 months (activated on your email). Use these as reality checks, not as a race to the lowest unverified number.
+For context, current labelled prices in our store include [ChatGPT Go](/tools/chatgpt-go/) at Rs 2,200 for 6 months (shared premium account), [Canva Pro](/tools/canva-pro/) at Rs 400 for 12 months (activated on your email), and [Gemini Pro](/tools/gemini-pro/) at Rs 1,800 for 12 months (activated on your email). Use these as reality checks, not as a race to the lowest unverified number.
 
 ## How do fake sellers trick Pakistani buyers?
 

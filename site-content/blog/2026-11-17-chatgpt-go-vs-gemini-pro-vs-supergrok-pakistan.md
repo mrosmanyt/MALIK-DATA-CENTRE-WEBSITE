@@ -8,7 +8,7 @@ category: Comparison
 icon: fa-solid fa-scale-balanced
 keywords: chatgpt plus vs gemini pro vs supergrok, chatgpt go price pakistan, gemini pro price pakistan, super grok price pakistan, buy chatgpt pakistan
 tools: chatgpt-go, gemini-pro, super-grok, chatgpt-business
-answer: In Pakistan, Gemini Pro starts at Rs 1,500 for 12 months on your Gmail, ChatGPT Go starts at Rs 2,200 for 6 months on a shared login, and SuperGrok starts at Rs 3,500 for 1 month on your account. This store lists ChatGPT Go and ChatGPT Business, not a plan named ChatGPT Plus. Pick Gemini for Google files, Go for drafting, and SuperGrok for Grok on your X account.
+answer: In Pakistan, Gemini Pro starts at Rs 1,800 for 12 months on your Gmail, ChatGPT Go starts at Rs 2,200 for 6 months on a shared login, and SuperGrok starts at Rs 3,500 for 1 month on your account. This store lists ChatGPT Go and ChatGPT Business, not a plan named ChatGPT Plus. Pick Gemini for Google files, Go for drafting, and SuperGrok for Grok on your X account.
 ---
 
 Search results for “ChatGPT Plus vs Gemini Pro vs SuperGrok in Pakistan” mix three different products and a fourth name we do not sell. This comparison uses only the plans on Malik Data Centre, with the PKR price that is on the tool page today. It is for someone choosing one paid assistant, not for someone who needs an API key.
@@ -24,7 +24,7 @@ The wider catalog is on [buy AI tools in Pakistan](/buy-ai-tools-in-pakistan/). 
 | Access | Shared premium account | Activated on your email | Activated on your account |
 | Also listed | 3 months at Rs 2,900, ready-made | 2 years plus 1 month of YouTube Premium at Rs 3,350 | Bot plus Premium at Rs 4,999, Grok Heavy at Rs 19,999 |
 
-ChatGPT Go at Rs 2,200 is the lowest chat price in this table, and it is shared. Gemini Pro at Rs 1,500 is a longer plan on your own Gmail. SuperGrok at Rs 3,500 is a month of Grok Premium on your account, not a shared login.
+ChatGPT Go at Rs 2,200 is the lowest chat price in this table, and it is shared. Gemini Pro at Rs 1,800 is a longer plan on your own Gmail. SuperGrok at Rs 3,500 is a month of Grok Premium on your account, not a shared login.
 
 ## ChatGPT Plus is not a row on this store
 
@@ -54,7 +54,7 @@ Google AI Ultra, Claude API and Codex API are different products. Ultra is a vid
 
 ### Which is cheaper in Pakistan, ChatGPT Go, Gemini Pro or SuperGrok?
 
-Gemini Pro has the lowest starting price of the three, at Rs 1,500 for 12 months on your email. ChatGPT Go is Rs 2,200 for 6 months and is shared. SuperGrok starts at Rs 3,500 for 1 month on your account.
+Gemini Pro has the lowest starting price of the three, at Rs 1,800 for 12 months on your email. ChatGPT Go is Rs 2,200 for 6 months and is shared. SuperGrok starts at Rs 3,500 for 1 month on your account.
 
 ### I searched for ChatGPT Plus. What should I open?
 
