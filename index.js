@@ -268,7 +268,7 @@ const TOOLS_DATABASE = [
         name: "CapCut Pro 1 Month",
         category: "creative",
         duration: "1 Month",
-        price: 599,
+        price: 799,
         originalPrice: 2000,
         setup: "2 Devices Login",
         desc: "CapCut Pro 1 Month • 2 Devices • Premium Features • Instant Delivery • Warranty Available.",
