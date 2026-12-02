@@ -156,10 +156,16 @@ function langSelect(id, extraClass) {
   </div>`;
 }
 
+/* ---------- store-wide offer bar: free 1-year Canva with any purchase (owner order 2026-12-02) ---------- */
+const OFFER_BAR_CSS = `<style>.mdc-offer-bar{background:linear-gradient(90deg,#0b3d2e,#128c7e);text-align:center;padding:9px 14px}.mdc-offer-bar a{color:#fff;text-decoration:none;font-size:.92rem;font-weight:600;display:block;line-height:1.4}.mdc-offer-bar .mdc-ob-cta{text-decoration:underline;font-weight:800;white-space:nowrap}@media(max-width:640px){.mdc-offer-bar a{font-size:.84rem}}</style>`;
+const offerBar = rel => `${OFFER_BAR_CSS}
+<div class="mdc-offer-bar"><a href="${rel}index.html#free-canva-offer">🎁 <strong>OFFER:</strong> Buy ANY product &amp; get <strong>Canva FREE for 1 Year</strong> — join our WhatsApp Channel + Community to claim <span class="mdc-ob-cta">See the offer →</span></a></div>`;
+
 function header(rel, active, tours) {
   const a = k => (active === k ? ' class="active"' : "");
   const ctaNum = tours ? WA2 : WA1, ctaText = tours ? "Plan my trip" : "Order on WhatsApp";
   return `
+${offerBar(rel)}
 <header class="pg-header">
   <div class="pg-header-inner">
     ${tours ? `<a href="${rel}tours/" class="logo" aria-label="MALIK TOURS home">
@@ -407,7 +413,7 @@ ${asyncStyle("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.
 <link rel="stylesheet" href="${rel}index.css">
 ${checkout ? `<link rel="stylesheet" href="${rel}advanced.css">` : ""}
 <link rel="stylesheet" href="${rel}pages.css">
-<link rel="stylesheet" href="${rel}theme.css?v=3.1">
+<link rel="stylesheet" href="${rel}theme.css?v=3.2">
 ${extraCss.map(c => `<link rel="stylesheet" href="${rel}${c}">`).join("\n")}
 ${ld}
 </head>
@@ -660,6 +666,7 @@ ${f.proof ? `
       </ul>
       <a href="#plans" class="btn btn-gradient"><i class="fa-solid fa-list"></i> ${st.quoteOnly ? "See the packs" : "Choose a plan"}</a>
       <a href="${waLink(st.quoteOnly ? `Hello MALIK DATA CENTRE! I want a price for ${f.name}.\n\nPlease tell me the price and how this plan is delivered.\nSource: malikdatacentre.store/tools/${f.slug}/` : `Hello MALIK DATA CENTRE! I have a question about ${f.name} (malikdatacentre.store/tools/${f.slug}/)`)}" target="_blank" rel="noopener noreferrer" class="${st.quoteOnly ? "btn btn-success btn-contact" : "btn btn-outline"}" style="margin-top:8px"><i class="fa-brands fa-whatsapp"></i> ${st.quoteOnly ? "Contact Support" : "Ask a question"}</a>
+      <p class="pg-offer-note" style="background:#e8f7f0;border:1px solid #b7e4cd;border-radius:10px;padding:9px 11px;font-size:.85rem;color:#0b3d2e;margin:10px 0 0"><i class="fa-solid fa-gift" style="color:#0a7a5c"></i> Plus: <strong>FREE 1-Year Canva</strong> with this purchase — <a href="${rel}index.html#free-canva-offer" style="color:#0a7a5c;font-weight:700;text-decoration:underline">see the offer</a></p>
       <p class="pg-small">Prices updated ${PRICE_HUMAN}. We never ask for your email password.</p>
     </aside>
   </div>
