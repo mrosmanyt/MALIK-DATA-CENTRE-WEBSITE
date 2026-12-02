@@ -13,7 +13,7 @@ answer: The HMA VPN price in Pakistan is Rs 5,500 for a yearly licence key. The 
 
 The HMA VPN price in Pakistan on this store is one figure, because the catalog has one HMA row. A yearly licence key is Rs 5,500. The original price printed beside it is Rs 12,000. You are buying a key that activates in the HMA app for a year, with the warranty line the specs already name. You are not buying a shared month, and you are not buying NordVPN under another name.
 
-People search this price when they want a year of VPN without a card checkout, and when a monthly shared login is the wrong length. The row on our [HMA VPN page](/tools/hma-vpn/) is that year.
+People search this price when they want a year of VPN without a card checkout, and when a monthly shared login is the wrong length. The row on our HMA VPN page is that year.
 
 ## What is the HMA VPN key price in Pakistan?
 
@@ -43,7 +43,7 @@ Use the key when:
 
 Do not buy the key when:
 
-- You wanted the login on an email you already use, with Nord-style activation. That is [NordVPN](/tools/nordvpn/), Rs 2,500 for monthly access on your email, original price Rs 4,500. Nord's listing describes access on up to 10 devices. Its specs name 6,000-plus servers, a threat-block engine, and private double-hop. It is one month, not a year. A year of Nord is not this HMA row.
+- You wanted the login on an email you already use, with Nord-style activation. That is NordVPN, Rs 2,500 for monthly access on your email, original price Rs 4,500. Nord's listing describes access on up to 10 devices. Its specs name 6,000-plus servers, a threat-block engine, and private double-hop. It is one month, not a year. A year of Nord is not this HMA row.
 - You only need a few days of browsing and Rs 5,500 is more than that job. The shared Surfshark month is the budget row, with the limits that page explains. Do not buy a year to cover a weekend.
 - You cannot install the HMA app on the device you actually use. Ask on WhatsApp about the device before you pay. A key you cannot enter is not a working VPN.
 
@@ -59,7 +59,7 @@ The warranty is 12 months on this row. If the key fails to redeem, or the app wi
 
 ## How to order the yearly key
 
-1. Open the [HMA page](/tools/hma-vpn/) and confirm the only priced row is the yearly key at Rs 5,500.
+1. Open the HMA page and confirm the only priced row is the yearly key at Rs 5,500.
 2. Message WhatsApp +92 344 5739206. Pay in PKR or, outside Pakistan, in USDT after we confirm the amount.
 3. Send the payment screenshot. The [delivery policy](/delivery-policy/) says most orders are ready within 5–30 minutes after payment is confirmed.
 4. Install the HMA app on the device you will actually use. Choose the path for a purchase you already made. Enter the key. Do this while you still have the chat open.

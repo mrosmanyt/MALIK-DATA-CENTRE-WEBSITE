@@ -11,7 +11,7 @@ tools: nordvpn, surfshark-vpn
 answer: NordVPN is Rs 2,500 for monthly access on your own email. Surfshark's shared month is Rs 400, a separate 2-month account is Rs 1,900, and a 2-month coupon is Rs 850. NordVPN's terms allow 10 devices at once. Surfshark's site says unlimited simultaneous devices on a paid plan. Choose NordVPN when the login must be yours. Use the shared Surfshark month for ordinary browsing, and leave its password unchanged.
 ---
 
-NordVPN and Surfshark are both paid VPNs. In Pakistan the choice is the rupee price against whose email the account sits on. A shorter table is on our [NordVPN vs Surfshark comparison](/comparisons/nordvpn-vs-surfshark/). This guide adds the 2-month Surfshark account, the coupon, and the rules for a shared login.
+NordVPN and Surfshark are both paid VPNs. In Pakistan the choice is the rupee price against whose email the account sits on. A shorter table is on our NordVPN vs Surfshark comparison. This guide adds the 2-month Surfshark account, the coupon, and the rules for a shared login.
 
 ## NordVPN vs Surfshark: our prices
 
@@ -28,7 +28,7 @@ NordVPN's listed original price is Rs 4,500. The shared Surfshark month lists an
 
 The monthly Surfshark plan is the budget row. The 2-month account is a separate ready-made login with a full warranty. The coupon is a code, not that account. Name the row when you order, because "Surfshark for two months" can mean either the account or the coupon.
 
-Live cards are on the [NordVPN page](/tools/nordvpn/) and the [Surfshark VPN page](/tools/surfshark-vpn/).
+Live cards are on the NordVPN page and the Surfshark VPN page.
 
 You pay with EasyPaisa, JazzCash, NayaPay, UPaisa, bank transfer, or USDT outside Pakistan. The steps match our guide to [buying AI tools in Pakistan without a credit card](/blog/buy-ai-tools-pakistan-without-credit-card.html).
 
@@ -42,7 +42,7 @@ You pay with EasyPaisa, JazzCash, NayaPay, UPaisa, bank transfer, or USDT outsid
 
 **Surfshark 2-month coupon, Rs 850.** A coupon, delivered on WhatsApp, separate from the 2-month account. The warranty on this row is confirmed on WhatsApp. A coupon is a code you redeem, not a username we keep logging into for you. Ask where it is redeemed before you pay, and redeem it on an email you control if the instructions say so.
 
-If you want a yearly VPN key instead of a monthly email login, [HMA VPN](/tools/hma-vpn/) is Rs 5,500 for a yearly licence key, with a listed original price of Rs 12,000. Our HMA specs say 1,100+ servers and support for up to 5 devices. That is a third product, for someone who wants a key in the HMA app for a year. It is not a cheaper NordVPN.
+If you want a yearly VPN key instead of a monthly email login, HMA VPN is Rs 5,500 for a yearly licence key, with a listed original price of Rs 12,000. Our HMA specs say 1,100+ servers and support for up to 5 devices. That is a third product, for someone who wants a key in the HMA app for a year. It is not a cheaper NordVPN.
 
 ## Devices and what the companies publish
 

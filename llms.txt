@@ -59,9 +59,6 @@ Prices last changed: 2026-11-29
 - [Zoom Pro](https://www.malikdatacentre.store/tools/zoom-pro/)
 - [Microsoft 365](https://www.malikdatacentre.store/tools/microsoft-office-365/)
 - [Windows 10/11 Pro Key](https://www.malikdatacentre.store/tools/windows-pro-key/)
-- [NordVPN](https://www.malikdatacentre.store/tools/nordvpn/)
-- [Surfshark VPN](https://www.malikdatacentre.store/tools/surfshark-vpn/)
-- [HMA VPN](https://www.malikdatacentre.store/tools/hma-vpn/)
 - [Claude API Tokens](https://www.malikdatacentre.store/tools/claude-api-tokens/)
 - [Claude and Codex Credits](https://www.malikdatacentre.store/tools/claude-codex/)
 - [Render Credits](https://www.malikdatacentre.store/tools/render/)
@@ -130,9 +127,6 @@ Prices last changed: 2026-11-29
 - [Zoom Pro](https://www.malikdatacentre.store/tools/zoom-pro/): from Rs 1,500 ($5.40) — Monthly Access Rs 1,500 / $5.40 (Premium Account Login)
 - [Microsoft 365](https://www.malikdatacentre.store/tools/microsoft-office-365/): from Rs 9,150 ($32.94) — 12 Months Plan Rs 29,900 / $107.64 (Activated on Client Email); 12 Months Plan Rs 9,150 / $32.94 (Admin Access)
 - [Windows 10/11 Pro Key](https://www.malikdatacentre.store/tools/windows-pro-key/): from Rs 2,000 ($7.20) — Lifetime License Rs 2,000 / $7.20 (Instant Retail Key)
-- [NordVPN](https://www.malikdatacentre.store/tools/nordvpn/): from Rs 2,500 ($9) — Monthly Access Rs 2,500 / $9 (Activated on Client Email)
-- [Surfshark VPN](https://www.malikdatacentre.store/tools/surfshark-vpn/): from Rs 400 ($1.44) — Monthly Access Rs 400 / $1.44 (Shared Premium Account); 2 Months Plan Rs 1,900 / $6.84 (Ready-Made Account); 2 Months Coupon Rs 850 / $3.06 (Coupon Delivery)
-- [HMA VPN](https://www.malikdatacentre.store/tools/hma-vpn/): from Rs 5,500 ($19.80) — Yearly License Key Rs 5,500 / $19.80 (License Key Delivery)
 - [Claude API Tokens](https://www.malikdatacentre.store/tools/claude-api-tokens/): price on request — Claude 10M API Tokens: API Key Pack, price on request (API Key Access); Claude API 10M Tokens: 1 Day, price on request (API Key Access); Claude API 50M Tokens: 1 Day, price on request (API Key Access); Claude API 100M Tokens: 1 Day, price on request (API Key Access); Claude API 100M Tokens: 3 Days, price on request (API Key Access); Claude API 200M Tokens: 1 Day, price on request (API Key Access); Claude API 500M Tokens: 1 Day, price on request (API Key Access); Claude API 1B Credits: 7 Days, price on request (API Key Access); Claude API 1B Tokens: 30 Days, price on request (API Key Access); Claude API $500 Credits: Credit pack, price on request (API Key Access); Claude API $50 Token: 1 Month, price on request (API Key Access); Claude Kiro API $100: 1 Month, price on request (API Key Access); Claude Kiro API $200: 1 Month, price on request (API Key Access)
 - [Claude and Codex Credits](https://www.malikdatacentre.store/tools/claude-codex/): price on request — Claude and Codex $100 Credits: 7 Days, price on request (API Key Access)
 - [Render Credits](https://www.malikdatacentre.store/tools/render/): from Rs 2,500 ($9) — Credit coupon Rs 2,500 / $9 (Coupon Delivery)
@@ -206,7 +200,6 @@ Prices last changed: 2026-11-29
 - [Gemini Pro vs Google AI Ultra](https://www.malikdatacentre.store/comparisons/gemini-pro-vs-google-ai-ultra/)
 - [Cursor vs Replit vs Lovable](https://www.malikdatacentre.store/comparisons/cursor-vs-replit-vs-lovable/)
 - [ElevenLabs vs HeyGen](https://www.malikdatacentre.store/comparisons/elevenlabs-vs-heygen/)
-- [NordVPN vs Surfshark](https://www.malikdatacentre.store/comparisons/nordvpn-vs-surfshark/)
 
 ## Free tools
 

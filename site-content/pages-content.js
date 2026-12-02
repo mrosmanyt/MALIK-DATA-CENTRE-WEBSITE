@@ -160,24 +160,6 @@ exports.comparisons = [
       ["Courses and presenter-style videos", "heygen"]
     ],
     faqs: []
-  },
-  {
-    slug: "nordvpn-vs-surfshark",
-    title: "NordVPN vs Surfshark: Which VPN Should You Buy in 2026?",
-    short: "NordVPN vs Surfshark",
-    lead: "Both are well-known premium VPNs. The choice usually comes down to budget and whether you want the account on your own email.",
-    cols: ["nordvpn", "surfshark-vpn"],
-    rows: [
-      ["Access type", "Activated on your own email", "Shared premium account"],
-      ["Best for", "Privacy-focused users and freelancers", "Lowest-cost premium VPN"],
-      ["Devices", "Several devices", "Many devices"],
-      ["Duration", "Monthly", "Monthly"]
-    ],
-    verdict: [
-      ["Freelancers who want their own account", "nordvpn"],
-      ["Budget buyers", "surfshark-vpn"]
-    ],
-    faqs: []
   }
 ];
 

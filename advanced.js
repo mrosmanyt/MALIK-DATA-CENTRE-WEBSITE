@@ -185,7 +185,7 @@
             var ql = q.toLowerCase();
             // greetings
             if (/^(hi|hello|hey|salam|asalam|aoa|assalam)/i.test(ql.trim()))
-                return "Hello! \u{1F44B} I'm the Malik AI Assistant. Which premium tool or subscription are you interested in? (ChatGPT, Grok, Canva, Adobe, YouTube, VPN...)";
+                return "Hello! \u{1F44B} I'm the Malik AI Assistant. Which premium tool or subscription are you interested in? (ChatGPT, Grok, Canva, Adobe, YouTube...)";
             // payment
             if (/(payment|pay|easypaisa|jazz|bank|kaise.*paise|how.*pay)/i.test(ql))
                 return "We accept: ✅ EasyPaisa, ✅ JazzCash, ✅ Meezan Bank, ✅ Bank Transfer, and USDT for overseas buyers. Payment details are shared on WhatsApp when you order. Ready to order? <a class='ai-wa' href='" + waLink("Hello! I need payment details for my order.") + "' target='_blank'><i class='fa-brands fa-whatsapp'></i> WhatsApp</a>";

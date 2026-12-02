@@ -439,34 +439,7 @@ module.exports = [
     bestFor: ["New PC builds", "Upgrading Windows Home to Pro", "Removing the Activate Windows watermark"],
     included: ["Windows 10/11 Pro retail key", "Lifetime activation", "Activation steps sent on WhatsApp"],
     faqs: [["Will it upgrade Windows Home to Pro?", "Yes. Enter the key in Settings > System > Activation and Windows upgrades to Pro."]],
-    related: ["microsoft-office-365", "nordvpn", "xbox-gift"]
-  },
-  {
-    slug: "nordvpn", logo: "nordvpn.svg", name: "NordVPN", cat: "vpn-security", icon: "fa-solid fa-shield-halved",
-    ids: ["nordvpn-monthly"], official: "https://nordvpn.com/",
-    intro: "NordVPN encrypts your connection on public Wi-Fi and gives you fast servers in many countries, activated on your own email.",
-    bestFor: ["Freelancers working on public Wi-Fi", "Privacy-conscious users", "Travellers"],
-    included: ["Fast servers worldwide", "Threat Protection", "Multiple devices", "Activated on your own email"],
-    faqs: [["How many devices?", "NordVPN supports several simultaneous devices on one account."]],
-    related: ["surfshark-vpn", "hma-vpn", "windows-pro-key"]
-  },
-  {
-    slug: "surfshark-vpn", logo: "surfshark.svg", name: "Surfshark VPN", cat: "vpn-security", icon: "fa-solid fa-water",
-    ids: ["surfshark-monthly", "surfshark-2m", "surfshark-2m-coupon"], official: "https://surfshark.com/",
-    intro: "Surfshark is a budget VPN that works on unlimited devices. The monthly plan is a shared login. A separate 2-month account includes full warranty.",
-    bestFor: ["Budget buyers", "Families with many devices"],
-    included: ["Monthly access", "Servers in many countries", "Shared premium account"],
-    faqs: [["Is a shared account safe?", "A VPN account only stores your connection settings, not your files. For full privacy, choose NordVPN on your own email."]],
-    related: ["nordvpn", "hma-vpn", "windows-pro-key"]
-  },
-  {
-    slug: "hma-vpn", logo: "hma.webp", name: "HMA VPN", cat: "vpn-security", icon: "fa-solid fa-key",
-    ids: ["key-hma"], official: "https://www.hidemyass.com/",
-    intro: "HMA VPN yearly licence key, delivered digitally for activation in the HMA app.",
-    bestFor: ["Users who want a full year of VPN", "Windows and Android users"],
-    included: ["Yearly licence key", "Key delivered on WhatsApp", "Activation steps included"],
-    faqs: [["Where do I enter the key?", "Open the HMA app, choose 'Already purchased' and enter the licence key."]],
-    related: ["nordvpn", "surfshark-vpn", "windows-pro-key"]
+    related: ["microsoft-office-365", "xbox-gift", "google-storage"]
   },
   {
     slug: "claude-api-tokens", logo: "claude.svg", name: "Claude API Tokens", cat: "ai-chat", icon: "fa-solid fa-plug",

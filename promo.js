@@ -29,7 +29,7 @@
             "Super Grok + X Premium+", "ChatGPT Go", "Gemini Advanced",
             "Canva Pro Yearly", "CapCut Pro", "Adobe Full Bundle Plan",
             "YouTube Premium", "Cursor Pro Monthly", "ElevenLabs Creator",
-            "Lovable Pro Monthly", "NordVPN", "HeyGen Creator Plan"
+            "Lovable Pro Monthly", "HeyGen Creator Plan"
         ];
     }
     const rand = (arr) => arr[Math.floor(Math.random() * arr.length)];

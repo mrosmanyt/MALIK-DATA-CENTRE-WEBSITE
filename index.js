@@ -652,30 +652,6 @@ const TOOLS_DATABASE = [
         icon: `<svg width="24" height="24" fill="#0078D4" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.88 12.04q0 .45-.11.87-.1.41-.33.74-.22.33-.58.52-.37.2-.87.2t-.85-.2q-.35-.21-.57-.55-.22-.33-.33-.75-.1-.42-.1-.86t.1-.87q.1-.43.34-.76.22-.34.59-.54.36-.2.87-.2t.86.2q.35.21.57.55.22.34.31.77.1.43.1.88zM24 12v9.38q0 .46-.33.8-.33.32-.8.32H7.13q-.46 0-.8-.33-.32-.33-.32-.8V18H1q-.41 0-.7-.3-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h6.5V2.55q0-.44.3-.75.3-.3.75-.3h12.9q.44 0 .75.3.3.3.3.75V10.85l1.24.72h.01q.1.07.18.18.07.12.07.25zm-6-8.25v3h3v-3zm0 4.5v3h3v-3zm0 4.5v1.83l3.05-1.83zm-5.25-9v3h3.75v-3zm0 4.5v3h3.75v-3zm0 4.5v2.03l2.41 1.5 1.34-.8v-2.73zM9 3.75V6h2l.13.01.12.04v-2.3zM5.98 15.98q.9 0 1.6-.3.7-.32 1.19-.86.48-.55.73-1.28.25-.74.25-1.61 0-.83-.25-1.55-.24-.71-.71-1.24t-1.15-.83q-.68-.3-1.55-.3-.92 0-1.64.3-.71.3-1.2.85-.5.54-.75 1.3-.25.74-.25 1.63 0 .85.26 1.56.26.72.74 1.23.48.52 1.17.81.69.3 1.56.3zM7.5 21h12.39L12 16.08V17q0 .41-.3.7-.29.3-.7.3H7.5zm15-.13v-7.24l-5.9 3.54Z"/></svg>`
     },
     {
-        id: "nordvpn-monthly",
-        name: "Nord VPN",
-        category: "vpn-security",
-        duration: "Monthly Access",
-        price: 2500,
-        originalPrice: 4500,
-        setup: "Activated on Client Email",
-        desc: "Unlock secure virtual networks. Features high-speed server tunnels, Threat Protection malware blocking, and access on up to 10 devices.",
-        specs: ["Activated on Client Email", "6,000+ Fast Servers Access", "Advanced threat block engine", "Private double-hop VPN"],
-        icon: `<svg width="24" height="24" fill="#4687FF" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2.2838 21.5414A11.9866 11.9866 0 010 14.4832C0 7.8418 5.3727 2.4586 12 2.4586c6.6279 0 12 5.3832 12 12.0246a11.9853 11.9853 0 01-2.2838 7.0582l-5.7636-9.3783-.5565.9419.5645 2.6186L12 8.9338l-2.45 4.1447.5707 2.6451-2.0764-3.5555-5.7605 9.3733z"/></svg>`
-    },
-    {
-        id: "surfshark-monthly",
-        name: "Surfshark VPN",
-        category: "vpn-security",
-        duration: "Monthly Access",
-        price: 400,
-        originalPrice: 1500,
-        setup: "Shared Premium Account",
-        desc: "High-speed browsing VPN featuring unlimited simultaneous device installations, CleanWeb advertisement block, and strict no-logs protocols.",
-        specs: ["Fast Shared Account Profile", "CleanWeb ads blocking utility", "3,200+ secure server locations", "Unlimited device connections"],
-        icon: `<svg width="24" height="24" fill="#1EBFBF" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.47 0C7.815.2 6.3 2.293 5.872 3.43c-1.615 4.866-3.127 14.325-3.33 15.662-.201 1.31-.228 2.119-.228 2.119 0 .328.026.705.102 1.059.454 1.286 1.792 2.37 4.768 1.287a192.353 192.353 0 0 0 9.533-4.44c1.387-.807 3.227-2.32 4.236-4.312.404-.807.682-1.716.733-2.65v-.452c-.026-2.295-.052-4.692-.204-7.013 0 0-.125-1.488-.2-2.017-.076-.53-.177-.733-.177-.733C20.626.906 19.693.38 18.71.126 18.23.026 17.7.024 17.095 0Zm4.692 4.44h.252c.277 0 .48.2.48.452V6.53c0 .252-.203.455-.48.455h-.252c-1.589 0-2.875 1.26-2.875 2.8v2.498c0 2.976-2.472 5.37-5.498 5.37h-.254c-.277 0-.478-.2-.478-.452v-1.64c0-.253.226-.454.478-.454h.254c1.589 0 2.875-1.262 2.875-2.8V9.81c0-2.977 2.472-5.373 5.498-5.373z"/></svg>`
-    },
-    {
         id: "adobe-12m",
         name: "Adobe Full Bundle Plan",
         category: "creative",
@@ -770,18 +746,6 @@ const TOOLS_DATABASE = [
         desc: "Unlock Picsart Pro advanced AI image generation, design templates, photo filters, custom fonts, and high-res exports.",
         specs: ["Full Premium assets access", "AI Design Studio Tools", "No ads or watermarks", "11 Months Duration Support"],
         icon: `<svg width="24" height="24" fill="#C209C1" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.999 0h-.012c-2.21 0-4.3.863-5.888 2.432-.15.148-.428.458-.428.458-.096.11-.188.22-.276.334l-.036.047a8.683 8.683 0 0 0-1.836 5.016v15.41a.32.32 0 0 0 .05.17.304.304 0 0 0 .254.133h2.881a.303.303 0 0 0 .305-.304v-7.843c0-.054.037-.08.053-.087a.1.1 0 0 1 .104.008 8.293 8.293 0 0 0 4.815 1.525c1.32 0 2.547-.305 3.68-.86 2.847-1.392 4.812-4.356 4.812-7.793 0-4.78-3.796-8.645-8.478-8.645zm-.013 13.994c-2.841 0-5.152-2.396-5.152-5.34 0-2.946 2.31-5.342 5.152-5.342 2.841 0 5.152 2.396 5.152 5.341 0 2.945-2.31 5.341-5.152 5.341z"/></svg>`
-    },
-    {
-        id: "key-hma",
-        name: "HMA VPN Key",
-        category: "vpn-security",
-        duration: "Yearly License Key",
-        price: 5500,
-        originalPrice: 12000,
-        setup: "License Key Delivery",
-        desc: "Official HideMyAss (HMA) VPN subscription activation retail license key. Access global high-speed servers.",
-        specs: ["Secure encryption tunnels", "Access 1100+ servers", "Supports up to 5 devices", "12 Months Full Warranty"],
-        icon: `<img src="/assets/logos/hma.webp" alt="HMA VPN Key logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
     },
     {
         id: "windows-activation-key",
@@ -1592,18 +1556,6 @@ const TOOLS_DATABASE = [
         icon: `<img src="/assets/logos/elevenlabs.svg" alt="ElevenLabs logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
     },
     {
-        id: "surfshark-2m",
-        name: "Surfshark VPN",
-        category: "vpn-security",
-        duration: "2 Months Plan",
-        price: 1900,
-        originalPrice: 1900,
-        setup: "Ready-Made Account",
-        desc: "Surfshark VPN account for 2 months with full warranty. A longer plan than the monthly shared login.",
-        specs: ["Surfshark VPN account", "2 months access", "Full warranty", "Setup help on WhatsApp"],
-        icon: `<img src="/assets/logos/surfshark.svg" alt="Surfshark logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
-    },
-    {
         id: "notion-business-3m",
         name: "Notion Business",
         category: "creative",
@@ -1782,18 +1734,6 @@ const TOOLS_DATABASE = [
         desc: "A three-plan LinkedIn menu with no single price. The Career, Business and Sales Navigator rows on this page keep their own PKR prices.",
         specs: ["Three LinkedIn plans in one menu", "Price on request", "Separate from the priced vouchers", "Applied on your own profile"],
         icon: `<img src="/assets/logos/linkedin.svg" alt="LinkedIn logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
-    },
-    {
-        id: "surfshark-2m-coupon",
-        name: "Surfshark VPN",
-        category: "vpn-security",
-        duration: "2 Months Coupon",
-        price: 850,
-        originalPrice: 850,
-        setup: "Coupon Delivery",
-        desc: "A Surfshark coupon for 2 months. This is a coupon, not the 2-month ready-made account listed separately.",
-        specs: ["2-month Surfshark coupon", "Coupon delivered on WhatsApp", "Separate from the 2-month account", "Warranty confirmed on WhatsApp"],
-        icon: `<img src="/assets/logos/surfshark.svg" alt="Surfshark logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
     },
     {
         id: "manus-pro-1m",
@@ -2530,7 +2470,7 @@ function getCategoryLabel(categoryId) {
         "ai-coding": "AI Coding & Dev",
         "creative": "Design & Creative",
         "video-audio": "AI Video & Audio",
-        "vpn-security": "VPNs & Security",
+        "vpn-security": "Software & Security",
         "entertainment": "Entertainment"
     };
     return categories[categoryId] || categoryId;

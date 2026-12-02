@@ -63,7 +63,7 @@ const CAT = {
   "ai-coding": "AI Coding & Dev",
   "creative": "Design & Creative",
   "video-audio": "AI Video & Audio",
-  "vpn-security": "Software, VPN & Security",
+  "vpn-security": "Software & Security",
   "entertainment": "Entertainment & Learning"
 };
 const CAT_ICON = {
@@ -689,7 +689,7 @@ function finderHtml() {
           <option value="video-audio">AI video &amp; voice</option>
           <option value="creative">Design, docs &amp; productivity</option>
           <option value="entertainment">Streaming, learning &amp; meetings</option>
-          <option value="vpn-security">Windows, Office &amp; VPN</option>
+          <option value="vpn-security">Windows &amp; Office</option>
         </select></div>
       <div><label for="f-budget">Budget</label>
         <select id="f-budget" name="budget">
@@ -922,7 +922,7 @@ function buildPolicies() {
     inner: rel => `
 <p>How orders, payment and warranty work is written out on the <a href="${rel}about/">about page</a>. Pakistan buying steps are on <a href="${rel}buy-ai-tools-in-pakistan/">buy AI tools in Pakistan</a>, and orders from other countries are on <a href="${rel}buy-ai-tools-online/">buy AI tools online</a>.</p>
 <section class="pg-section"><h2>What we do</h2>
-<p>We sell AI assistants, coding tools, AI video and voice tools, design software, productivity apps, VPNs and entertainment subscriptions, with clear prices and a written warranty, delivered worldwide. We also offer <a href="${rel}ai-automation-services/">AI automation</a>, <a href="${rel}social-media-services/">social media services</a> and <a href="${rel}enterprise-ai-api-credits/">API credits</a> for businesses.</p></section>
+<p>We sell AI assistants, coding tools, AI video and voice tools, design software, productivity apps and entertainment subscriptions, with clear prices and a written warranty, delivered worldwide. We also offer <a href="${rel}ai-automation-services/">AI automation</a>, <a href="${rel}social-media-services/">social media services</a> and <a href="${rel}enterprise-ai-api-credits/">API credits</a> for businesses.</p></section>
 <section class="pg-section"><h2>How we work</h2>
 <ul class="pg-checks">
 <li><i class="fa-solid fa-circle-check"></i><span><strong style="color:var(--text-main)">Clear labels.</strong> Every plan shows its duration, access type (private, invitation or shared) and warranty before you pay.</span></li>
@@ -1367,7 +1367,7 @@ function buildGeoPages() {
   </section>
   <div class="pg-prose">
     <section class="pg-section"><h2>What this store sells</h2>
-    <p>The catalog covers AI chat plans, coding and automation tools, design and video tools, VPNs, office software and learning subscriptions. Each plan page states the duration, the access type and the warranty. A second desk, <a href="${rel}tours/">MALIK TOURS</a>, handles travel questions on WhatsApp +92 344 5739206. <a href="${rel}design/">Postly Design Studio</a> is a free browser tool for thumbnails, ads and cards.</p>
+    <p>The catalog covers AI chat plans, coding and automation tools, design and video tools, office software and learning subscriptions. Each plan page states the duration, the access type and the warranty. A second desk, <a href="${rel}tours/">MALIK TOURS</a>, handles travel questions on WhatsApp +92 344 5739206. <a href="${rel}design/">Postly Design Studio</a> is a free browser tool for thumbnails, ads and cards.</p>
     <p>Business services, quoted on WhatsApp, are <a href="${rel}ai-automation-services/">AI automation</a>, <a href="${rel}social-media-services/">social media services</a> and <a href="${rel}enterprise-ai-api-credits/">enterprise API credits</a>.</p></section>
     <section class="pg-section"><h2>How an order is handled</h2>
     <ul class="pg-checks">

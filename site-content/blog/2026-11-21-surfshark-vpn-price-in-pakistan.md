@@ -11,7 +11,7 @@ tools: surfshark-vpn, nordvpn
 answer: Surfshark VPN at Malik Data Centre is Rs 400 for a shared monthly login, Rs 1,900 for a 2-month ready-made account, or Rs 850 for a 2-month coupon. The shared month lists an original price of Rs 1,500. The coupon is not the account. When the login must sit on your own email, NordVPN is Rs 2,500 for a month.
 ---
 
-The Surfshark VPN price in Pakistan depends on which of the three rows you mean. On our [Surfshark page](/tools/surfshark-vpn/) the shared month is Rs 400, the 2-month ready-made account is Rs 1,900, and the 2-month coupon is Rs 850. Those are different products. A shared login is the budget way to open the app. A ready-made account is a login we hand to you for two months. A coupon is a code, and it is not the account listed beside it.
+The Surfshark VPN price in Pakistan depends on which of the three rows you mean. On our Surfshark page the shared month is Rs 400, the 2-month ready-made account is Rs 1,900, and the 2-month coupon is Rs 850. Those are different products. A shared login is the budget way to open the app. A ready-made account is a login we hand to you for two months. A coupon is a code, and it is not the account listed beside it.
 
 This page is the price and the rule for each row. A side-by-side with NordVPN, including device notes, is already in [NordVPN vs Surfshark in Pakistan](/blog/nordvpn-vs-surfshark-pakistan.html). Use that comparison when you are still choosing the brand. Use this page when you have chosen Surfshark and need the rupee row.
 
@@ -44,7 +44,7 @@ Do not do these on the Rs 400 row:
 3. Do not use the shared month as the account you will still need in month three. It is monthly access. When it ends, the login is not a 2-month account you forgot to upgrade.
 4. Do not message us a new password you set yourself and expect the warranty on the 2-month account to apply. That warranty line is on the Rs 1,900 row.
 
-If the work is a client laptop, a trip, or anything you would not want tied to a login you do not control, skip the shared month. Buy the 2-month ready-made account, or buy [NordVPN](/tools/nordvpn/) at Rs 2,500 for monthly access activated on your email. NordVPN's listing describes access on up to 10 devices. Its specs name 6,000-plus servers, a threat-block engine, and private double-hop. The original price on that row is Rs 4,500. It is one month on your email, not a Surfshark coupon.
+If the work is a client laptop, a trip, or anything you would not want tied to a login you do not control, skip the shared month. Buy the 2-month ready-made account, or buy NordVPN at Rs 2,500 for monthly access activated on your email. NordVPN's listing describes access on up to 10 devices. Its specs name 6,000-plus servers, a threat-block engine, and private double-hop. The original price on that row is Rs 4,500. It is one month on your email, not a Surfshark coupon.
 
 ## Account, coupon, or the shared month
 
@@ -56,11 +56,11 @@ The 2-month account at Rs 1,900 is the row when you want a ready-made Surfshark 
 
 The coupon at Rs 850 is a code for two months. The catalog says it is separate from the 2-month account. Buy it when you will apply a coupon, not when you want us to hand you a finished login. If you have no Surfshark account to apply it to, say that before you pay. A code without a place to redeem it is not the Rs 1,900 account.
 
-There is no 12-month Surfshark row on the tool page. Do not pay a yearly figure from a chat unless it is one of these three prices or a written quote that names a different product. [HMA VPN](/tools/hma-vpn/) is the yearly key on this store, at Rs 5,500, if a year is the actual requirement. That is a licence key, not a Surfshark login.
+There is no 12-month Surfshark row on the tool page. Do not pay a yearly figure from a chat unless it is one of these three prices or a written quote that names a different product. HMA VPN is the yearly key on this store, at Rs 5,500, if a year is the actual requirement. That is a licence key, not a Surfshark login.
 
 ## How to order and what to check
 
-1. Open the [Surfshark page](/tools/surfshark-vpn/) and point at one row.
+1. Open the Surfshark page and point at one row.
 2. Message WhatsApp +92 344 5739206 with the duration and the access type. Pay and send the screenshot. The [delivery policy](/delivery-policy/) says most orders are ready within 5–30 minutes after payment is confirmed. A bank transfer can take longer to show than a wallet payment.
 3. On the shared month, sign in with the details we send. Do not change them. Connect once, open a normal site, and disconnect. That is the test.
 4. On the 2-month account, sign in and read the plan name and the time left. Screenshot that screen the same day.

@@ -52,7 +52,7 @@ Buy neither on a guess about speed. A VPN's speed depends on the server you pick
 
 ## How to order
 
-1. Open [Surfshark VPN](/tools/surfshark-vpn/) or [NordVPN](/tools/nordvpn/) and point at the row you want.
+1. Open Surfshark VPN or NordVPN and point at the row you want.
 2. Message WhatsApp +92 344 5739206 with the plan name — for Surfshark, name the monthly, coupon or 2-month row; for NordVPN, confirm it is the monthly activation on your email.
 3. Pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer in Pakistan. Outside Pakistan, pay in USDT via Binance after we confirm the amount.
 4. Send the payment screenshot. The [delivery policy](/delivery-policy/) says most orders are ready within 5–30 minutes after payment is confirmed.

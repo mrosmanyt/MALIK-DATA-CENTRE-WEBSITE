@@ -497,7 +497,7 @@
       },
       {
         "id": "vpn-security",
-        "label": "VPNs & Security"
+        "label": "Software & Security"
       },
       {
         "id": "ai-coding",
@@ -1133,36 +1133,6 @@
         "image": ""
       },
       {
-        "id": "nordvpn-monthly",
-        "name": "Nord VPN",
-        "category": "vpn-security",
-        "duration": "Monthly Access",
-        "price": 2500,
-        "originalPrice": 4500,
-        "setup": "Activated on Client Email",
-        "desc": "Unlock secure virtual networks. Features high-speed server tunnels, Threat Protection malware blocking, and access on up to 10 devices.",
-        "specs": "Activated on Client Email\n6,000+ Fast Servers Access\nAdvanced threat block engine\nPrivate double-hop VPN",
-        "stock": "in",
-        "ribbon": "",
-        "badge": "",
-        "image": ""
-      },
-      {
-        "id": "surfshark-monthly",
-        "name": "Surfshark VPN",
-        "category": "vpn-security",
-        "duration": "Monthly Access",
-        "price": 400,
-        "originalPrice": 1500,
-        "setup": "Shared Premium Account",
-        "desc": "High-speed browsing VPN featuring unlimited simultaneous device installations, CleanWeb advertisement block, and strict no-logs protocols.",
-        "specs": "Fast Shared Account Profile\nCleanWeb ads blocking utility\n3,200+ secure server locations\nUnlimited device connections",
-        "stock": "in",
-        "ribbon": "",
-        "badge": "",
-        "image": ""
-      },
-      {
         "id": "adobe-12m",
         "name": "Adobe Full Bundle Plan",
         "category": "creative",
@@ -1277,21 +1247,6 @@
         "setup": "Activated on Client Email",
         "desc": "Unlock Picsart Pro advanced AI image generation, design templates, photo filters, custom fonts, and high-res exports.",
         "specs": "Full Premium assets access\nAI Design Studio Tools\nNo ads or watermarks\n11 Months Duration Support",
-        "stock": "in",
-        "ribbon": "",
-        "badge": "",
-        "image": ""
-      },
-      {
-        "id": "key-hma",
-        "name": "HMA VPN Key",
-        "category": "vpn-security",
-        "duration": "Yearly License Key",
-        "price": 5500,
-        "originalPrice": 12000,
-        "setup": "License Key Delivery",
-        "desc": "Official HideMyAss (HMA) VPN subscription activation retail license key. Access global high-speed servers.",
-        "specs": "Secure encryption tunnels\nAccess 1100+ servers\nSupports up to 5 devices\n12 Months Full Warranty",
         "stock": "in",
         "ribbon": "",
         "badge": "",
@@ -2302,21 +2257,6 @@
         "image": ""
       },
       {
-        "id": "surfshark-2m",
-        "name": "Surfshark VPN",
-        "category": "vpn-security",
-        "duration": "2 Months Plan",
-        "price": 1900,
-        "originalPrice": 1900,
-        "setup": "Ready-Made Account",
-        "desc": "Surfshark VPN account for 2 months with full warranty. A longer plan than the monthly shared login.",
-        "specs": "Surfshark VPN account\n2 months access\nFull warranty\nSetup help on WhatsApp",
-        "stock": "in",
-        "ribbon": "",
-        "badge": "",
-        "image": ""
-      },
-      {
         "id": "notion-business-3m",
         "name": "Notion Business",
         "category": "creative",
@@ -2527,21 +2467,6 @@
         "setup": "Plan confirmed on WhatsApp",
         "desc": "A three-plan LinkedIn menu with no single price. The Career, Business and Sales Navigator rows on this page keep their own PKR prices.",
         "specs": "Three LinkedIn plans in one menu\nPrice on request\nSeparate from the priced vouchers\nApplied on your own profile",
-        "stock": "in",
-        "ribbon": "",
-        "badge": "",
-        "image": ""
-      },
-      {
-        "id": "surfshark-2m-coupon",
-        "name": "Surfshark VPN",
-        "category": "vpn-security",
-        "duration": "2 Months Coupon",
-        "price": 850,
-        "originalPrice": 850,
-        "setup": "Coupon Delivery",
-        "desc": "A Surfshark coupon for 2 months. This is a coupon, not the 2-month ready-made account listed separately.",
-        "specs": "2-month Surfshark coupon\nCoupon delivered on WhatsApp\nSeparate from the 2-month account\nWarranty confirmed on WhatsApp",
         "stock": "in",
         "ribbon": "",
         "badge": "",
@@ -3957,12 +3882,6 @@
         "image": ""
       },
       {
-        "path": "/comparisons/nordvpn-vs-surfshark/",
-        "title": "NordVPN vs Surfshark: Which VPN Should You Buy in 2026? | MALIK DATA CENTRE",
-        "description": "Both are well-known premium VPNs. The choice usually comes down to budget and whether you want the account on your own email.",
-        "image": ""
-      },
-      {
         "path": "/contact-us/",
         "title": "Contact Us | MALIK DATA CENTRE",
         "description": "Contact MALIK DATA CENTRE on WhatsApp (+92 344 5739206, +92 344 5739206) or email for orders, setup help and warranty claims.",
@@ -4269,12 +4188,6 @@
         "image": ""
       },
       {
-        "path": "/tools/hma-vpn/",
-        "title": "Buy HMA VPN in Pakistan & Worldwide | From $19.80 | MALIK DATA CENTRE",
-        "description": "Buy HMA VPN in Pakistan or worldwide from $19.80 (Rs 5,500). 1 plan. Pay with USDT from any country, or EasyPaisa, JazzCash or bank transfer in Pakistan. WhatsApp activation in 5–30 minutes.",
-        "image": ""
-      },
-      {
         "path": "/tools/ideogram/",
         "title": "Buy Ideogram Plus in Pakistan & Worldwide | From $8.64 | MALIK DATA CENTRE",
         "description": "Buy Ideogram Plus in Pakistan or worldwide from $8.64 (Rs 2,400). 1 plan. Pay with USDT from any country, or EasyPaisa, JazzCash or bank transfer in Pakistan. WhatsApp activation in 5–30 minutes.",
@@ -4335,12 +4248,6 @@
         "image": ""
       },
       {
-        "path": "/tools/nordvpn/",
-        "title": "Buy NordVPN in Pakistan & Worldwide | From $9 | MALIK DATA CENTRE",
-        "description": "Buy NordVPN in Pakistan or worldwide from $9 (Rs 2,500). 1 plan. Pay with USDT from any country, or EasyPaisa, JazzCash or bank transfer in Pakistan. WhatsApp activation in 5–30 minutes.",
-        "image": ""
-      },
-      {
         "path": "/tools/notion-business/",
         "title": "Buy Notion Business in Pakistan & Worldwide | From $4.50 | MALIK DATA CENTRE",
         "description": "Buy Notion Business in Pakistan or worldwide from $4.50 (Rs 1,250). 2 plans. Pay with USDT from any country, or EasyPaisa, JazzCash or bank transfer in Pakistan. WhatsApp activation in 5–30 minutes.",
@@ -4398,12 +4305,6 @@
         "path": "/tools/super-grok/",
         "title": "Buy SuperGrok + X Premium+ in Pakistan & Worldwide | From $12.60 | MALIK DATA CENTRE",
         "description": "Buy SuperGrok + X Premium+ in Pakistan or worldwide from $12.60 (Rs 3,500). 3 plans. Pay with USDT from any country, or EasyPaisa, JazzCash or bank transfer in Pakistan. WhatsApp activation in 5–30 minutes.",
-        "image": ""
-      },
-      {
-        "path": "/tools/surfshark-vpn/",
-        "title": "Buy Surfshark VPN in Pakistan & Worldwide | From $1.44 | MALIK DATA CENTRE",
-        "description": "Buy Surfshark VPN in Pakistan or worldwide from $1.44 (Rs 400). 3 plans. Pay with USDT from any country, or EasyPaisa, JazzCash or bank transfer in Pakistan. WhatsApp activation in 5–30 minutes.",
         "image": ""
       },
       {
@@ -4635,11 +4536,6 @@
         "path": "/comparisons/gemini-pro-vs-google-ai-ultra/",
         "heading": "Gemini Pro vs Google AI Ultra: Which Google AI Plan Should You Buy?",
         "intro": "Both plans run on Google's Gemini models. The real difference is how much video generation and usage you need, and how much you want to spend each month."
-      },
-      {
-        "path": "/comparisons/nordvpn-vs-surfshark/",
-        "heading": "NordVPN vs Surfshark: Which VPN Should You Buy in 2026?",
-        "intro": "Both are well-known premium VPNs. The choice usually comes down to budget and whether you want the account on your own email."
       },
       {
         "path": "/contact-us/",
@@ -4882,11 +4778,6 @@
         "intro": "Higgsfield is an AI video studio with cinematic camera moves, effects and access to top video models in one place. Choose the Plus plan with 1,200 credits or the Pro plan with 610 credits."
       },
       {
-        "path": "/tools/hma-vpn/",
-        "heading": "Buy HMA VPN in Pakistan and worldwide",
-        "intro": "HMA VPN yearly licence key, delivered digitally for activation in the HMA app."
-      },
-      {
         "path": "/tools/ideogram/",
         "heading": "Buy Ideogram Plus in Pakistan and worldwide",
         "intro": "Ideogram is an AI image generator known for accurate text inside images, which makes it popular for posters, logos and thumbnails."
@@ -4937,11 +4828,6 @@
         "intro": "n8n is a workflow automation platform for connecting apps, APIs and AI agents. The Starter Cloud plan is hosted by n8n, so you build automations without managing a server."
       },
       {
-        "path": "/tools/nordvpn/",
-        "heading": "Buy NordVPN in Pakistan and worldwide",
-        "intro": "NordVPN encrypts your connection on public Wi-Fi and gives you fast servers in many countries, activated on your own email."
-      },
-      {
         "path": "/tools/notion-business/",
         "heading": "Buy Notion Business in Pakistan and worldwide",
         "intro": "Notion Business adds Notion AI, advanced permissions and team features to the all-in-one workspace for notes, docs, wikis and projects."
@@ -4990,11 +4876,6 @@
         "path": "/tools/super-grok/",
         "heading": "Buy SuperGrok + X Premium+ in Pakistan and worldwide",
         "intro": "X Premium+ includes SuperGrok, xAI's assistant with real-time X search, plus the blue verification badge and an ad-free X experience. Pick Grok Premium or Grok Bot + Grok Premium for everyday use, or Grok Heavy for xAI's most powerful model and the highest limits."
-      },
-      {
-        "path": "/tools/surfshark-vpn/",
-        "heading": "Buy Surfshark VPN in Pakistan and worldwide",
-        "intro": "Surfshark is a budget VPN that works on unlimited devices. The monthly plan is a shared login. A separate 2-month account includes full warranty."
       },
       {
         "path": "/tools/udemy/",
