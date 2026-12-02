@@ -8,7 +8,7 @@ category: Guide
 icon: fa-solid fa-graduation-cap
 keywords: how to get coursera certificate in pakistan, coursera certificate pakistan, coursera certificate price pakistan, coursera verified certificate, coursera certificate download
 tools: coursera-plus
-answer: To get a Coursera certificate in Pakistan, activate Coursera Plus for Rs 4,400 for 12 months, pick a course that carries the Plus badge, finish all graded work, and download the certificate from your Coursera profile. Certificates are issued on the profile that holds the plan, so confirm before you pay whether activation goes on your existing account or a private account we provide. The certificate is shareable on LinkedIn and your CV.
+answer: To get a Coursera certificate in Pakistan, activate Coursera Plus for Rs 4,400 for 12 months, pick a course that carries the Plus badge, finish all graded work, and download the certificate from your Coursera profile. The plan is activated on your own email and your own Coursera account, so the certificate is issued in your own name — and the plan carries a full 1-year warranty. The certificate is shareable on LinkedIn and your CV.
 ---
 
 A Coursera certificate is a shareable record that you completed a course under Coursera's rules. In Pakistan the hard part is not the course — it is paying for access without an international card, and making sure the certificate lands on a profile you can show employers. This guide covers both, step by step.
@@ -18,7 +18,7 @@ The plan that unlocks certificates is [Coursera Plus](/tools/coursera-plus/) —
 ## How to get a Coursera certificate, step by step
 
 1. **Activate Coursera Plus.** Message WhatsApp +92 344 5739206, pay Rs 4,400 with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer, and send the screenshot. Activation is usually ready in 5–30 minutes.
-2. **Confirm the profile first.** Certificates are issued on the Coursera profile that holds the plan. Before you pay, confirm in the chat whether activation goes on your existing Coursera account or a private account we provide. A certificate does not move onto a different email afterwards.
+2. **Your name goes on the certificate.** The plan is activated on your own email and your own Coursera account, so the certificate is issued in your own name, on your own profile — nothing shared, nothing in someone else's name. Give us the email you want on your certificates when you order, because a certificate does not move onto a different email afterwards.
 3. **Pick one course with the Plus badge.** Check the badge on the exact course page. Degrees, MasterTrack programs and some named programs are excluded from Plus even when they appear in search.
 4. **Finish the graded work.** Watch the modules, submit the assignments and quizzes, and complete any peer-graded work. Paying for the year does not issue the certificate by itself.
 5. **Download the certificate.** When the course shows complete, the certificate appears on your Coursera profile with a shareable link and a PDF download.
@@ -32,6 +32,8 @@ The plan that unlocks certificates is [Coursera Plus](/tools/coursera-plus/) —
 | Single course on Coursera's own checkout | Dollars per course | One certificate, one course |
 
 The year makes sense when you will finish more than one certificate — the [is Coursera Plus worth it guide](/blog/is-coursera-plus-worth-it-in-pakistan.html) does the maths. One certificate in the year costs the full Rs 4,400; two cost about Rs 2,200 each.
+
+The Rs 4,400 also carries a full 1-year warranty on the activation. Many cheap listings offer no warranty at all, or only 30 days — if that access stops working mid-year, the certificates you planned to earn stop with it. Ours protects the whole year you are studying in.
 
 ## How long does it take?
 
@@ -68,6 +70,10 @@ With Coursera Plus it is Rs 4,400 for 12 months, covering unlimited included cou
 ### Is the Coursera certificate free?
 
 The certificate itself comes with completing a course inside Coursera Plus. There is no separate certificate fee on the Plus plan — the Rs 4,400 year is the cost. Coursera also offers financial aid on single courses, but it does not cover Plus and takes weeks to approve.
+
+### Will the certificate be in my own name?
+
+Yes. The plan is activated on your own email and your own Coursera account, so every certificate is issued in your own name, on your own profile, ready for your CV and LinkedIn. Nothing is shared with other buyers, and the plan carries a full 1-year warranty.
 
 ### Can I add a Coursera certificate to LinkedIn?
 

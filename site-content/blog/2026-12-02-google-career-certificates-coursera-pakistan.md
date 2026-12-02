@@ -8,7 +8,7 @@ category: Guide
 icon: fa-brands fa-google
 keywords: google career certificates coursera pakistan, google data analytics certificate pakistan, google it support certificate, google project management certificate coursera, google ux design certificate, google cybersecurity certificate
 tools: coursera-plus
-answer: Google Career Certificates on Coursera in Pakistan are professional certificates from Google in Data Analytics, IT Support, Project Management, UX Design, Cybersecurity, Digital Marketing and E-commerce, Advanced Data Analytics and Business Intelligence. They are all inside Coursera Plus, which costs Rs 4,400 for 12 months on a private activation at Malik Data Centre. Coursera lists most of them at under 6 months at about 10 hours a week, and the certificate is shareable on LinkedIn and your CV.
+answer: Google Career Certificates on Coursera in Pakistan are professional certificates from Google in Data Analytics, IT Support, Project Management, UX Design, Cybersecurity, Digital Marketing and E-commerce, Advanced Data Analytics and Business Intelligence. They are all inside Coursera Plus, which costs Rs 4,400 for 12 months on a private activation at Malik Data Centre. Coursera lists most of them at under 6 months at about 10 hours a week, and the certificate is shareable on LinkedIn and your CV. The plan is activated on your own email and your own Coursera account, so each certificate is issued in your own name, and the plan carries a full 1-year warranty.
 ---
 
 Google Career Certificates are the most-searched certificates on Coursera in Pakistan, because they carry Google's name, teach a named job skill, and finish with a certificate a recruiter recognises. All of them sit inside Coursera Plus — one payment of Rs 4,400 for 12 months covers the whole set. This guide lists each certificate, who it is for, and how to start.
@@ -32,7 +32,7 @@ Coursera lists most Google certificates at under 6 months at about 10 hours a we
 
 ## What they cost in Pakistan
 
-One payment covers all of them: Coursera Plus at Rs 4,400 for 12 months. There is no per-certificate price on the Plus plan. That is the point of the year — a buyer who finishes the Data Analytics certificate and the Project Management certificate in the same year has paid about Rs 2,200 per certificate, with unlimited courses in between. The [is Coursera Plus worth it guide](/blog/is-coursera-plus-worth-it-in-pakistan.html) does the full maths. A single certificate in the year costs the full Rs 4,400, so pick a second one before the year ends.
+One payment covers all of them: Coursera Plus at Rs 4,400 for 12 months. There is no per-certificate price on the Plus plan. That is the point of the year — a buyer who finishes the Data Analytics certificate and the Project Management certificate in the same year has paid about Rs 2,200 per certificate, with unlimited courses in between. The [is Coursera Plus worth it guide](/blog/is-coursera-plus-worth-it-in-pakistan.html) does the full maths. A single certificate in the year costs the full Rs 4,400, so pick a second one before the year ends. The year is also protected: a full 1-year warranty covers the activation for all 12 months, where many cheap listings offer no warranty at all or only 30 days.
 
 ## Which Google certificate should you pick first?
 
@@ -48,7 +48,7 @@ Students should read the [Coursera Plus for students guide](/blog/coursera-plus-
 ## How to start one in Pakistan
 
 1. Message WhatsApp +92 344 5739206 and order Coursera Plus Premium, 12 Months Plan, Rs 4,400.
-2. Confirm in the chat whether activation goes on your existing Coursera account or a private account we provide — the certificate is issued on that profile.
+2. The plan is activated on your own email and your own Coursera account — send us that email in the chat, because the certificate is issued in your own name on that account.
 3. Pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer, and send the screenshot. Outside Pakistan, USDT via Binance. Activation is usually ready in 5–30 minutes.
 4. Open the certificate on Coursera, check it carries the Plus badge, and enrol.
 5. Finish the first graded item in the first seven days, then keep two modules a week.
@@ -79,6 +79,10 @@ Coursera lists most of them at under 6 months at about 10 hours a week. At two m
 ### Are Google certificates valid for jobs in Pakistan?
 
 Employers treat them as proof you completed Google's program. They strengthen a CV beside a degree and a project, but they are not a degree and do not guarantee a job.
+
+### Will the certificate have my name on it?
+
+Yes. Activation is on your own email and your own Coursera account, so the certificate is issued in your own name — nothing shared, nothing in someone else's name. The plan also carries a full 1-year warranty; many cheap listings offer no warranty or only 30 days.
 
 ### Can I get a Google certificate without a credit card?
 
