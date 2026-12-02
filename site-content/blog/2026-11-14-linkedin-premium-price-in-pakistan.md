@@ -3,12 +3,12 @@ title: LinkedIn Premium Price in Pakistan: Which Plan to Buy
 slug: linkedin-premium-price-in-pakistan
 description: LinkedIn Premium price in Pakistan: Career from Rs 1,800 for 3 months, Business and Sales Navigator vouchers, what InMail you get, and which plan to buy.
 date: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-02
 category: Buying Guide
 icon: fa-brands fa-linkedin
 keywords: linkedin premium price in pakistan, linkedin premium pakistan, buy linkedin premium, linkedin career vs sales navigator, linkedin premium inmail, linkedin premium for job seekers
 tools: linkedin-premium, coursera-plus, grammarly-pro
-answer: Our LinkedIn plans upgrade your own profile. Career is Rs 1,800 for 3 months. Career Duo is Rs 3,200 and Business Duo is Rs 3,700, both 2-month vouchers. Sales Navigator is Rs 1,800 for 2 months, and Advanced is Rs 5,200 for 1 month. Official Career includes 5 InMail credits a month, Business 15, and Sales Navigator 50. Buy Career for a job search. Buy Sales Navigator only if you prospect every week.
+answer: Our LinkedIn plans upgrade your own profile. Career is Rs 1,800 for 3 months. Career Duo is Rs 4,400 and Business Duo is Rs 3,700, both 2-month vouchers. Sales Navigator is Rs 1,800 for 2 months, and Advanced is Rs 5,200 for 1 month. Official Career includes 5 InMail credits a month, Business 15, and Sales Navigator 50. Buy Career for a job search. Buy Sales Navigator only if you prospect every week.
 ---
 
 LinkedIn Premium is either a serious job-search tool or an expensive blue badge you never open. The difference is the plan name. Career, Business and Sales Navigator are not three lengths of the same product. This is the LinkedIn Premium price in Pakistan, what each of our vouchers maps to, and how to use the one you buy. It is for graduates, freelancers and anyone doing B2B outreach from Pakistan.
@@ -20,14 +20,14 @@ Every plan on our [LinkedIn Premium page](/tools/linkedin-premium/) is applied t
 | Plan | Duration | How it is delivered | Price |
 |---|---|---|---|
 | LinkedIn Career | 3 months | Professional Premium upgrade | Rs 1,800 |
-| LinkedIn Career Premium Duo | 2 months | Voucher on your account | Rs 3,200 |
+| LinkedIn Career Premium Duo | 2 months | Voucher on your account | Rs 4,400 |
 | LinkedIn Business Premium Duo | 2 months | Voucher on your account | Rs 3,700 |
 | LinkedIn Sales Navigator | 2 months | Core account upgrade | Rs 1,800 |
 | LinkedIn Sales Navigator Advanced | 1 month | Voucher on your account | Rs 5,200 |
 
 The 3-month Career plan's listed original price is Rs 9,000. The 2-month Sales Navigator plan's listed original price is Rs 22,000. The Duo and Advanced rows are listed at the same original price as the selling price, so there is no extra discount figure on those.
 
-Two Career products sit next to each other at different prices. The Rs 1,800 plan is 3 months. The Rs 3,200 Duo is 2 months and is redeemed as a voucher. They are not the same offer with a typo. Tell us which row you want, in writing, before you pay. The Sales Navigator plan at Rs 1,800 lists 50 InMail messages a month in its specs, which matches Sales Navigator Core on LinkedIn's own chart, not the Advanced tier. Advanced is the separate Rs 5,200 one-month voucher.
+Two Career products sit next to each other at different prices. The Rs 1,800 plan is 3 months. The Rs 4,400 Duo is 2 months and is redeemed as a voucher. They are not the same offer with a typo. Tell us which row you want, in writing, before you pay. The Sales Navigator plan at Rs 1,800 lists 50 InMail messages a month in its specs, which matches Sales Navigator Core on LinkedIn's own chart, not the Advanced tier. Advanced is the separate Rs 5,200 one-month voucher.
 
 ## What LinkedIn itself includes
 
@@ -44,7 +44,7 @@ Business adds company insights and a custom profile button, with more InMail. It
 
 Sales Navigator is a different product with its own interface. LinkedIn's [Sales Navigator account types](https://www.linkedin.com/help/sales-navigator/answer/a104003) page says Core is the single-user plan: advanced lead and account search, saved leads, custom lists, alerts and InMail. Advanced adds team tools Core does not have: shared lists, Buyer Intent, Smart Links, and CSV upload of a book of business. Advanced Plus is the CRM version. We do not list Advanced Plus. If you need Salesforce sync, buy that from LinkedIn.
 
-LinkedIn Learning comes with Career, Business and Sales Navigator on that comparison chart. It does not, by itself, make you a stronger candidate. You still have to finish the courses. If you want a year of certificates rather than a short Premium window, our [Coursera Plus](/tools/coursera-plus/) plan is Rs 3,200 for 12 months on a private activation. The two products overlap on "I should learn a skill" and do not overlap on "I need InMail".
+LinkedIn Learning comes with Career, Business and Sales Navigator on that comparison chart. It does not, by itself, make you a stronger candidate. You still have to finish the courses. If you want a year of certificates rather than a short Premium window, our [Coursera Plus](/tools/coursera-plus/) plan is Rs 4,400 for 12 months on a private activation. The two products overlap on "I should learn a skill" and do not overlap on "I need InMail".
 
 ## Which plan should you buy?
 
@@ -53,7 +53,7 @@ Use the job, not the logo.
 | Your week | Plan to buy | Why |
 |---|---|---|
 | Applying to jobs, checking who viewed you | Career, 3 months, Rs 1,800 | Built for hiring, cheapest multi-month Career row |
-| You want the Career voucher specifically | Career Duo, 2 months, Rs 3,200 | Redeemed on your account; shorter and priced higher |
+| You want the Career voucher specifically | Career Duo, 2 months, Rs 4,400 | Redeemed on your account; shorter and priced higher |
 | You sell to local businesses and need company insights | Business Duo, 2 months, Rs 3,700 | More InMail than Career, plus business insights |
 | You prospect on LinkedIn most days | Sales Navigator, 2 months, Rs 1,800 | 50 InMail and lead search, if the account is Core |
 | A team sharing lead lists for a month | Sales Navigator Advanced, Rs 5,200 | Only if you will use the team features |
@@ -104,7 +104,7 @@ LinkedIn can ask the account owner to confirm a purchase. That prompt is normal.
 
 ### What is the LinkedIn Premium price in Pakistan?
 
-Career is Rs 1,800 for 3 months. Career Duo is Rs 3,200 for 2 months and Business Duo is Rs 3,700 for 2 months. Sales Navigator is Rs 1,800 for 2 months. Sales Navigator Advanced is Rs 5,200 for 1 month. All of them go on your own profile.
+Career is Rs 1,800 for 3 months. Career Duo is Rs 4,400 for 2 months and Business Duo is Rs 3,700 for 2 months. Sales Navigator is Rs 1,800 for 2 months. Sales Navigator Advanced is Rs 5,200 for 1 month. All of them go on your own profile.
 
 ### LinkedIn Premium se job milti hai?
 
@@ -116,7 +116,7 @@ Career is for getting hired. Sales Navigator is for finding and messaging buyers
 
 ### Do I get LinkedIn Learning?
 
-LinkedIn's comparison chart includes LinkedIn Learning with Career, Business and Sales Navigator. For a full year of other courses, Coursera Plus on our store is Rs 3,200 for 12 months.
+LinkedIn's comparison chart includes LinkedIn Learning with Career, Business and Sales Navigator. For a full year of other courses, Coursera Plus on our store is Rs 4,400 for 12 months.
 
 ### Will you ask for my LinkedIn password?
 
