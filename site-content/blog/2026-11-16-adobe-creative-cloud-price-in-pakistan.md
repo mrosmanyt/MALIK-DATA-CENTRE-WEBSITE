@@ -15,13 +15,14 @@ Photoshop, Illustrator, Premiere Pro and After Effects are still the tools clien
 
 ## What is the Adobe Creative Cloud price in Pakistan?
 
-All four bundle rows are on our [Adobe Creative Cloud page](/tools/adobe-creative-cloud/).
+All five bundle rows are on our [Adobe Creative Cloud page](/tools/adobe-creative-cloud/).
 
 | Plan | Duration | How the listing describes setup | Price |
 |---|---|---|---|
-| Adobe full bundle | 3 months | Creative Cloud suite | Rs 4,000 |
+| Adobe Creative Cloud | 1 month | Activated on your email | Rs 1,999 |
+| Adobe full bundle | 3 months | Creative Cloud suite | Rs 5,400 |
 | Adobe Creative Cloud | 4 months | Activated on your email | Rs 5,000 |
-| Adobe full bundle | 6 months | Creative Cloud suite | Rs 7,000 |
+| Adobe full bundle | 6 months | Creative Cloud suite | Rs 6,500 |
 | Adobe full bundle | 12 months | Creative Cloud suite, activated on the client email | Rs 12,000 |
 
 Listed original prices are Rs 16,000 for 1 month, Rs 15,000 for 3 months, Rs 16,000 for 4 months, Rs 26,000 for 6 months, and Rs 45,000 for 12 months. Those crossed-out figures are our catalog comparison prices, not Adobe's invoice.
@@ -74,7 +75,7 @@ People who edit Reels and also want the desktop suite can read [CapCut Pro vs Pr
 
 ## How activation works
 
-1. Open the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/) and choose 3, 4, 6 or 12 months.
+1. Open the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/) and choose 1, 3, 4, 6 or 12 months.
 2. Pay in PKR or USDT and send the screenshot on WhatsApp.
 3. For an own-email plan, send the Adobe email you control. Use an address you will still have when the plan ends. We do not need the password.
 4. The [delivery policy](/delivery-policy/) says most orders are activated within 5–30 minutes after payment is confirmed. Install the Creative Cloud desktop app from Adobe and sign in.
