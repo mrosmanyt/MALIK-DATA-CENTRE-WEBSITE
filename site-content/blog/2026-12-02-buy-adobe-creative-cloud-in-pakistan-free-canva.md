@@ -8,7 +8,7 @@ category: Buying Guide
 icon: fa-solid fa-pen-nib
 keywords: buy adobe creative cloud pakistan free canva, adobe cc pakistan price, adobe creative cloud rs 5400, adobe cc with free canva
 tools: adobe-creative-cloud, canva-pro
-answer: Adobe Creative Cloud costs Rs 5,400 for 3 months at Malik Data Centre, with 4 months at Rs 5,500, 6 months at Rs 7,000 and 12 months at Rs 12,000. Order on WhatsApp +92 344 5739206; pay by EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer. The same order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
+answer: Adobe Creative Cloud costs Rs 5,400 for 3 months at Malik Data Centre, with 1 month at Rs 1,999, 4 months at Rs 5,000, 6 months at Rs 6,500 and 12 months at Rs 12,000. Order on WhatsApp +92 344 5739206; pay by EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer. The same order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
 ---
 
 If you are buying Adobe Creative Cloud in Pakistan, you already know the two frictions: Adobe's official checkout wants an international card at full international pricing, and most local listings never say which durations you can actually buy. This store's route is Rs 5,400 for 3 months, with 4-, 6- and 12-month rows — and the part this post is about — a free year of Canva riding on the same order.
@@ -53,7 +53,7 @@ We are an independent reseller. Product names belong to their owners. Prices her
 
 ### How much is Adobe Creative Cloud in Pakistan?
 
-Rs 5,400 for 3 months at Malik Data Centre. 4 months is Rs 5,500 on your own email, 6 months is Rs 7,000 and 12 months is Rs 12,000.
+Rs 5,400 for 3 months at Malik Data Centre. 1 month is Rs 1,999, 4 months is Rs 5,000 on your own email, 6 months is Rs 6,500 and 12 months is Rs 12,000.
 
 ### Do I really get Canva free with Adobe Creative Cloud?
 

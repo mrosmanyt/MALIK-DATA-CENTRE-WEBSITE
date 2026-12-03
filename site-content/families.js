@@ -177,13 +177,13 @@ module.exports = [
   },
   {
     slug: "adobe-creative-cloud", logo: "adobecreativecloud.svg", name: "Adobe Creative Cloud", cat: "creative", icon: "fa-solid fa-pen-nib",
-    ids: ["adobe-3m", "adobe-cc-4m", "adobe-6m", "adobe-12m"], official: "https://www.adobe.com/creativecloud.html",
-    intro: "The full Adobe Creative Cloud bundle includes Photoshop, Illustrator, Premiere Pro, After Effects, Acrobat and Firefly AI. Pick a 3, 4, 6 or 12 month plan instead of paying Adobe's full dollar price every month.",
+    ids: ["adobe-cc-1m", "adobe-3m", "adobe-cc-4m", "adobe-6m", "adobe-12m"], official: "https://www.adobe.com/creativecloud.html",
+    intro: "The full Adobe Creative Cloud bundle includes Photoshop, Illustrator, Premiere Pro, After Effects, Acrobat and Firefly AI. Pick a 1, 3, 4, 6 or 12 month plan instead of paying Adobe's full dollar price every month.",
     bestFor: ["Graphic designers and video editors", "Design students learning industry tools", "Agencies that need Photoshop and Premiere daily"],
     included: ["Photoshop, Illustrator, InDesign and Lightroom", "Premiere Pro and After Effects", "Acrobat Pro PDF editing", "Firefly generative AI features", "Desktop and mobile apps"],
     faqs: [
       ["Do I get all Adobe apps?", "The full bundle plans include the complete Creative Cloud app suite. Confirm the exact plan on WhatsApp if you need a specific app."],
-      ["Which duration should I choose?", "If you use Adobe every day, the 12-month plan gives the lowest monthly cost. For a single project, start with 3 or 4 months."]
+      ["Which duration should I choose?", "If you use Adobe every day, the 12-month plan gives the lowest monthly cost. For a single project, start with 1, 3 or 4 months."]
     ],
     related: ["canva-pro", "capcut-pro", "picsart-pro"]
   },

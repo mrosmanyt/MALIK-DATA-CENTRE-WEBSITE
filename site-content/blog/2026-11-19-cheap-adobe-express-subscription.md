@@ -8,7 +8,7 @@ category: Buying Guide
 icon: fa-solid fa-bolt
 keywords: cheap adobe express subscription, buy adobe express online, adobe express price, adobe express vs canva, adobe express 12 months, adobe express not creative cloud
 tools: adobe-express, canva-pro, adobe-creative-cloud
-answer: The cheap Adobe Express subscription at Malik Data Centre is Rs 650 for 12 months on a ready-made account. The original price is also Rs 650. Express makes posts, flyers and short video. It is not Creative Cloud, which starts at Rs 3,900 for 4 months. Canva Pro on your own email is Rs 400 for 12 months.
+answer: The cheap Adobe Express subscription at Malik Data Centre is Rs 650 for 12 months on a ready-made account. The original price is also Rs 650. Express makes posts, flyers and short video. It is not Creative Cloud, which starts at Rs 1,999 for 1 month. Canva Pro on your own email is Rs 400 for 12 months.
 ---
 
 Adobe Express is the light Adobe app: a social post, a flyer, a short video, made from a template. People search for a cheap Adobe Express subscription because the full Creative Cloud bundle is a different budget, and because a card in their country may not complete Adobe’s checkout. This page is the plan we list: Rs 650 for 12 months on a ready-made account. It is for anyone who needs Express, in Pakistan or abroad. It is not Photoshop, and it is not a trick price for the whole Adobe suite.
@@ -37,7 +37,7 @@ Three design tools, three jobs.
 |---|---|---|---|
 | [Adobe Express](/tools/adobe-express/) | 12 months, ready-made | Rs 650 | You want the Express template app |
 | [Canva Pro](/tools/canva-pro/) | 12 months on your email | Rs 400 | Posters in an account you control |
-| [Creative Cloud](/tools/adobe-creative-cloud/) | 4 months on your email | Rs 3,900 | Photoshop, Illustrator, Premiere |
+| [Creative Cloud](/tools/adobe-creative-cloud/) | 1 month on your email | Rs 1,999 | Photoshop, Illustrator, Premiere |
 
 Canva’s listed original price on that year is Rs 3,000. Creative Cloud’s 4-month original price is Rs 16,000, and the 12-month bundle is Rs 12,000 with an original price of Rs 45,000. Those are our catalog figures. The full Adobe lengths are explained in the [Adobe Creative Cloud price guide](/blog/adobe-creative-cloud-price-in-pakistan.html).
 
@@ -62,7 +62,7 @@ Do not send your Adobe password or a one-time code. Setup help does not require 
 
 Skip Rs 650 if:
 
-- You need Photoshop, Illustrator, Premiere or After Effects. Start at the Creative Cloud page. The cheapest bundle length we list is Rs 3,900 for 4 months.
+- You need Photoshop, Illustrator, Premiere or After Effects. Start at the Creative Cloud page. The cheapest bundle length we list is Rs 1,999 for 1 month.
 - You need the files on an email you already own and Express cannot be put there. Canva at Rs 400 is the on-your-email design plan.
 - You wanted a month-to-month Express cancel button. We list 12 months. The term is the year.
 - You are collecting Adobe logos. One design tool is enough until the posters are actually going out.
@@ -75,7 +75,7 @@ The offer is the row: Rs 650, 12 months, ready-made, separate from Creative Clou
 
 ### How much is a cheap Adobe Express subscription?
 
-Rs 650 for 12 months on a ready-made account. The original price is also Rs 650. It is Express only. Creative Cloud is a separate catalog, from Rs 3,900 for 4 months.
+Rs 650 for 12 months on a ready-made account. The original price is also Rs 650. It is Express only. Creative Cloud is a separate catalog, from Rs 1,999 for 1 month.
 
 ### Can I buy Adobe Express online from outside Pakistan?
 
