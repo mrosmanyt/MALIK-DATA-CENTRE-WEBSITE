@@ -44,7 +44,7 @@ The Pro section of that page describes:
 
 A promotional 12-month activation on your Gmail is not the same invoice as $19.99 a month. After we activate, open the Google account page and read the plan name and the end date. Storage size and YouTube perks follow Google's rules for the country of the account. Do not assume every line written for a US subscriber appears on a Pakistan Gmail. If a perk you care about is missing, screenshot the plan page and message us. We can tell you whether that perk is part of the row you bought.
 
-Google also sells AI Plus below Pro, and Ultra above it. Plus is a smaller plan. Ultra is the top tier. Our store's Gemini Plus rows are a third thing again: activation links, not Pro on your Gmail. The 12-month Gemini Plus link is Rs 3,500. The 6-month Gemini Plus link is Rs 4,500. The tool page says those links are not Gemini Pro. If you want Pro on your own email, buy the Rs 4,500 year or the Rs 7,500 18-month plan. If someone offers "Gemini" without saying Pro or Plus, ask which row it is before you pay.
+Google also sells AI Plus below Pro, and Ultra above it. Plus is a smaller plan. Ultra is the top tier. Our store's Gemini Plus rows are a third thing again: activation links, not Pro on your Gmail. The 12-month Gemini Plus link is Rs 3,500. The 6-month Gemini Plus link is Rs 1,500. The tool page says those links are not Gemini Pro. If you want Pro on your own email, buy the Rs 4,500 year or the Rs 7,500 18-month plan. If someone offers "Gemini" without saying Pro or Plus, ask which row it is before you pay.
 
 ## Who the 1-year plan is for
 

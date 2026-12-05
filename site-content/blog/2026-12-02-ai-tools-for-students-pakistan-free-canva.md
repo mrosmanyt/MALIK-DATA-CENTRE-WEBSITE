@@ -41,7 +41,7 @@ A student buys Coursera for the certificate and Gemini for the study help — bu
 ## What to know before you pay
 
 - **Coursera Plus is the student flagship**: Rs 4,400 for 12 months, private activation, full 1-year warranty, on your own email, certificates in your own name. See [Coursera Plus with free Canva](/blog/buy-coursera-plus-free-canva-offer.html) for the full guide.
-- **Gemini Pro is the cheapest study AI**: Rs 4,500 for 12 months on your Gmail — less than Rs 200 a month for help inside the Google apps you already use. See [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html).
+- **Gemini Pro is the study AI inside your Google apps**: Rs 4,500 for 12 months on your Gmail — Rs 375 a month for help inside the Google apps you already use. See [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html).
 - **ChatGPT Go is the budget ChatGPT**: Rs 2,200 for 6 months — the cheapest way to get a paid ChatGPT plan without a card.
 - **Notion Business organises the semester**: Rs 1,250 for 3 months as a workspace activation — see [Notion Business with free Canva](/blog/buy-notion-in-pakistan-free-canva.html).
 - Every plan above carries its own warranty — Coursera Plus a full 1-year warranty, Notion a 1 Year Full Warranty. If the access we sold fails inside it, message the same number with a screenshot.
