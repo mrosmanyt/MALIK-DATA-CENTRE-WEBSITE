@@ -27,7 +27,7 @@ The middle route is where most buyers get burned: a cheap screenshot price, a sh
 
 ## Why buyers pick Malik Data Centre
 
-- **PKR prices, published in the open.** Every plan sits on its tool page with the rupee price — ChatGPT Plus at Rs 2,800 for 1 month, Gemini Pro at Rs 1,800 for 12 months, Coursera Plus at Rs 4,400 for 12 months. No "DM for price".
+- **PKR prices, published in the open.** Every plan sits on its tool page with the rupee price — ChatGPT Plus at Rs 2,800 for 1 month, Gemini Pro at Rs 4,500 for 12 months, Coursera Plus at Rs 4,400 for 12 months. No "DM for price".
 - **No card needed.** EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer in Pakistan; USDT via Binance from other countries.
 - **Fast activation.** Most orders are ready 5–30 minutes after the payment screenshot lands in the WhatsApp chat.
 - **Warranties in writing.** Each tool page states its warranty — a full 1-year warranty on the [Coursera Plus plan](/tools/coursera-plus/), 25 days on [ChatGPT Plus](/tools/chatgpt-plus/). If the access we sold fails inside the warranty, you message the same number and we put it right.

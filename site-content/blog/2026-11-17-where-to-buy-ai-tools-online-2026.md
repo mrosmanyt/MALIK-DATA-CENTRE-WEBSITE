@@ -50,7 +50,7 @@ These are starting prices on the store, not a ranking and not a stock count.
 | [CapCut Pro](/tools/capcut-pro/) | Rs 650 | Team invite for 1 month. Private month is Rs 1,250 |
 | [Lovable Pro](/tools/lovable-pro/) | Rs 2,200 | 100 credits, 1 month, ready-made account |
 | [Canva Pro](/tools/canva-pro/) | Rs 400 | 12 months on your email |
-| [Gemini Pro](/tools/gemini-pro/) | Rs 1,800 | 12 months on your Gmail |
+| [Gemini Pro](/tools/gemini-pro/) | Rs 4,500 | 12 months on your Gmail |
 
 CapCut also has rows that are price on request. Those rows do not show a rupee amount. Lovable credit packs above the Rs 2,200 plan are priced separately on the [Lovable page](/tools/lovable-pro/): Rs 3,500, Rs 5,000 and Rs 6,000 for the larger credit packs, plus a 12-month Lite plan at Rs 2,400.
 

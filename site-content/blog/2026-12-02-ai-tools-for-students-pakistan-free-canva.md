@@ -1,14 +1,14 @@
 ---
 title: Best AI Tools for Students in Pakistan — Plus Canva Free for 1 Year
 slug: ai-tools-for-students-pakistan-free-canva
-description: The best AI tools for students in Pakistan — Coursera Plus Rs 4,400 a year, Gemini Pro Rs 1,800 a year, ChatGPT Go Rs 2,200 for 6 months — and every order gets Canva free for 1 full year on your own email.
+description: The best AI tools for students in Pakistan — Coursera Plus Rs 4,400 a year, Gemini Pro Rs 4,500 a year, ChatGPT Go Rs 2,200 for 6 months — and every order gets Canva free for 1 full year on your own email.
 date: 2026-12-02
 updated: 2026-12-02
 category: Buying Guide
 icon: fa-solid fa-graduation-cap
 keywords: ai tools for students pakistan free canva, best ai tools students pakistan, coursera plus students pakistan, gemini pro students pakistan
 tools: coursera-plus, gemini-pro, chatgpt-go, canva-pro
-answer: The best AI tools for students in Pakistan at Malik Data Centre are Coursera Plus Rs 4,400 for 12 months, Gemini Pro Rs 1,800 for 12 months, and ChatGPT Go Rs 2,200 for 6 months — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash, no card needed. Every order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
+answer: The best AI tools for students in Pakistan at Malik Data Centre are Coursera Plus Rs 4,400 for 12 months, Gemini Pro Rs 4,500 for 12 months, and ChatGPT Go Rs 2,200 for 6 months — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash, no card needed. Every order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
 ---
 
 Students in Pakistan face the same wall with every AI tool: the official checkout wants an international card, and the free tiers run out exactly when assignments are due. This post is the student stack at Malik Data Centre — study tools at real PKR prices, all payable on WhatsApp — and the part it is really about: every one of these orders also gets Canva free for 1 full year, which is the tool students use for assignments, presentations and CVs anyway.
@@ -18,7 +18,7 @@ Students in Pakistan face the same wall with every AI tool: the official checkou
 | Tool | Price | What it does for a student |
 |---|---|---|
 | Coursera Plus | Rs 4,400, 12 months, private activation | Unlimited courses + certificates in your own name |
-| Gemini Pro | Rs 1,800, 12 months, on your Gmail | Study help inside Gmail and Docs, notes and summaries |
+| Gemini Pro | Rs 4,500, 12 months, on your Gmail | Study help inside Gmail and Docs, notes and summaries |
 | ChatGPT Go | Rs 2,200, 6 months | Everyday writing, explanations and exam prep |
 | Notion Business | Rs 1,250, 3 months | Notes, tasks and revision plans in one workspace |
 | Grammarly Pro | Rs 1,400, 1 month | Polished assignments and applications |
@@ -41,7 +41,7 @@ A student buys Coursera for the certificate and Gemini for the study help — bu
 ## What to know before you pay
 
 - **Coursera Plus is the student flagship**: Rs 4,400 for 12 months, private activation, full 1-year warranty, on your own email, certificates in your own name. See [Coursera Plus with free Canva](/blog/buy-coursera-plus-free-canva-offer.html) for the full guide.
-- **Gemini Pro is the cheapest study AI**: Rs 1,800 for 12 months on your Gmail — less than Rs 200 a month for help inside the Google apps you already use. See [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html).
+- **Gemini Pro is the cheapest study AI**: Rs 4,500 for 12 months on your Gmail — less than Rs 200 a month for help inside the Google apps you already use. See [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html).
 - **ChatGPT Go is the budget ChatGPT**: Rs 2,200 for 6 months — the cheapest way to get a paid ChatGPT plan without a card.
 - **Notion Business organises the semester**: Rs 1,250 for 3 months as a workspace activation — see [Notion Business with free Canva](/blog/buy-notion-in-pakistan-free-canva.html).
 - Every plan above carries its own warranty — Coursera Plus a full 1-year warranty, Notion a 1 Year Full Warranty. If the access we sold fails inside it, message the same number with a screenshot.
@@ -54,7 +54,7 @@ We are an independent reseller. Product names belong to their owners. Prices her
 
 ### Which AI tool should a student buy first in Pakistan?
 
-Coursera Plus at Rs 4,400 a year if you want certificates for jobs; Gemini Pro at Rs 1,800 a year if you want daily study help. Both come with Canva free for 1 year.
+Coursera Plus at Rs 4,400 a year if you want certificates for jobs; Gemini Pro at Rs 4,500 a year if you want daily study help. Both come with Canva free for 1 year.
 
 ### Do I really get Canva free with a student tool?
 

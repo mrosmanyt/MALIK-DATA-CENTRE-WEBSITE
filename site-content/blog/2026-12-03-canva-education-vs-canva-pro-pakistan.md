@@ -32,7 +32,7 @@ answer: Canva for Education is Canva's own free program for eligible K-12 teache
 ## How the free Canva year works
 
 1. Join the [WhatsApp Community](https://chat.whatsapp.com/FA4CLYGdoZn1PXhENEAMGJ) and follow the [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8Hycp3gvWclMCHv02Z) — both are required.
-2. Buy any product on WhatsApp +92 344 5739206 — for example [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) at Rs 1,800 for 12 months, or anything from [AI tools under Rs 2,000](/blog/best-ai-tools-under-2000-rupees-pakistan.html).
+2. Buy any product on WhatsApp +92 344 5739206 — for example [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) at Rs 4,500 for 12 months, or anything from [AI tools under Rs 2,000](/blog/best-ai-tools-under-2000-rupees-pakistan.html).
 3. Pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer in Pakistan; USDT via Binance from other countries.
 4. Claim the Canva year in the same chat, on the email you choose. It runs a full 12 months, independent of the plan you bought.
 
