@@ -21,11 +21,11 @@ For the full price table of every duration, see the [Adobe Creative Cloud price 
 |---|---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 | Rs 16,000 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 | Rs 15,000 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 | Rs 16,000 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 | Rs 16,000 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 | Rs 26,000 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 | Rs 45,000 |
 
-One month is the lowest upfront price on the store, but the highest per month — Rs 1,999 against Rs 1,250 for the 4-month plan. That is the trade: the 1-month plan is for trying and for deadlines, not for value. If you already know the work will run past a month, the [4 months plan](/blog/adobe-creative-cloud-4-months-plan-pakistan.html) at Rs 5,000 is the better buy — Rs 400 less than the 3-month plan, a month longer, and cheaper per month. The listed original prices are our catalog comparison prices, not Adobe's invoice. Prices are Malik Data Centre store prices on the date shown; the live price is always on the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/).
+One month is the lowest upfront price on the store, but the highest per month — Rs 1,999 against Rs 1,375 for the 4-month plan. That is the trade: the 1-month plan is for trying and for deadlines, not for value. If you already know the work will run past a month, the [4 months plan](/blog/adobe-creative-cloud-4-months-plan-pakistan.html) at Rs 5,499 is the better buy — about the same total as the 3-month plan, a month longer, and cheaper per month. The listed original prices are our catalog comparison prices, not Adobe's invoice. Prices are Malik Data Centre store prices on the date shown; the live price is always on the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/).
 
 ## What the 1-month plan includes
 
@@ -44,7 +44,7 @@ Adobe Express at Rs 650 for 12 months is a separate, lighter product — it is n
 - **One quick job:** a single logo, a single edit, or a single photo set that needs the real tools once.
 - **Testing your machine:** check that Premiere Pro and After Effects run well on your laptop before you buy a longer plan.
 
-If the work continues past the month, renew on WhatsApp before the plan ends — or move straight to the [4 months plan](/blog/adobe-creative-cloud-4-months-plan-pakistan.html) at Rs 5,000, the [6 months plan](/blog/adobe-creative-cloud-6-months-plan-pakistan.html) at Rs 6,500, or the [12 months plan](/blog/adobe-full-bundle-12-months-pakistan.html) at Rs 12,000.
+If the work continues past the month, renew on WhatsApp before the plan ends — or move straight to the [4 months plan](/blog/adobe-creative-cloud-4-months-plan-pakistan.html) at Rs 5,499, the [6 months plan](/blog/adobe-creative-cloud-6-months-plan-pakistan.html) at Rs 6,500, or the [12 months plan](/blog/adobe-full-bundle-12-months-pakistan.html) at Rs 12,000.
 
 ## 1 month vs the official Adobe price
 
@@ -67,7 +67,7 @@ Rs 1,999 at Malik Data Centre, activated on your own Adobe email, with 20+ apps,
 
 ### Is the 1-month plan the cheapest Adobe plan?
 
-It is the cheapest upfront price — Rs 1,999 for one month. It is not the cheapest per month: the 4-month plan works out to Rs 1,250 a month and the 12-month plan to Rs 1,000 a month.
+It is the cheapest upfront price — Rs 1,999 for one month. It is not the cheapest per month: the 4-month plan works out to Rs 1,375 a month and the 12-month plan to Rs 1,000 a month.
 
 ### Is the 1-month plan activated on my own email?
 

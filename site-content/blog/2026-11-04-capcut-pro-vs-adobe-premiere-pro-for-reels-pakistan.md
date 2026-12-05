@@ -38,7 +38,7 @@ CapCut Pro costs less to start, while the Adobe bundle costs more but includes m
 | CapCut Pro private activation | 1 month | Rs 1,250 |
 | Adobe Creative Cloud | 1 month | Rs 1,999 |
 | Adobe Creative Cloud | 3 months | Rs 5,400 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 |
 | Adobe Creative Cloud | 6 months | Rs 6,500 |
 | Adobe Creative Cloud | 12 months | Rs 12,000 |
 

@@ -24,7 +24,7 @@ A designer in Pakistan pays for design tools twice: once for the heavy software,
 | Storyblocks Unlimited | Rs 3,400, 1 month | Stock video, audio and images |
 | Bonus on ANY of these | Canva free for 1 full year, on your own email | Client posts, brand kits, thumbnails, price lists |
 
-Adobe Creative Cloud plans run from Rs 1,999 for 1 month to Rs 12,000 for 12 months — 3 months is Rs 5,400, 4 months Rs 5,000 and 6 months Rs 6,500. See the live plans on the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/) and the [Canva Pro page](/tools/canva-pro/).
+Adobe Creative Cloud plans run from Rs 1,999 for 1 month to Rs 12,000 for 12 months — 3 months is Rs 5,400, 4 months Rs 5,499 and 6 months Rs 6,500. See the live plans on the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/) and the [Canva Pro page](/tools/canva-pro/).
 
 ## Why Canva is the designer's second tool
 
@@ -56,7 +56,7 @@ Buy any product at Malik Data Centre — Adobe CC, Ideogram, Picsart, Envato or 
 
 ### How much is Adobe Creative Cloud in Pakistan?
 
-From Rs 1,999 for 1 month at Malik Data Centre — 3 months Rs 5,400, 4 months Rs 5,000, 6 months Rs 6,500, 12 months Rs 12,000. The full suite, including Photoshop, Premiere Pro and Illustrator.
+From Rs 1,999 for 1 month at Malik Data Centre — 3 months Rs 5,400, 4 months Rs 5,499, 6 months Rs 6,500, 12 months Rs 12,000. The full suite, including Photoshop, Premiere Pro and Illustrator.
 
 ### Is Canva Pro enough for professional design work?
 

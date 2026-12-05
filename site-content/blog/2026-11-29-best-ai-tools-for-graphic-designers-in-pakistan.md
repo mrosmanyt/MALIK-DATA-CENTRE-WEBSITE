@@ -31,7 +31,7 @@ Pay in Pakistan with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank t
 
 ## Adobe Creative Cloud, for the full suite
 
-[Adobe Creative Cloud](/tools/adobe-creative-cloud/) starts at Rs 1,999 — the 1-month row on your own email; 3 months is Rs 5,400, 4 months Rs 5,000, 6 months Rs 6,500 and 12 months Rs 12,000. Photoshop, Illustrator, InDesign and the rest of the suite: the tools clients mean when they ask for a source file. Buy it when the work is print, branding or anything that must leave the studio as a layered file. The [Adobe price guide](/blog/adobe-creative-cloud-price-in-pakistan.html) covers every row.
+[Adobe Creative Cloud](/tools/adobe-creative-cloud/) starts at Rs 1,999 — the 1-month row on your own email; 3 months is Rs 5,400, 4 months Rs 5,499, 6 months Rs 6,500 and 12 months Rs 12,000. Photoshop, Illustrator, InDesign and the rest of the suite: the tools clients mean when they ask for a source file. Buy it when the work is print, branding or anything that must leave the studio as a layered file. The [Adobe price guide](/blog/adobe-creative-cloud-price-in-pakistan.html) covers every row.
 
 ## Ideogram Plus, for AI images with text
 

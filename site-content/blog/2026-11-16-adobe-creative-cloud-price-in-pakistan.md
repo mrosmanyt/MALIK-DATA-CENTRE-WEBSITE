@@ -1,14 +1,14 @@
 ---
 title: Adobe Creative Cloud Price in Pakistan: 3, 6 and 12 Months
 slug: adobe-creative-cloud-price-in-pakistan
-description: Adobe Creative Cloud price in Pakistan is Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,000 for 4 months, Rs 6,500 for 6 months, or Rs 12,000 for a year.
+description: Adobe Creative Cloud price in Pakistan is Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,499 for 4 months, Rs 6,500 for 6 months, or Rs 12,000 for a year.
 date: 2026-11-16
 updated: 2026-11-16
 category: Buying Guide
 icon: fa-solid fa-pen-nib
 keywords: adobe creative cloud price in pakistan, adobe cc price pakistan, buy adobe photoshop pakistan, adobe premiere price pakistan, adobe 12 month plan, adobe firefly pakistan
 tools: adobe-creative-cloud, canva-pro
-answer: Adobe Creative Cloud at Malik Data Centre is Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,000 for 4 months, Rs 6,500 for 6 months, or Rs 12,000 for 12 months. These are full-bundle plans. The 12-month listing shows an original price of Rs 45,000. Adobe lists Creative Cloud Pro at $69.99 a month (official). Pick 4 months for one project. Pick the year if Photoshop or Premiere is open most weeks.
+answer: Adobe Creative Cloud at Malik Data Centre is Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,499 for 4 months, Rs 6,500 for 6 months, or Rs 12,000 for 12 months. These are full-bundle plans. The 12-month listing shows an original price of Rs 45,000. Adobe lists Creative Cloud Pro at $69.99 a month (official). Pick 4 months for one project. Pick the year if Photoshop or Premiere is open most weeks.
 ---
 
 Photoshop, Illustrator, Premiere Pro and After Effects are still the tools clients name in a job post. Adobe sells them as a bundle, in dollars, with a card. This is the Adobe Creative Cloud price in Pakistan for the 3, 4, 6 and 12 month plans we actually list, what the bundle includes, and which length matches a project versus a working year. It is for designers, editors and students who need the desktop apps. If you only need social posts, there is a cheaper tool later in this page, and the older Canva comparison stays a separate article.
@@ -21,13 +21,13 @@ All five bundle rows are on our [Adobe Creative Cloud page](/tools/adobe-creativ
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Activated on your email | Rs 1,999 |
 | Adobe full bundle | 3 months | Creative Cloud suite | Rs 5,400 |
-| Adobe Creative Cloud | 4 months | Activated on your email | Rs 5,000 |
+| Adobe Creative Cloud | 4 months | Activated on your email | Rs 5,499 |
 | Adobe full bundle | 6 months | Creative Cloud suite | Rs 6,500 |
 | Adobe full bundle | 12 months | Creative Cloud suite, activated on the client email | Rs 12,000 |
 
 Listed original prices are Rs 16,000 for 1 month, Rs 15,000 for 3 months, Rs 16,000 for 4 months, Rs 26,000 for 6 months, and Rs 45,000 for 12 months. Those crossed-out figures are our catalog comparison prices, not Adobe's invoice.
 
-Look at the 3-month and 4-month rows together. The 4-month plan is Rs 5,000 and the 3-month plan is Rs 5,400. The longer of those two costs less, and the 4-month row is the one written as activated on your email. If your project fits in a term or a client job, take 4 months rather than 3.
+Look at the 3-month and 4-month rows together. The 4-month plan is Rs 5,499 and the 3-month plan is Rs 5,400. The two totals sit close together, the 4-month row works out cheaper per month, and it is the one written as activated on your email. If your project fits in a term or a client job, take 4 months rather than 3.
 
 The 6-month plan is Rs 6,500. The 12-month plan is Rs 12,000. Someone who will still be in Photoshop in month seven should buy the year once, not a 6-month plan and then another. Someone who is finishing a thesis film or a single brand job can stop at 4 months.
 
@@ -45,7 +45,7 @@ The 12-month listing on our side names Photoshop, Illustrator and Premiere, Fire
 
 | Your next stretch of work | Plan | Why |
 |---|---|---|
-| One client brand, one thesis film, one course project | 4 months, Rs 5,000 | Lower price than the 3-month row, and it is the own-email activation |
+| One client brand, one thesis film, one course project | 4 months, Rs 5,499 | Cheaper per month than the 3-month row, and it is the own-email activation |
 | Half a year of freelance edits | 6 months, Rs 6,500 | You stay in the apps without paying the year |
 | Design or video most weeks | 12 months, Rs 12,000 | One activation covers the working year |
 | Posts, stories and simple flyers only | Not this bundle | Canva Pro or Adobe Express is enough |
@@ -98,15 +98,15 @@ Sign out of any old Adobe ID on the machine before you sign in with the email we
 
 ### What is the Adobe Creative Cloud price in Pakistan?
 
-Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,000 for 4 months, Rs 6,500 for 6 months, or Rs 12,000 for 12 months. These are full-bundle plans. The 12-month listing shows an original price of Rs 45,000. Adobe's Photoshop page lists Creative Cloud Pro at $69.99 a month (official) on the annual plan billed monthly.
+Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,499 for 4 months, Rs 6,500 for 6 months, or Rs 12,000 for 12 months. These are full-bundle plans. The 12-month listing shows an original price of Rs 45,000. Adobe's Photoshop page lists Creative Cloud Pro at $69.99 a month (official) on the annual plan billed monthly.
 
 ### Adobe Creative Cloud Pakistan mein kitne ka hai?
 
-1 mahina Rs 1,999, 3 mahine Rs 5,400, 4 mahine Rs 5,000, 6 mahine Rs 6,500, aur 12 mahine Rs 12,000. 4 mahine wala plan 3 mahine wale se sasta hai. Payment EasyPaisa, JazzCash, NayaPay, UPaisa, bank transfer ya USDT se hoti hai.
+1 mahina Rs 1,999, 3 mahine Rs 5,400, 4 mahine Rs 5,499, 6 mahine Rs 6,500, aur 12 mahine Rs 12,000. 4 mahine wala plan month ke hisab se 3 mahine wale se sasta parta hai. Payment EasyPaisa, JazzCash, NayaPay, UPaisa, bank transfer ya USDT se hoti hai.
 
 ### Is the 4-month plan really cheaper than 3 months?
 
-Yes. The 4-month own-email plan is Rs 5,000 and the 3-month bundle is Rs 5,400. For a single project, buy the 4-month row.
+Yes. The 4-month own-email plan is Rs 5,499 and the 3-month bundle is Rs 5,400. For a single project, buy the 4-month row.
 
 ### Does this include only Photoshop?
 

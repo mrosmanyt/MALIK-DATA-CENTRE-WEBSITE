@@ -8,7 +8,7 @@ category: Comparison
 icon: fa-solid fa-scale-balanced
 keywords: adobe creative cloud official price, adobe cc price vs pakistan, adobe creative cloud pakistan vs official, adobe subscription price dollars
 tools: adobe-creative-cloud
-answer: Adobe lists Creative Cloud Pro at $69.99 a month on the annual plan billed monthly — about $840 a year before tax, paid by international card. At Malik Data Centre in Pakistan, the same full suite is Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,000 for 4 months, Rs 6,500 for 6 months or Rs 12,000 for 12 months, paid in PKR on WhatsApp with no card. The year plan costs about $43.20, against about $840 at Adobe's official rate.
+answer: Adobe lists Creative Cloud Pro at $69.99 a month on the annual plan billed monthly — about $840 a year before tax, paid by international card. At Malik Data Centre in Pakistan, the same full suite is Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,499 for 4 months, Rs 6,500 for 6 months or Rs 12,000 for 12 months, paid in PKR on WhatsApp with no card. The year plan costs about $43.20, against about $840 at Adobe's official rate.
 ---
 
 Anyone comparing Adobe Creative Cloud prices finds two very different numbers: Adobe's dollar checkout and the rupee plans sold in Pakistan. This page puts them side by side with the real figures, so you can see what the official subscription costs, what the Pakistan plans cost, and which one fits your work.
@@ -27,7 +27,7 @@ At the regular $69.99 rate, a year of Creative Cloud Pro costs about **$840 befo
 |---|---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | $7.20 | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | $19.44 | Rs 1,800 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | $18.00 | Rs 1,250 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | $19.80 | Rs 1,375 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | $23.40 | Rs 1,083 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | $43.20 | Rs 1,000 |
 
@@ -74,7 +74,7 @@ Adobe lists Creative Cloud Pro at $69.99 a month on the annual plan billed month
 
 ### What is the Adobe Creative Cloud price in Pakistan?
 
-At Malik Data Centre: Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,000 for 4 months, Rs 6,500 for 6 months, or Rs 12,000 for 12 months — the full bundle in every row, paid in PKR on WhatsApp.
+At Malik Data Centre: Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,499 for 4 months, Rs 6,500 for 6 months, or Rs 12,000 for 12 months — the full bundle in every row, paid in PKR on WhatsApp.
 
 ### Why is the Pakistan price so much lower than Adobe's?
 

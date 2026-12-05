@@ -21,13 +21,13 @@ For the full price table with plan details, see the [Adobe Creative Cloud price 
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 |
 
 - **Cheapest to try:** 1 month at Rs 1,999.
 - **Cheapest per month:** 12 months at Rs 12,000 — Rs 1,000 a month.
-- **Best value for a project:** 4 months at Rs 5,000 — Rs 1,250 a month.
+- **Best value for a project:** 4 months at Rs 5,499 — Rs 1,375 a month.
 
 Prices are Malik Data Centre store prices on the date shown; the live price is always on the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/).
 
@@ -51,8 +51,8 @@ What they do not include: Adobe Express is a separate light product at Rs 650 fo
 ## How to pick the cheapest plan for you
 
 - **Trying it out:** 1 month, Rs 1,999. Lowest commitment, full suite.
-- **One project:** 3 months, Rs 5,400, or 4 months, Rs 5,000 — whichever fits the deadline.
-- **Regular work:** 4 months, Rs 5,000, at Rs 1,250 a month.
+- **One project:** 3 months, Rs 5,400, or 4 months, Rs 5,499 — whichever fits the deadline.
+- **Regular work:** 4 months, Rs 5,499, at Rs 1,375 a month.
 - **Full-time use:** 12 months, Rs 12,000, at Rs 1,000 a month — the lowest monthly cost available.
 
 Freelancers should also read the [freelancer guide](/blog/adobe-creative-cloud-for-freelancers-pakistan.html). Students should read the [student guide](/blog/adobe-creative-cloud-for-students-pakistan.html).

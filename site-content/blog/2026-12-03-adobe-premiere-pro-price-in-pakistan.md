@@ -21,7 +21,7 @@ For the full bundle price table, see the [Adobe Creative Cloud price in Pakistan
 |---|---|---|
 | Malik Data Centre, 1 month | Full Creative Cloud bundle incl. Premiere Pro | Rs 1,999 |
 | Malik Data Centre, 3 months | Full Creative Cloud bundle incl. Premiere Pro | Rs 5,400 |
-| Malik Data Centre, 4 months | Full Creative Cloud bundle incl. Premiere Pro | Rs 5,000 |
+| Malik Data Centre, 4 months | Full Creative Cloud bundle incl. Premiere Pro | Rs 5,499 |
 | Malik Data Centre, 6 months | Full Creative Cloud bundle incl. Premiere Pro | Rs 6,500 |
 | Malik Data Centre, 12 months | Full Creative Cloud bundle incl. Premiere Pro | Rs 12,000 |
 | Adobe official, full suite | Creative Cloud Pro | $69.99 a month (annual billed monthly) |
@@ -45,11 +45,11 @@ CapCut Pro is the fast phone editor for Reels, TikTok and Shorts, and it is chea
 |---|---|---|
 | One quick job or a trial | 1 month | Rs 1,999 |
 | One video project or short film | 3 months | Rs 5,400 |
-| A thesis film or one wedding season | 4 months | Rs 5,000 |
+| A thesis film or one wedding season | 4 months | Rs 5,499 |
 | Half a year of regular edits | 6 months | Rs 6,500 |
 | Editing open most weeks all year | 12 months | Rs 12,000 |
 
-The 4-month plan at Rs 5,000 is the sweet spot for a single project: Rs 400 less than 3 months, a month longer, and cheaper per month (Rs 1,250 against Rs 1,800). A wedding season plus the edits after it fits the 6-month plan at Rs 6,500. Full-time editors should take the 12-month plan at Rs 1,000 a month.
+The 4-month plan at Rs 5,499 is the sweet spot for a single project: about the same total as 3 months, a month longer, and cheaper per month (Rs 1,375 against Rs 1,800). A wedding season plus the edits after it fits the 6-month plan at Rs 6,500. Full-time editors should take the 12-month plan at Rs 1,000 a month.
 
 ## How to order Premiere Pro (via the bundle) on WhatsApp
 

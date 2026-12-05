@@ -17,8 +17,8 @@ For prices and plans, see the [Adobe Creative Cloud price in Pakistan](/blog/ado
 
 ## How activation works, step by step
 
-1. **Choose your plan.** 1 month Rs 1,999, 3 months Rs 5,400, 4 months Rs 5,000, 6 months Rs 6,500 or 12 months Rs 12,000. The live price is always on the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/).
-2. **Message WhatsApp.** Send [WhatsApp +92 344 5739206](https://wa.me/923445739206) the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,000".
+1. **Choose your plan.** 1 month Rs 1,999, 3 months Rs 5,400, 4 months Rs 5,499, 6 months Rs 6,500 or 12 months Rs 12,000. The live price is always on the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/).
+2. **Message WhatsApp.** Send [WhatsApp +92 344 5739206](https://wa.me/923445739206) the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,499".
 3. **Pay and send the screenshot.** Pay in PKR with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer — or USDT from outside Pakistan — and send the payment screenshot in the same chat.
 4. **Send your Adobe email.** Send the email address you control — the one you want the plan activated on. That is all we need.
 5. **Get activated in 5–30 minutes.** Activation is usually ready in 5–30 minutes, per the [delivery policy](/delivery-policy/). You get setup steps on WhatsApp.

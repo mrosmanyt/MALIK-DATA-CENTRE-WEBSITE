@@ -17,7 +17,7 @@ For the full price table, see the [Adobe Creative Cloud price in Pakistan](/blog
 
 ## How to buy without a credit card — the whole process
 
-1. **Message WhatsApp.** Send [WhatsApp +92 344 5739206](https://wa.me/923445739206) the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,000".
+1. **Message WhatsApp.** Send [WhatsApp +92 344 5739206](https://wa.me/923445739206) the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,499".
 2. **Pay in PKR.** Use EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer. Customers outside Pakistan pay with USDT (Binance BEP20 or TRC20).
 3. **Send the payment screenshot** in the same WhatsApp chat.
 4. **Send your Adobe email.** The email you control — the plan is activated on it. We never ask for your password.
@@ -44,7 +44,7 @@ Payment details are shared on WhatsApp when you order. Pay only to the account s
 |---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 |
 | Adobe Full Bundle | 6 months | Rs 6,500 |
 | Adobe Full Bundle | 12 months | Rs 12,000 |
 

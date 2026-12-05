@@ -22,7 +22,7 @@ For the full price table of every duration, see the [Adobe Creative Cloud price 
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 | Rs 16,000 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 | Rs 26,000 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 | Rs 45,000 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 | Rs 16,000 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 | Rs 16,000 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 | Rs 15,000 |
 
 Six months at Rs 6,500 beats two 3-month plans (Rs 10,800) and a 4-month plan plus a renewal. The only cheaper monthly rate is the 12-month plan at Rs 1,000 a month — worth it if you will still be in the apps in month seven. The listed original prices are our catalog comparison prices, not Adobe's invoice. Prices are Malik Data Centre store prices on the date shown; the live price is always on the [Adobe Creative Cloud page](/tools/adobe-creative-cloud/).
@@ -45,7 +45,7 @@ Adobe Express at Rs 650 for 12 months is a separate, lighter product — it is n
 - **Wedding and event editors:** a full season of Premiere Pro and After Effects work.
 - **Small studios:** a half-year seat for a designer or editor, with Acrobat for client PDFs.
 
-If your work is a single project, the [4 months plan](/blog/adobe-creative-cloud-4-months-plan-pakistan.html) at Rs 5,000 is enough. If the apps are open most weeks all year, the [12 months plan](/blog/adobe-full-bundle-12-months-pakistan.html) at Rs 12,000 is cheaper per month. The [3 months plan](/blog/adobe-creative-cloud-3-months-plan-pakistan.html) at Rs 5,400 is the lowest-priced multi-month plan.
+If your work is a single project, the [4 months plan](/blog/adobe-creative-cloud-4-months-plan-pakistan.html) at Rs 5,499 is enough. If the apps are open most weeks all year, the [12 months plan](/blog/adobe-full-bundle-12-months-pakistan.html) at Rs 12,000 is cheaper per month. The [3 months plan](/blog/adobe-creative-cloud-3-months-plan-pakistan.html) at Rs 5,400 is the lowest-priced multi-month plan.
 
 ## How to order the 6-month plan on WhatsApp
 

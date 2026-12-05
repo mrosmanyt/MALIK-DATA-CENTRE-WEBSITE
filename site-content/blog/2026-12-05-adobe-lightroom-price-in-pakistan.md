@@ -21,7 +21,7 @@ For the full price table, see the [Adobe Creative Cloud price in Pakistan](/blog
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 |
 
@@ -46,12 +46,12 @@ One plan covers the whole photo workflow: cull and grade in Lightroom, retouch i
 ## Which plan fits a photographer
 
 - **One shoot or event.** The 1-month plan at Rs 1,999 covers a single wedding or event edit.
-- **Regular client shoots.** The 4-month plan at Rs 5,000 (Rs 1,250 a month) fits a season of steady work.
+- **Regular client shoots.** The 4-month plan at Rs 5,499 (Rs 1,375 a month) fits a season of steady work.
 - **Full-time photography.** The 12-month plan at Rs 12,000 is Rs 1,000 a month. One client shoot usually pays for several months.
 
 ## How to order on WhatsApp
 
-1. Message [WhatsApp +92 344 5739206](https://wa.me/923445739206) with the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,000".
+1. Message [WhatsApp +92 344 5739206](https://wa.me/923445739206) with the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,499".
 2. Pay in PKR with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer — or USDT from outside Pakistan — and send the screenshot in the same chat.
 3. Send the Adobe email you control. We never ask for your password.
 4. Activation is usually ready in 5–30 minutes, per the [delivery policy](/delivery-policy/).
@@ -62,7 +62,7 @@ Every paid order also gets Canva free for 1 full year on your own email: join th
 
 ### What is the Lightroom price in Pakistan?
 
-Lightroom is sold inside Adobe Creative Cloud at Malik Data Centre: Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,000 for 4 months, Rs 6,500 for 6 months and Rs 12,000 for 12 months. There is no separate Lightroom-only plan.
+Lightroom is sold inside Adobe Creative Cloud at Malik Data Centre: Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,499 for 4 months, Rs 6,500 for 6 months and Rs 12,000 for 12 months. There is no separate Lightroom-only plan.
 
 ### Is Lightroom included in the Creative Cloud bundle?
 

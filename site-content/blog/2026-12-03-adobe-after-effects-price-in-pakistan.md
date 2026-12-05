@@ -21,7 +21,7 @@ For the full price table, see the [Adobe Creative Cloud price in Pakistan](/blog
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Yes |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Yes |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Yes |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Yes |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Yes |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Yes |
 
@@ -47,7 +47,7 @@ After Effects is rarely used alone. The normal workflow is: cut the video in Pre
 
 ## How to order on WhatsApp
 
-1. Message [WhatsApp +92 344 5739206](https://wa.me/923445739206) with the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,000".
+1. Message [WhatsApp +92 344 5739206](https://wa.me/923445739206) with the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,499".
 2. Pay in PKR with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer — or USDT from outside Pakistan — and send the screenshot in the same chat.
 3. Send the Adobe email you control. We never ask for your password.
 4. Activation is usually ready in 5–30 minutes, per the [delivery policy](/delivery-policy/).

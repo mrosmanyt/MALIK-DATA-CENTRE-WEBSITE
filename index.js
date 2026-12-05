@@ -824,7 +824,7 @@ const TOOLS_DATABASE = [
         name: "Adobe Creative Cloud",
         category: "creative",
         duration: "4 Months Plan",
-        price: 5000,
+        price: 5499,
         originalPrice: 16000,
         setup: "Activated on Client Email",
         desc: "Access 20+ Adobe desktop and mobile creative apps including Photoshop, Illustrator, Premiere Pro.",

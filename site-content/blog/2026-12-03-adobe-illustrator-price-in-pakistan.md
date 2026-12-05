@@ -21,7 +21,7 @@ For the full bundle price table, see the [Adobe Creative Cloud price in Pakistan
 |---|---|---|
 | Malik Data Centre, 1 month | Full Creative Cloud bundle incl. Illustrator | Rs 1,999 |
 | Malik Data Centre, 3 months | Full Creative Cloud bundle incl. Illustrator | Rs 5,400 |
-| Malik Data Centre, 4 months | Full Creative Cloud bundle incl. Illustrator | Rs 5,000 |
+| Malik Data Centre, 4 months | Full Creative Cloud bundle incl. Illustrator | Rs 5,499 |
 | Malik Data Centre, 6 months | Full Creative Cloud bundle incl. Illustrator | Rs 6,500 |
 | Malik Data Centre, 12 months | Full Creative Cloud bundle incl. Illustrator | Rs 12,000 |
 | Adobe official, full suite | Creative Cloud Pro | $69.99 a month (annual billed monthly) |
@@ -50,15 +50,15 @@ Canva and free vector tools are fine for a quick social post. A logo a business 
 |---|---|---|
 | One quick job or a trial | 1 month | Rs 1,999 |
 | One logo or brand kit | 3 months | Rs 5,400 |
-| A semester or one client season | 4 months | Rs 5,000 |
+| A semester or one client season | 4 months | Rs 5,499 |
 | Half a year of regular design work | 6 months | Rs 6,500 |
 | Design open most weeks all year | 12 months | Rs 12,000 |
 
-The 4-month plan at Rs 5,000 is the sweet spot for a single project: Rs 400 less than 3 months, a month longer, and cheaper per month (Rs 1,250 against Rs 1,800). Full-time designers should take the 12-month plan at Rs 1,000 a month.
+The 4-month plan at Rs 5,499 is the sweet spot for a single project: about the same total as 3 months, a month longer, and cheaper per month (Rs 1,375 against Rs 1,800). Full-time designers should take the 12-month plan at Rs 1,000 a month.
 
 ## How to order Illustrator (via the bundle) on WhatsApp
 
-1. Message [WhatsApp +92 344 5739206](https://wa.me/923445739206) with the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,000".
+1. Message [WhatsApp +92 344 5739206](https://wa.me/923445739206) with the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,499".
 2. Pay in PKR with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer — or USDT from outside Pakistan — and send the screenshot in the same chat.
 3. Send the Adobe email you control. We never ask for your password.
 4. Activation is usually ready in 5–30 minutes, per the [delivery policy](/delivery-policy/). Install the Creative Cloud desktop app, sign in, and open Illustrator to confirm it launches.

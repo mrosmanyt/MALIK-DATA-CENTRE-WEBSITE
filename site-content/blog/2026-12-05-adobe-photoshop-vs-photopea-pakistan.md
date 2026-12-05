@@ -21,7 +21,7 @@ For the full price table, see the [Adobe Creative Cloud price in Pakistan](/blog
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 |
 

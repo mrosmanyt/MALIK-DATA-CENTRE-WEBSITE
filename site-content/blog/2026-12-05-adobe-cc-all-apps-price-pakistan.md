@@ -8,7 +8,7 @@ category: Buying Guide
 icon: fa-solid fa-border-all
 keywords: adobe cc all apps price, adobe all apps price pakistan, adobe creative cloud all apps price pakistan
 tools: adobe-creative-cloud
-answer: The Adobe CC All Apps plan in Pakistan costs Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,000 for 4 months, Rs 6,500 for 6 months and Rs 12,000 for 12 months at Malik Data Centre — 20+ apps including Photoshop, Illustrator, Premiere Pro and After Effects, activated on your own email.
+answer: The Adobe CC All Apps plan in Pakistan costs Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,499 for 4 months, Rs 6,500 for 6 months and Rs 12,000 for 12 months at Malik Data Centre — 20+ apps including Photoshop, Illustrator, Premiere Pro and After Effects, activated on your own email.
 ---
 
 "Adobe CC All Apps" is the full Creative Cloud plan — every app Adobe makes, in one subscription. It is the plan designers, editors and photographers in Pakistan search for when they want Photoshop, Illustrator and Premiere Pro together instead of paying for each app separately. This page gives the full price in Pakistan and what is inside.
@@ -21,7 +21,7 @@ For the full price table, see the [Adobe Creative Cloud price in Pakistan](/blog
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 |
 
@@ -32,7 +32,7 @@ Adobe lists Creative Cloud Pro at $69.99 a month officially. The 12-month plan h
 Adobe sells Photoshop alone at $22.99 a month officially. The All Apps plan here costs less per month on the longer durations and adds everything else:
 
 - **Photoshop alone, officially:** $22.99 a month, one app.
-- **All Apps, 4 months at Malik:** Rs 5,000 — Rs 1,250 a month, 20+ apps.
+- **All Apps, 4 months at Malik:** Rs 5,499 — Rs 1,375 a month, 20+ apps.
 - **All Apps, 12 months at Malik:** Rs 12,000 — Rs 1,000 a month, 20+ apps.
 
 Buying single apps one by one costs far more than the All Apps plan. If you use even two Adobe apps, All Apps is the cheaper choice. See the [official price comparison](/blog/adobe-creative-cloud-vs-official-price-pakistan.html).
@@ -53,7 +53,7 @@ Buying single apps one by one costs far more than the All Apps plan. If you use 
 ## Which duration to pick
 
 - **One project.** The 1-month plan at Rs 1,999 covers a single job.
-- **A quarter of work.** The 4-month plan at Rs 5,000 is Rs 1,250 a month — the best value for a short commitment.
+- **A quarter of work.** The 4-month plan at Rs 5,499 is Rs 1,375 a month — the best value for a short commitment.
 - **Full-time use.** The 12-month plan at Rs 12,000 is Rs 1,000 a month — the lowest per-month cost. See the [monthly vs yearly comparison](/blog/adobe-creative-cloud-monthly-vs-yearly-pakistan.html).
 
 ## How to order on WhatsApp
@@ -69,7 +69,7 @@ Every paid order also gets Canva free for 1 full year on your own email: join th
 
 ### What is the Adobe CC All Apps price in Pakistan?
 
-Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,000 for 4 months, Rs 6,500 for 6 months and Rs 12,000 for 12 months at Malik Data Centre.
+Rs 1,999 for 1 month, Rs 5,400 for 3 months, Rs 5,499 for 4 months, Rs 6,500 for 6 months and Rs 12,000 for 12 months at Malik Data Centre.
 
 ### Is All Apps the same as Creative Cloud?
 

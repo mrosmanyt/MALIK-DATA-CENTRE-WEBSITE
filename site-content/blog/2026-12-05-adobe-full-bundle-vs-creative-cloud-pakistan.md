@@ -8,7 +8,7 @@ category: Buying Guide
 icon: fa-solid fa-layer-group
 keywords: adobe full bundle vs creative cloud, adobe full bundle pakistan, creative cloud vs full bundle, adobe bundle price pakistan
 tools: adobe-creative-cloud
-answer: At Malik Data Centre the Full Bundle and Creative Cloud plans are the same full suite — 20+ apps including Photoshop, Illustrator and Premiere Pro, activated on your own email. The only difference is duration and price: 1 month Rs 1,999, 3 months Rs 5,400, 4 months Rs 5,000, 6 months Rs 6,500 and 12 months Rs 12,000. Pick the duration that fits your work.
+answer: At Malik Data Centre the Full Bundle and Creative Cloud plans are the same full suite — 20+ apps including Photoshop, Illustrator and Premiere Pro, activated on your own email. The only difference is duration and price: 1 month Rs 1,999, 3 months Rs 5,400, 4 months Rs 5,499, 6 months Rs 6,500 and 12 months Rs 12,000. Pick the duration that fits your work.
 ---
 
 Shoppers on the store see two names — "Adobe Creative Cloud" and "Adobe Full Bundle Plan" — and ask whether they are different products. They are not. Both names cover the same full Adobe Creative Cloud suite. The label changes with the duration: the 1-month and 4-month plans are listed as Adobe Creative Cloud, and the 3, 6 and 12-month plans as Adobe Full Bundle. This guide compares them so you pick by duration and price per month, not by the name.
@@ -21,7 +21,7 @@ For the full price table, see the [Adobe Creative Cloud price in Pakistan](/blog
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 |
 
@@ -42,7 +42,7 @@ Both labels give you the same 20+ apps, the same Firefly credits and the same 10
 
 - **One project, one month.** The 1-month plan at Rs 1,999 covers a single logo, video or photo job.
 - **A short project.** The 3-month Full Bundle at Rs 5,400 fits work that runs a few weeks.
-- **A quarter of steady work.** The 4-month plan at Rs 5,000 is Rs 1,250 a month — the best value for a short commitment.
+- **A quarter of steady work.** The 4-month plan at Rs 5,499 is Rs 1,375 a month — the best value for a short commitment.
 - **Half a year of daily use.** The 6-month Full Bundle at Rs 6,500 is Rs 1,083 a month.
 - **Full-time design or editing.** The 12-month Full Bundle at Rs 12,000 is Rs 1,000 a month — the lowest per-month cost. One client a month at any normal rate covers the whole year.
 
@@ -69,7 +69,7 @@ Yes. At Malik Data Centre both names cover the same full Creative Cloud suite wi
 
 ### Which plan is the cheapest per month?
 
-The 12-month Full Bundle at Rs 12,000 — about Rs 1,000 a month. The 4-month plan is the cheapest short commitment at Rs 1,250 a month.
+The 12-month Full Bundle at Rs 12,000 — about Rs 1,000 a month. The 4-month plan is the cheapest short commitment at Rs 1,375 a month.
 
 ### Can I switch from a short plan to a longer one?
 

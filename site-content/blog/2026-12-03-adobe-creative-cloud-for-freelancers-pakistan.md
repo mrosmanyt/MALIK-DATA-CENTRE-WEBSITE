@@ -21,7 +21,7 @@ For the full price table, see the [Adobe Creative Cloud price in Pakistan](/blog
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 |
 
@@ -30,7 +30,7 @@ Adobe lists Creative Cloud Pro at $69.99 a month officially. The 12-month plan h
 ## Which plan fits your freelance work
 
 - **Just landed your first client.** Take the 1-month plan at Rs 1,999. Finish the job, get paid, then decide whether to extend. No long commitment while you are still finding work.
-- **Steady gigs every week.** The 4-month plan at Rs 5,000 is the sweet spot — Rs 1,250 a month covers a full quarter of client work with room to grow.
+- **Steady gigs every week.** The 4-month plan at Rs 5,499 is the sweet spot — Rs 1,375 a month covers a full quarter of client work with room to grow.
 - **Full-time freelancing.** The 12-month plan at Rs 12,000 is Rs 1,000 a month. One logo, one wedding teaser or one month of social designs for a small shop covers several months of it.
 - **A single project with a deadline.** The 3-month plan at Rs 5,400 fits a project that runs a few weeks. Buy the duration the project needs, not the year.
 
@@ -51,7 +51,7 @@ A 3-month plan is Rs 5,400. One logo at a modest local rate, one wedding teaser 
 
 ## How to order on WhatsApp
 
-1. Message [WhatsApp +92 344 5739206](https://wa.me/923445739206) with the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,000".
+1. Message [WhatsApp +92 344 5739206](https://wa.me/923445739206) with the plan you want, for example "Adobe Creative Cloud, 4 Months, Rs 5,499".
 2. Pay in PKR with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer — or USDT from outside Pakistan — and send the screenshot in the same chat.
 3. Send the Adobe email you control. We never ask for your password.
 4. Activation is usually ready in 5–30 minutes, per the [delivery policy](/delivery-policy/).

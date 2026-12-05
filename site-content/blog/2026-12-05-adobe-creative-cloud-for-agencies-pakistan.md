@@ -21,7 +21,7 @@ For the full price table, see the [Adobe Creative Cloud price in Pakistan](/blog
 |---|---|---|---|
 | Adobe Creative Cloud | 1 month | Rs 1,999 | Rs 1,999 |
 | Adobe Full Bundle | 3 months | Rs 5,400 | Rs 1,800 |
-| Adobe Creative Cloud | 4 months | Rs 5,000 | Rs 1,250 |
+| Adobe Creative Cloud | 4 months | Rs 5,499 | Rs 1,375 |
 | Adobe Full Bundle | 6 months | Rs 6,500 | Rs 1,083 |
 | Adobe Full Bundle | 12 months | Rs 12,000 | Rs 1,000 |
 
@@ -46,7 +46,7 @@ Adobe lists Creative Cloud Pro at $69.99 a month officially. The 12-month plan h
 ## Which plan fits an agency
 
 - **Testing the workflow.** The 1-month plan at Rs 1,999 lets a team try the full suite on real client work.
-- **A campaign or quarter.** The 4-month plan at Rs 5,000 (Rs 1,250 a month) covers a campaign season.
+- **A campaign or quarter.** The 4-month plan at Rs 5,499 (Rs 1,375 a month) covers a campaign season.
 - **Always-on agency.** The 12-month plan at Rs 12,000 is Rs 1,000 a month — the lowest per-month cost, and one client a month at any normal rate covers the whole year.
 - **More than one seat.** Order a plan per team member on WhatsApp — each is activated on its own email, so work stays separate.
 

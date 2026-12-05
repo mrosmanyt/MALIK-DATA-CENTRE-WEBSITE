@@ -31,7 +31,7 @@ Pay in Pakistan with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank t
 
 ## Adobe Creative Cloud, for the full edit
 
-[Adobe Creative Cloud](/tools/adobe-creative-cloud/) starts at Rs 1,999 — the 1-month row on your own email; 3 months is Rs 5,400, 4 months Rs 5,000, 6 months Rs 6,500 and 12 months Rs 12,000. This is the professional suite: Lightroom and Photoshop for the edit, and the rest of the suite for everything around it. Buy it when clients pay for retouched, print-ready work, not when a template would do. The [Adobe price guide](/blog/adobe-creative-cloud-price-in-pakistan.html) covers every row, and the [how to buy Adobe guide](/blog/how-to-buy-adobe-creative-cloud-in-pakistan.html) covers the order steps.
+[Adobe Creative Cloud](/tools/adobe-creative-cloud/) starts at Rs 1,999 — the 1-month row on your own email; 3 months is Rs 5,400, 4 months Rs 5,499, 6 months Rs 6,500 and 12 months Rs 12,000. This is the professional suite: Lightroom and Photoshop for the edit, and the rest of the suite for everything around it. Buy it when clients pay for retouched, print-ready work, not when a template would do. The [Adobe price guide](/blog/adobe-creative-cloud-price-in-pakistan.html) covers every row, and the [how to buy Adobe guide](/blog/how-to-buy-adobe-creative-cloud-in-pakistan.html) covers the order steps.
 
 ## CapCut Pro, for reels and highlights
 
