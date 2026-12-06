@@ -38,7 +38,7 @@ Claude API tokens (including Claude and Codex credits) are also sold, with the p
 
 ## Tokens or a monthly subscription?
 
-Tokens are paid once and spent by your software; a subscription is a monthly chat login for one person. If you are building an app, an agent or an automation, tokens are the right shape — you pay for what your code actually uses. If you just want to chat with an AI every day, a subscription fits better: [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html) is Rs 2,800 a month, and [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) is Rs 4,500 for 12 months. Either way the free Canva year comes with the order — the terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer).
+Tokens are paid once and spent by your software; a subscription is a monthly chat login for one person. If you are building an app, an agent or an automation, tokens are the right shape — you pay for what your code actually uses. If you just want to chat with an AI every day, a subscription fits better: [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html) is Rs 2,800 a month, and [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) is Rs 1,800 for 12 months. Either way the free Canva year comes with the order — the terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer).
 
 ## What to know before you pay
 

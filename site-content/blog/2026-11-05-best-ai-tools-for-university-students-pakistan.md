@@ -8,7 +8,7 @@ category: Use Case
 icon: fa-solid fa-graduation-cap
 keywords: best ai tools for university students pakistan, ai tools for students pakistan, ai for assignments pakistan, gemini pro for students, grammarly for students pakistan, quillbot price in pakistan, ai study tools pakistan
 tools: gemini-pro, chatgpt-go, grammarly-pro, quillbot
-answer: For most university students in Pakistan, two tools cover nearly everything. Gemini Pro (Rs 4,500 for 12 months on your own Google account) handles research, long PDFs and Google Docs, and Grammarly Pro (Rs 3,500 for 12 months on your own email) polishes your English. Add ChatGPT Go (Rs 2,200 for 6 months, shared) for quick explanations, or QuillBot (Rs 1,800 for 1 month) for paraphrasing practice.
+answer: For most university students in Pakistan, two tools cover nearly everything. Gemini Pro (Rs 1,800 for 12 months on your own Google account) handles research, long PDFs and Google Docs, and Grammarly Pro (Rs 3,500 for 12 months on your own email) polishes your English. Add ChatGPT Go (Rs 2,200 for 6 months, shared) for quick explanations, or QuillBot (Rs 1,800 for 1 month) for paraphrasing practice.
 ---
 
 If you study at a university in Pakistan, you probably juggle assignments, quizzes, presentations and a final-year project while working with slow internet and a tight budget. This guide to the best AI tools for university students in Pakistan is for BS, MS and diploma students who want real help with studying, not a pile of subscriptions. We explain what each tool does for university work, what it costs in PKR, and how to use it without breaking your university's rules.
@@ -31,7 +31,7 @@ All of these plans can be bought in PKR without an international credit card. Th
 
 | Tool | Duration | Access type | Our price |
 |---|---|---|---|
-| Gemini Pro 1 Year | 12 months | Activated on your own email | Rs 4,500 |
+| Gemini Pro 1 Year | 12 months | Activated on your own email | Rs 1,800 |
 | Grammarly Pro | 12 months | Activated on your own email | Rs 3,500 |
 | Grammarly Pro | 1 month | Activated on your own email | Rs 1,400 |
 | ChatGPT Go | 6 months | Shared premium account | Rs 2,200 |
@@ -39,7 +39,7 @@ All of these plans can be bought in PKR without an international credit card. Th
 
 A sensible order for a student on a budget:
 
-1. **Start with Gemini Pro.** At Rs 4,500 for a full year, it gives the most study help per rupee.
+1. **Start with Gemini Pro.** At Rs 1,800 for a full year, it gives the most study help per rupee.
 2. **Add Grammarly Pro** in the semester you have heavy writing, such as a thesis, research report or scholarship application. The 1-month plan works for a short deadline.
 3. **Add ChatGPT Go or QuillBot only if you need them.** Many students never do.
 
@@ -100,7 +100,7 @@ The right stack depends on what you study and how much you write.
 | Social sciences or literature | Gemini Pro + Grammarly Pro | Heavy reading and essay writing |
 | MS or MPhil thesis student | Gemini Pro + Grammarly Pro | Research reports and polished academic English |
 | Scholarship applicant | Grammarly Pro (1 month) | Clear, error-free personal statements |
-| Tightest budget | Gemini Pro only | Rs 4,500 for 12 months |
+| Tightest budget | Gemini Pro only | Rs 1,800 for 12 months |
 
 ## How to use AI honestly at university
 
@@ -126,7 +126,7 @@ Before you pay, read our [refund policy](/refund-policy/) so you know how warran
 
 ### University students ke liye sab se acha AI tool kaun sa hai?
 
-For most students, Gemini Pro is the best single tool. Our plan costs Rs 4,500 for 12 months, runs on your own Google account and handles long PDFs, research and Google Docs.
+For most students, Gemini Pro is the best single tool. Our plan costs Rs 1,500 for 12 months, runs on your own Google account and handles long PDFs, research and Google Docs.
 
 ### Is Grammarly Pro worth it for students in Pakistan?
 

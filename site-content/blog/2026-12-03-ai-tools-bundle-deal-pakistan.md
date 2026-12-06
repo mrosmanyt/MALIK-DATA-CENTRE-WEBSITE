@@ -1,14 +1,14 @@
 ---
 title: Every Order Is a Bundle — Any AI Tool Plus Canva Free for 1 Year
 slug: ai-tools-bundle-deal-pakistan
-description: Every order at Malik Data Centre is a bundle: buy any AI tool and get Canva free for 1 full year on your own email — ChatGPT Plus Rs 2,800, Gemini Pro Rs 4,500 a year.
+description: Every order at Malik Data Centre is a bundle: buy any AI tool and get Canva free for 1 full year on your own email — ChatGPT Plus Rs 2,800, Gemini Pro Rs 1,800 a year.
 date: 2026-12-03
 updated: 2026-12-03
 category: Buying Guide
 icon: fa-solid fa-box-open
 keywords: ai tools bundle deal pakistan, buy ai tool get canva free, malik data centre bundle offer, ai tools bundle pakistan, canva free bundle
 tools: canva-pro, chatgpt-plus, gemini-pro, capcut-pro
-answer: Every order at Malik Data Centre is a bundle: buy any product and Canva is free for 1 full year on your own email, at no extra cost. Buy ChatGPT Plus for Rs 2,800 a month, Gemini Pro for Rs 4,500 for 12 months, or CapCut Pro from Rs 799 a month — each one arrives with the Canva year included. Order on WhatsApp +92 344 5739206; join the WhatsApp Community and follow the Channel to claim.
+answer: Every order at Malik Data Centre is a bundle: buy any product and Canva is free for 1 full year on your own email, at no extra cost. Buy ChatGPT Plus for Rs 2,800 a month, Gemini Pro for Rs 1,800 for 12 months, or CapCut Pro from Rs 799 a month — each one arrives with the Canva year included. Order on WhatsApp +92 344 5739206; join the WhatsApp Community and follow the Channel to claim.
 ---
 
 Most stores sell bundles as a special deal: two tools, one price, limited time. At Malik Data Centre the bundle is the normal way of buying — every single order is a bundle, because every order includes Canva free for 1 full year on your own email. There is no bundle page to find and no code to apply. You buy the tool you came for, and the design tool comes with it.
@@ -18,7 +18,7 @@ Most stores sell bundles as a special deal: two tools, one price, limited time. 
 | You buy | You pay | You also get, free |
 |---|---|---|
 | ChatGPT Plus, 1 month | Rs 2,800 | Canva free for 1 full year, on your own email |
-| Gemini Pro, 12 months | Rs 4,500 | Canva free for 1 full year, on your own email |
+| Gemini Pro, 12 months | Rs 1,800 | Canva free for 1 full year, on your own email |
 | ChatGPT Go, 6 months | Rs 2,200 | Canva free for 1 full year, on your own email |
 | CapCut Pro, 1 month | From Rs 799 | Canva free for 1 full year, on your own email |
 | Coursera Plus, 12 months | Rs 4,400 | Canva free for 1 full year, on your own email |

@@ -23,7 +23,7 @@ Malik Data Centre sells on WhatsApp, not through a faceless checkout. Orders, pa
 
 ## Reason 3 — It costs the buyer nothing extra
 
-The Canva year adds no charge to any order. You pay only the price of the product you bought — [ChatGPT Plus Rs 2,800 a month](/tools/chatgpt-plus/), [Gemini Pro Rs 4,500 for 12 months](/tools/gemini-pro/), [CapCut Pro from Rs 799 a month](/tools/capcut-pro/), [Coursera Plus Rs 4,400 for 12 months](/tools/coursera-plus/) — and the year is a gift with it. There is no minimum order value, no code, and no card charged at the end of the year. The conditions are actions, not payments, and they are explained in full in the [offer terms post](/blog/free-canva-offer-terms-explained.html).
+The Canva year adds no charge to any order. You pay only the price of the product you bought — [ChatGPT Plus Rs 2,800 a month](/tools/chatgpt-plus/), [Gemini Pro Rs 1,800 for 12 months](/tools/gemini-pro/), [CapCut Pro from Rs 799 a month](/tools/capcut-pro/), [Coursera Plus Rs 4,400 for 12 months](/tools/coursera-plus/) — and the year is a gift with it. There is no minimum order value, no code, and no card charged at the end of the year. The conditions are actions, not payments, and they are explained in full in the [offer terms post](/blog/free-canva-offer-terms-explained.html).
 
 ## What the trust record actually is
 
