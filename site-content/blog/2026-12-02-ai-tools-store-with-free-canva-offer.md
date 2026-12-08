@@ -30,7 +30,7 @@ No minimum spend, no selected-products list, no coupon code. The storefront carr
 ## How a buyer uses it, end to end
 
 1. Join the [WhatsApp Community](https://chat.whatsapp.com/FA4CLYGdoZn1PXhENEAMGJ) and follow the [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8Hycp3gvWclMCHv02Z).
-2. Buy the tool you actually came for — say [Gemini Pro](/tools/gemini-pro/) at Rs 1,800 for 12 months, or [ChatGPT Plus](/tools/chatgpt-plus/) at Rs 2,800 for 1 month — on WhatsApp, paying in PKR.
+2. Buy the tool you actually came for — say [Gemini Pro](/tools/gemini-pro/) at Rs 4,500 for 12 months, or [ChatGPT Plus](/tools/chatgpt-plus/) at Rs 2,800 for 1 month — on WhatsApp, paying in PKR.
 3. Claim in the same chat with the email you want Canva on.
 
 You leave with two subscriptions and one payment. Run the same basket at a store without the bonus and the Canva year is a second purchase — at this store's own standalone price it would be Rs 400 for 12 months, and Canva's own pricing is in dollars per month or year.

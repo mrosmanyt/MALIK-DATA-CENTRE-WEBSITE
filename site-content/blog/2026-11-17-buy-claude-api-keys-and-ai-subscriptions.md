@@ -33,7 +33,7 @@ If you want to type in a website and get answers, you do not need an API key. Yo
 
 - [ChatGPT Go](/tools/chatgpt-go/) starts at Rs 2,200 for 6 months on a shared account, or Rs 2,900 for 3 months on a ready-made account. It is not named ChatGPT Plus.
 - [ChatGPT Business](/tools/chatgpt-business/) starts at Rs 4,000 for 1 month.
-- [Gemini Pro](/tools/gemini-pro/) starts at Rs 1,800 for 12 months on your Gmail.
+- [Gemini Pro](/tools/gemini-pro/) starts at Rs 4,500 for 12 months on your Gmail.
 
 Buy the API pack when your own code, n8n flow or product will call the API. Buy the chat plan when a person will use the website. Mixing those up is the usual reason a buyer asks for a “Claude login” and receives a key they cannot paste into claude.ai.
 

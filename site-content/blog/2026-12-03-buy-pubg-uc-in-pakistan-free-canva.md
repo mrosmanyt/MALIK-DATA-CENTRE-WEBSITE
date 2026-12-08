@@ -39,7 +39,7 @@ A UC top-up should never need your game login. Malik Data Centre only asks for t
 - **475 UC for Rs 1,650 is the only UC pack listed** — see the live price on the [PUBG UC page](/tools/pubg-uc/).
 - **The free Canva year is separate from the UC**: it goes on any email you choose and runs a full 12 months, whether you play every day or not.
 - **Canva is genuinely useful to a gamer**: thumbnails, clan posters, tournament brackets and stream overlays — see [Canva Pro](/tools/canva-pro/), Rs 400 for 12 months on your own email if you ever want it alone.
-- **The same offer covers every other product too**: [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html) at Rs 2,800, or [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) at Rs 1,800 for 12 months.
+- **The same offer covers every other product too**: [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html) at Rs 2,800, or [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) at Rs 4,500 for 12 months.
 - If something stops working, send a screenshot to WhatsApp support during the warranty period — the plan is fixed or replaced, and refunded if it cannot be fixed, under the [refund policy](/refund-policy/).
 
 We are an independent reseller. Product names belong to their owners. Prices here are Malik Data Centre store prices on the date shown; the live price is always on the tool page.

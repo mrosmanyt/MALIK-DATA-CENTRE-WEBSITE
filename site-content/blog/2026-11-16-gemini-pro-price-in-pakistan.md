@@ -1,14 +1,14 @@
 ---
 title: Gemini Pro Price in Pakistan: 1 Year on Your Gmail
 slug: gemini-pro-price-in-pakistan
-description: Gemini Pro price in Pakistan is Rs 1,800 for 1 year on your Gmail, or Rs 2,400 for 18 months.
+description: Gemini Pro price in Pakistan is Rs 4,500 for 1 year on your Gmail, or Rs 7,500 for 18 months.
 date: 2026-11-16
 updated: 2026-11-16
 category: Buying Guide
 icon: fa-solid fa-star-of-life
 keywords: gemini pro price in pakistan, google ai pro pakistan, gemini pro on your gmail, gemini pro 1 year price, gemini pro vs ultra, buy gemini pro pakistan
 tools: gemini-pro, google-ai-ultra
-answer: Gemini Pro at Malik Data Centre is Rs 1,800 for 12 months on your own Gmail, or Rs 2,400 for 18 months of Gemini Pro. The 12-month listing shows an original price of Rs 3,000. Google lists Google AI Pro at $19.99 a month (official). Our year is a promotional activation on your Gmail, not that monthly bill. For heavy video, buy Google AI Ultra instead.
+answer: Gemini Pro at Malik Data Centre is Rs 4,500 for 12 months on your own Gmail, or Rs 7,500 for 18 months of Gemini Pro. The 12-month listing's price and original price are both Rs 4,500. Google lists Google AI Pro at $19.99 a month (official). Our year is a promotional activation on your Gmail, not that monthly bill. For heavy video, buy Google AI Ultra instead.
 ---
 
 Students, freelancers and anyone who already lives in Gmail and Google Docs look up the Gemini Pro price when they want a stronger Gemini model without a dollar card. This is the Gemini Pro price in Pakistan for the plans we activate on your own Gmail, what Google's public AI Pro plan costs, and the point where you should stop and buy Google AI Ultra instead. It is for writing, study and everyday Google work. It is not a video-production plan.
@@ -19,14 +19,14 @@ Both Gemini Pro rows are on our [Gemini Pro page](/tools/gemini-pro/). Both are 
 
 | Plan | Duration | What the listing includes | Price |
 |---|---|---|---|
-| Gemini Pro | 12 months | Google AI Pro / Gemini Pro on your email, Gmail and Docs integration | Rs 1,800 |
-| Gemini Pro 18 Months | 18 months of Gemini Pro | On your email | Rs 2,400 |
+| Gemini Pro | 12 months | Google AI Pro / Gemini Pro on your email, Gmail and Docs integration | Rs 4,500 |
+| Gemini Pro 18 Months | 18 months of Gemini Pro | On your email | Rs 7,500 |
 
-The 12-month plan's listed original price is Rs 3,000. The 18-month plan's price and original price are both Rs 2,400, so that row has no separate discount figure.
+The 12-month plan's price and original price are both Rs 4,500, so that row has no separate discount figure. The 18-month plan's price and original price are both Rs 7,500, so that row has no separate discount figure either.
 
 The 12-month plan is the one most people mean by "Gemini Pro for a year". The specs say it is activated on your email, with a 12-month validity. Your chats and your Drive files stay on the Google account you already use. Send a Gmail address you control. A university address that disappears in June is a bad place to put a 12-month plan.
 
-The second row is the longer Gemini plan: Gemini Pro for 18 months on your email, which works out cheaper per month than the 12-month plan. It does not include YouTube Premium. Our YouTube plans are on the [YouTube Premium page](/tools/youtube-premium/), and the lengths are explained in the [YouTube Premium price guide](/blog/youtube-premium-price-in-pakistan.html).
+The second row is the longer Gemini plan: Gemini Pro for 18 months on your email, which stretches the same Pro access over 18 months in a single payment. It does not include YouTube Premium. Our YouTube plans are on the [YouTube Premium page](/tools/youtube-premium/), and the lengths are explained in the [YouTube Premium price guide](/blog/youtube-premium-price-in-pakistan.html).
 
 Pay with EasyPaisa, JazzCash, NayaPay, UPaisa or bank transfer. Outside Pakistan, pay in USDT. The path is the same one in our guide to [buying AI tools in Pakistan without a credit card](/blog/buy-ai-tools-pakistan-without-credit-card.html).
 
@@ -44,17 +44,17 @@ The Pro section of that page describes:
 
 A promotional 12-month activation on your Gmail is not the same invoice as $19.99 a month. After we activate, open the Google account page and read the plan name and the end date. Storage size and YouTube perks follow Google's rules for the country of the account. Do not assume every line written for a US subscriber appears on a Pakistan Gmail. If a perk you care about is missing, screenshot the plan page and message us. We can tell you whether that perk is part of the row you bought.
 
-Google also sells AI Plus below Pro, and Ultra above it. Plus is a smaller plan. Ultra is the top tier. Our store's Gemini Plus rows are a third thing again: activation links, not Pro on your Gmail. The 12-month Gemini Plus link is Rs 600. The 6-month Gemini Plus link is Rs 650. The tool page says those links are not Gemini Pro. If you want Pro on your own email, buy the Rs 1,800 year or the Rs 2,400 18-month plan. If someone offers "Gemini" without saying Pro or Plus, ask which row it is before you pay.
+Google also sells AI Plus below Pro, and Ultra above it. Plus is a smaller plan. Ultra is the top tier. Our store's Gemini Plus rows are a third thing again: activation links, not Pro on your Gmail. The 12-month Gemini Plus link is Rs 3,500. The 6-month Gemini Plus link is Rs 1,500. The tool page says those links are not Gemini Pro. If you want Pro on your own email, buy the Rs 4,500 year or the Rs 7,500 18-month plan. If someone offers "Gemini" without saying Pro or Plus, ask which row it is before you pay.
 
 ## Who the 1-year plan is for
 
-The Rs 1,500 year fits people who write and research inside Google.
+The Rs 4,500 year fits people who write and research inside Google.
 
 - A student drafting essays in Docs, with Gemini for an outline, a counterargument and a cleanup pass. The final sentences should still be yours. Departments differ on what they allow. Our [guide for university students](/blog/best-ai-tools-for-university-students-pakistan.html) puts Gemini next to Grammarly and QuillBot and says where each one stops.
 - A freelancer who answers clients in Gmail and keeps briefs in Drive. Pro on your own email means the thread stays in your inbox.
 - Anyone who wants a longer Gemini plan than a single month and does not need heavy video.
 
-The 18-month plan at Rs 2,400 fits the same person if they already know they will use Gemini past the first year: the longer plan works out cheaper per month.
+The 18-month plan at Rs 7,500 fits the same person if they already know they will use Gemini past the first year: one payment covers the full 18 months, so there is no renewal to think about in month 13.
 
 Use the year as a writing tool with a habit, not as a search box you open once.
 
@@ -64,7 +64,7 @@ Use the year as a writing tool with a habit, not as a search box you open once.
 4. Check names, dates and numbers. A fluent paragraph can still be wrong.
 5. If the work is an assignment, follow the written rules for your course.
 
-That is the ordinary use the Rs 1,500 plan is priced for.
+That is the ordinary use the Rs 4,500 plan is priced for.
 
 ## When to buy Google AI Ultra instead
 
@@ -113,15 +113,15 @@ Keep the screenshot of the plan page with your payment screenshot. If something 
 
 ### What is the Gemini Pro price in Pakistan?
 
-Rs 1,800 for 12 months on your own Gmail, or Rs 2,400 for 18 months of Gemini Pro, also on your email. The 12-month listing shows an original price of Rs 3,000. Google's plans page lists Google AI Pro at $19.99 a month (official).
+Rs 4,500 for 12 months on your own Gmail, or Rs 7,500 for 18 months of Gemini Pro, also on your email. The 12-month listing's price and original price are both Rs 4,500. Google's plans page lists Google AI Pro at $19.99 a month (official).
 
 ### Gemini Pro Pakistan mein kitne ka hai?
 
-1 saal, aap ki apni Gmail par, Rs 1,800 ka hai. 18 mahine wala Gemini Pro plan Rs 2,400 ka hai. Payment EasyPaisa, JazzCash, NayaPay, UPaisa, bank transfer ya USDT se hoti hai.
+1 saal, aap ki apni Gmail par, Rs 4,500 ka hai. 18 mahine wala Gemini Pro plan Rs 7,500 ka hai. Payment EasyPaisa, JazzCash, NayaPay, UPaisa, bank transfer ya USDT se hoti hai.
 
 ### Is Gemini Plus the same plan?
 
-No. Gemini Plus on this store is an activation link, Rs 600 for 12 months or Rs 650 for 6 months. It is not Gemini Pro on your Gmail. Buy the Rs 1,500 row if you want Pro on your own email.
+No. Gemini Plus on this store is an activation link, Rs 3,500 for 12 months or Rs 1,500 for 6 months. It is not Gemini Pro on your Gmail. Buy the Rs 4,500 row if you want Pro on your own email.
 
 ### I want to generate video. Is Pro enough?
 

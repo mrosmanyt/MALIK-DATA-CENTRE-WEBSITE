@@ -1,14 +1,14 @@
 ---
 title: Best AI Tools for Restaurants in Pakistan — Plus Canva Free for 1 Year
 slug: ai-tools-for-restaurants-pakistan-free-canva
-description: The best AI tools for restaurants in Pakistan — CapCut Pro Rs 799, Adobe Express Rs 650 a year, ChatGPT Plus Rs 2,800, Gemini Pro Rs 1,800 a year — plus Canva free for 1 year.
+description: The best AI tools for restaurants in Pakistan — CapCut Pro Rs 799, Adobe Express Rs 650 a year, ChatGPT Plus Rs 2,800, Gemini Pro Rs 4,500 a year — plus Canva free for 1 year.
 date: 2026-12-06
 updated: 2026-12-06
 category: Buying Guide
 icon: fa-solid fa-utensils
 keywords: ai tools for restaurants pakistan free canva, best ai tools restaurants pakistan, restaurant marketing tools pakistan, menu design ai pakistan
 tools: capcut-pro, adobe-express, chatgpt-plus, gemini-pro, canva-pro
-answer: The best AI tools for restaurants in Pakistan at Malik Data Centre are CapCut Pro from Rs 799 a month, Adobe Express Rs 650 for 12 months, ChatGPT Plus Rs 2,800 a month with a 25-day warranty, and Gemini Pro Rs 1,800 for 12 months on your own Gmail — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash, no card needed. Every order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
+answer: The best AI tools for restaurants in Pakistan at Malik Data Centre are CapCut Pro from Rs 799 a month, Adobe Express Rs 650 for 12 months, ChatGPT Plus Rs 2,800 a month with a 25-day warranty, and Gemini Pro Rs 4,500 for 12 months on your own Gmail — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash, no card needed. Every order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
 ---
 
 A restaurant's week is menus, daily deals, food reels and customer replies — and the tools that make that marketing faster are now cheap enough to buy in rupees. This post is the restaurant stack at Malik Data Centre: the tools that actually help a cafe, dhaba, fast-food outlet or restaurant, at real PKR prices, all payable on WhatsApp — and every order also gets Canva free for 1 full year, which is the tool restaurants use for menus, offer posters and daily deal posts.
@@ -20,7 +20,7 @@ A restaurant's week is menus, daily deals, food reels and customer replies — a
 | CapCut Pro | From Rs 799, 1 month | Food reels and short videos for TikTok, Instagram and WhatsApp |
 | Adobe Express | Rs 650, 12 months | Quick menu posts, deal graphics and story templates |
 | ChatGPT Plus | Rs 2,800, 1 month | Menus, captions, customer replies and offer ideas |
-| Gemini Pro | Rs 1,800, 12 months | Planning, offers and long documents in Google apps |
+| Gemini Pro | Rs 4,500, 12 months | Planning, offers and long documents in Google apps |
 | Bonus on ANY of these | Canva free for 1 full year, on your own email | Menus, offer posters, deal posts, table cards |
 
 Bonus conditions: join the WhatsApp Community + follow the WhatsApp Channel. Order route: WhatsApp +92 344 5739206. Payment: EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank, bank transfer; USDT abroad.
@@ -35,14 +35,14 @@ Bonus conditions: join the WhatsApp Community + follow the WhatsApp Channel. Ord
 
 ## Why this stack works for a restaurant
 
-CapCut Pro is the video tool: Rs 799 a month turns a dish into a reel that brings customers in — see [CapCut Pro with free Canva](/blog/buy-capcut-pro-in-pakistan-free-canva.html). ChatGPT Plus writes the words: menus, captions and replies for Rs 2,800 a month — see [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html). Gemini Pro is the year-long planning desk: Rs 1,800 for 12 months on your own Gmail — see [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html). And Canva is the daily marketing layer: the menu board, the deal poster, the WhatsApp status for today's special. The terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer). Small food businesses should also see the [small-business AI tools guide with free Canva](/blog/ai-tools-for-small-business-pakistan-free-canva.html).
+CapCut Pro is the video tool: Rs 799 a month turns a dish into a reel that brings customers in — see [CapCut Pro with free Canva](/blog/buy-capcut-pro-in-pakistan-free-canva.html). ChatGPT Plus writes the words: menus, captions and replies for Rs 2,800 a month — see [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html). Gemini Pro is the year-long planning desk: Rs 4,500 for 12 months on your own Gmail — see [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html). And Canva is the daily marketing layer: the menu board, the deal poster, the WhatsApp status for today's special. The terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer). Small food businesses should also see the [small-business AI tools guide with free Canva](/blog/ai-tools-for-small-business-pakistan-free-canva.html).
 
 ## What to know before you pay
 
 - **ChatGPT Plus carries a 25-day warranty**: Rs 2,800 for 1 month. If the access we sold fails inside it, message the same number with a screenshot.
 - **CapCut Pro starts at Rs 799 for 1 month** (2-device login); 3 months is Rs 2,800 and 6 months is Rs 4,800.
 - **Adobe Express is Rs 650 for 12 months** — the cheapest way to make quick menu and deal graphics all year.
-- **Gemini Pro is the year-long plan on your own Gmail**: Rs 1,800 for 12 months, or Rs 2,400 for 18 months.
+- **Gemini Pro is the year-long plan on your own Gmail**: Rs 4,500 for 12 months, or Rs 2,400 for 18 months.
 - The free Canva year is **separate** from any of these plans: it goes on any email you choose, and it runs a full 12 months regardless of the plan's length.
 - If you only want Canva, skip the rest: [Canva Pro](/tools/canva-pro/) is Rs 400 for 12 months on your own email.
 

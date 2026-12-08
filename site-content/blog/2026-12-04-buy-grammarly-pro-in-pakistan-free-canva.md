@@ -25,7 +25,7 @@ The 12-month plan is the clear value pick: Rs 3,500 works out at about Rs 292 a 
 
 ## What Grammarly Pro gives you
 
-Pro goes far beyond the free version's spellcheck: full-sentence rewrites, tone detection, clarity and engagement suggestions, plagiarism detection and citation help, and AI writing assistance that drafts with you. Students use it for assignments and theses, freelancers for client proposals and emails, and job seekers for CVs and cover letters. Pair it with the study stack: the [student AI tools guide with free Canva](/blog/ai-tools-for-students-pakistan-free-canva.html) covers Coursera Plus at Rs 4,400 a year and Gemini Pro at Rs 1,800 a year, and [Coursera Plus with free Canva](/blog/buy-coursera-plus-free-canva-offer.html) is the certificate route.
+Pro goes far beyond the free version's spellcheck: full-sentence rewrites, tone detection, clarity and engagement suggestions, plagiarism detection and citation help, and AI writing assistance that drafts with you. Students use it for assignments and theses, freelancers for client proposals and emails, and job seekers for CVs and cover letters. Pair it with the study stack: the [student AI tools guide with free Canva](/blog/ai-tools-for-students-pakistan-free-canva.html) covers Coursera Plus at Rs 4,400 a year and Gemini Pro at Rs 4,500 a year, and [Coursera Plus with free Canva](/blog/buy-coursera-plus-free-canva-offer.html) is the certificate route.
 
 ## How to buy Grammarly Pro and claim the free Canva year
 

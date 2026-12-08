@@ -33,7 +33,7 @@ Bonus conditions: join the WhatsApp Community + follow the WhatsApp Channel. Ord
 
 ## Why Manus Pro is different from a chatbot
 
-A chatbot answers a question. Manus takes a task — "research the top 10 suppliers for this product, compare prices, and make a sheet" — and works through it, browsing, reading, building and delivering files. That is why researchers, consultants, agency owners and students use it for work that used to take a team an afternoon. Pair it with [Gemini Pro for Rs 1,800 a year](/blog/cheapest-place-to-buy-gemini-pro-pakistan.html) for everyday research, and [Gamma Pro with free Canva](/blog/buy-gamma-pro-in-pakistan-free-canva.html) to present the results — and the terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer).
+A chatbot answers a question. Manus takes a task — "research the top 10 suppliers for this product, compare prices, and make a sheet" — and works through it, browsing, reading, building and delivering files. That is why researchers, consultants, agency owners and students use it for work that used to take a team an afternoon. Pair it with [Gemini Pro for Rs 4,500 a year](/blog/cheapest-place-to-buy-gemini-pro-pakistan.html) for everyday research, and [Gamma Pro with free Canva](/blog/buy-gamma-pro-in-pakistan-free-canva.html) to present the results — and the terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer).
 
 ## What to know before you pay
 

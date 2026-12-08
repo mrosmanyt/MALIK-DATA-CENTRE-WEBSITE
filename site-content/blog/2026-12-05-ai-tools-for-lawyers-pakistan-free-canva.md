@@ -1,14 +1,14 @@
 ---
 title: Best AI Tools for Lawyers in Pakistan — Plus Canva Free for 1 Year
 slug: ai-tools-for-lawyers-pakistan-free-canva
-description: The best AI tools for lawyers in Pakistan — ChatGPT Plus Rs 2,800, Gemini Plus Rs 600 a year, Grammarly and Notion — plus Canva free for 1 year.
+description: The best AI tools for lawyers in Pakistan — ChatGPT Plus Rs 2,800, Gemini Plus Rs 3,500 a year, Grammarly and Notion — plus Canva free for 1 year.
 date: 2026-12-05
 updated: 2026-12-05
 category: Buying Guide
 icon: fa-solid fa-scale-balanced
 keywords: ai tools for lawyers pakistan free canva, best ai tools lawyers pakistan, legal ai tools pakistan, lawyers ai tools pakistan
 tools: chatgpt-plus, gemini-plus, grammarly-pro, notion-business, canva-pro
-answer: The best AI tools for lawyers in Pakistan at Malik Data Centre are ChatGPT Plus Rs 2,800 for 1 month, Gemini Plus Rs 600 for 12 months, and Grammarly Pro Rs 1,400 a month — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash, no card needed. Every order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
+answer: The best AI tools for lawyers in Pakistan at Malik Data Centre are ChatGPT Plus Rs 2,800 for 1 month, Gemini Plus Rs 3,500 for 12 months, and Grammarly Pro Rs 1,400 a month — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash, no card needed. Every order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
 ---
 
 A lawyer's week is drafting, research, client emails, case files and court preparation — and the tools that cut that paperwork down are now cheap enough to buy in rupees. This post is the lawyer stack at Malik Data Centre: the tools that actually help in a chamber, at real PKR prices, all payable on WhatsApp — and every order also gets Canva free for 1 full year, which is the tool firms use for client guides, awareness posts and firm branding.
@@ -18,7 +18,7 @@ A lawyer's week is drafting, research, client emails, case files and court prepa
 | Tool | Price | What it does for a lawyer |
 |---|---|---|
 | ChatGPT Plus | Rs 2,800, 1 month | First drafts, summaries, client explanations |
-| Gemini Plus | Rs 600, 12 months | Research summaries and study help inside Google apps |
+| Gemini Plus | Rs 3,500, 12 months | Research summaries and study help inside Google apps |
 | Grammarly Pro | Rs 1,400, 1 month | Error-free pleadings, contracts and professional emails |
 | Notion Business | From Rs 1,250, 3 months | Case files, templates and a precedent library |
 | Gamma Pro | From Rs 2,400, 1 month | Client presentations and seminar slides |
@@ -41,7 +41,7 @@ ChatGPT Plus is the drafting tool: Rs 2,800 for a month of first drafts, plain-l
 ## What to know before you pay
 
 - **ChatGPT Plus carries a 25-day warranty**: Rs 2,800 for 1 month. If the access we sold fails inside it, message the same number with a screenshot.
-- **Gemini Plus is the year-long plan on your own Gmail**: Rs 600 for 12 months, or Rs 650 for 6 months.
+- **Gemini Plus is the year-long plan on your own Gmail**: Rs 3,500 for 12 months, or Rs 1,500 for 6 months.
 - **AI drafts are starting points, not legal advice** — always verify citations and check every draft against the law before filing or sending it.
 - The free Canva year is **separate** from any of these plans: it goes on any email you choose, and it runs a full 12 months regardless of the plan's length.
 - If you only want Canva, skip the rest: [Canva Pro](/tools/canva-pro/) is Rs 400 for 12 months on your own email.

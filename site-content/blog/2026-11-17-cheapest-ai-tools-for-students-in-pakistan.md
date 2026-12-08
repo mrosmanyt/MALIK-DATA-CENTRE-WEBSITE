@@ -8,7 +8,7 @@ category: Buying Guide
 icon: fa-solid fa-graduation-cap
 keywords: cheapest ai tools for students pakistan, cheap ai subscriptions pakistan, gemini plus price pakistan, student ai tools pakistan, canva pro for students
 tools: gemini-plus, gemini-pro, canva-pro, chatgpt-go, grammarly-pro, quillbot, edx
-answer: The cheapest listed plans for students in Pakistan are edX at Rs 400 for 12 months, Canva Pro at Rs 400 for 12 months on your email, YouTube Premium at Rs 500 for 1 month, and Gemini Plus at Rs 600 for 12 months via an activation link. Gemini Pro at Rs 1,800 for a year is the better study plan if you want it on your own Gmail. Prices are Malik Data Centre prices, paid on WhatsApp.
+answer: The cheapest listed plans for students in Pakistan are edX at Rs 400 for 12 months, Canva Pro at Rs 400 for 12 months on your email, YouTube Premium at Rs 500 for 1 month, and Gemini Plus at Rs 3,500 for 12 months via an activation link. Gemini Pro at Rs 4,500 for a year is the better study plan if you want it on your own Gmail. Prices are Malik Data Centre prices, paid on WhatsApp.
 ---
 
 “Best” and “cheapest” are different lists. The [university tools guide](/blog/best-ai-tools-for-university-students-pakistan.html) picks Gemini Pro, Grammarly and QuillBot for the work they do. This page sorts student tools by the lowest PKR price on the store, and says when the cheapest row is a poor fit for assignments.
@@ -22,11 +22,11 @@ Every price below is a catalog price. Confirm it on the tool page. The ordering 
 | [edX](/tools/edx/) 12 months | Rs 400 | Ready-made account |
 | [Canva Pro](/tools/canva-pro/) 12 months | Rs 400 | Activated on your email |
 | [YouTube Premium](/tools/youtube-premium/) 1 month | Rs 500 | On your email. 3 months are Rs 1,200 |
-| [Gemini Plus](/tools/gemini-plus/) 12 months | Rs 600 | Activation link, not the same as Pro |
-| [Adobe Express](/tools/adobe-express/) 12 months | Rs 650 | Ready-made account |
-| [CapCut Pro](/tools/capcut-pro/) team, 1 month | Rs 650 | Team invite. A private month is Rs 1,250 |
+| [Gemini Plus](/tools/gemini-plus/) 12 months | Rs 3,500 | Activation link, not the same as Pro |
+| [Adobe Express](/tools/adobe-express/) 12 months | Rs 1,500 | Ready-made account |
+| [CapCut Pro](/tools/capcut-pro/) team, 1 month | Rs 1,500 | Team invite. A private month is Rs 1,250 |
 | [Grammarly Pro](/tools/grammarly-pro/) 1 month | Rs 1,400 | On your email. 12 months are Rs 3,500 |
-| [Gemini Pro](/tools/gemini-pro/) 12 months | Rs 1,800 | On your own Gmail |
+| [Gemini Pro](/tools/gemini-pro/) 12 months | Rs 4,500 | On your own Gmail |
 | [QuillBot Premium](/tools/quillbot/) 1 month | Rs 1,800 | Ready-made account |
 | [ChatGPT Go](/tools/chatgpt-go/) 6 months | Rs 2,200 | Shared account |
 
@@ -36,7 +36,7 @@ A price under Rs 1,000 is real on this store. It is not a promise that the plan 
 
 Canva Pro at Rs 400 for 12 months is activated on your email, so posters and class presentations stay in your account. That is the design plan to buy before a shared design login. YouTube Premium at Rs 500, Rs 1,200 or Rs 6,200 is also on your email.
 
-Gemini Plus at Rs 600 for 12 months, or Rs 650 for 6 months, is an activation link. [Gemini Pro](/tools/gemini-pro/) at Rs 1,800 for 12 months is the plan that is activated on your Gmail and is the one to use for long notes and Drive files. The gap between those two starting prices is the difference between a link and your own Google account. For a thesis, pay for Gemini Pro.
+Gemini Plus at Rs 3,500 for 12 months, or Rs 1,500 for 6 months, is an activation link. [Gemini Pro](/tools/gemini-pro/) at Rs 4,500 for 12 months is the plan that is activated on your Gmail and is the one to use for long notes and Drive files. The gap between those two starting prices is the difference between a link and your own Google account. For a thesis, pay for Gemini Pro.
 
 edX at Rs 400 for 12 months is a ready-made account. Use it for courses. Do not treat a ready-made login as a private inbox.
 
@@ -51,7 +51,7 @@ CapCut’s cheapest row is a team invite at Rs 650 for 1 month, or Rs 4,100 for 
 ## A student budget in three steps
 
 1. Spend Rs 400 on Canva Pro for the year if you make slides or society posts.
-2. Spend Rs 1,800 on Gemini Pro if you study in Google Docs. Skip Gemini Plus if you need the work on your own Gmail.
+2. Spend Rs 4,500 on Gemini Pro if you study in Google Docs. Skip Gemini Plus if you need the work on your own Gmail.
 3. Add Grammarly for the month (Rs 1,400) only when a submission is in English and you will check the suggestions yourself.
 
 That is Canva plus Gemini before Grammarly, or those two plus one Grammarly month. ChatGPT Go is optional on top, not a replacement for Gemini when the files are personal.
@@ -64,11 +64,11 @@ Students outside Pakistan can order the same pages. Payment from other countries
 
 ### What is the cheapest AI tool for a student in Pakistan?
 
-edX and Canva Pro are both listed at Rs 400 for 12 months. Canva is on your email. edX is a ready-made account. For writing inside Google, Gemini Pro at Rs 1,800 is the stronger buy even though it costs more.
+edX and Canva Pro are both listed at Rs 400 for 12 months. Canva is on your email. edX is a ready-made account. For writing inside Google, Gemini Pro at Rs 4,500 is the stronger buy even though it costs more.
 
 ### Is Gemini Plus the same as Gemini Pro?
 
-No. Gemini Plus starts at Rs 600 and is delivered as an activation link. Gemini Pro starts at Rs 1,800 and is activated on your Gmail. Read both pages before you pay the cheaper one.
+No. Gemini Plus starts at Rs 1,500 and is delivered as an activation link. Gemini Pro starts at Rs 4,500 and is activated on your Gmail. Read both pages before you pay the cheaper one.
 
 ### Can I use ChatGPT Go for my thesis?
 

@@ -52,7 +52,7 @@ module.exports = [
     included: ["Gemini Plus access via an activation link", "12-month plan", "6-month plan", "Setup steps on WhatsApp"],
     faqs: [
       ["Is this the same as Gemini Pro?", "No. Gemini Pro on this store is activated on your own Gmail. Gemini Plus is a separate plan delivered as a link."],
-      ["Which length should I pick?", "The 12-month link is the lower price. The 6-month link is the shorter plan. Both are ordered from the plans above."]
+      ["Which length should I pick?", "The 6-month link is the lower price. The 12-month link is the longer plan. Both are ordered from the plans above."]
     ],
     related: ["gemini-pro", "chatgpt-go", "google-ai-ultra"]
   },

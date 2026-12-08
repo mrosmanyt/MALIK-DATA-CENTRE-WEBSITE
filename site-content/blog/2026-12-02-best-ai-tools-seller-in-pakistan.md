@@ -17,7 +17,7 @@ answer: The best AI tools seller in Pakistan is the one with a public PKR catalo
 
 ### 1. Public prices in PKR
 
-A real store publishes its prices on pages you can reopen and screenshot. If every answer is "price in inbox", you cannot compare, and the price can change after you show interest. At Malik Data Centre the catalog is public: [ChatGPT Plus](/tools/chatgpt-plus/) at Rs 2,800 for 1 month, [Gemini Pro](/tools/gemini-pro/) at Rs 1,800 for 12 months, [Coursera Plus](/tools/coursera-plus/) at Rs 4,400 for 12 months, [Canva Pro](/tools/canva-pro/) from Rs 400 for 12 months.
+A real store publishes its prices on pages you can reopen and screenshot. If every answer is "price in inbox", you cannot compare, and the price can change after you show interest. At Malik Data Centre the catalog is public: [ChatGPT Plus](/tools/chatgpt-plus/) at Rs 2,800 for 1 month, [Gemini Pro](/tools/gemini-pro/) at Rs 4,500 for 12 months, [Coursera Plus](/tools/coursera-plus/) at Rs 4,400 for 12 months, [Canva Pro](/tools/canva-pro/) from Rs 400 for 12 months.
 
 ### 2. Activation on your own email — or an honest label when it is not
 
