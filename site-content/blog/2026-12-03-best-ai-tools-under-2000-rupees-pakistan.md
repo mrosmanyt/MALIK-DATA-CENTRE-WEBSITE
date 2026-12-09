@@ -69,4 +69,4 @@ Yes. Every plan carries its own warranty — for example Udemy Personal has a 7-
 
 ### Is Gemini Pro under Rs 2,000?
 
-No. Gemini Pro (Google AI Pro) is Rs 4,500 for 12 months at Malik Data Centre, so it sits above this guide's budget; the 18-month plan is Rs 7,500. Every tool in the list above stays under Rs 2,000.
+No. Gemini Pro (Google AI Pro) is Rs 1,800 for 12 months at Malik Data Centre, so it sits above this guide's budget; the 18-month plan is Rs 2,400. Every tool in the list above stays under Rs 2,000.

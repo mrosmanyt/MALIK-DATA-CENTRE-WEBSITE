@@ -37,7 +37,7 @@ Go sits between the free plan and Plus: more messages, faster replies and more r
 
 ## ChatGPT Go vs ChatGPT Plus — which one?
 
-Go is the budget pick: Rs 2,200 covers six months. Plus is the power pick: Rs 2,800 a month for the full model range and tools. If your use is everyday chat, homework help and writing, Go is enough and the saving is large — six months of Go costs less than one month of Plus. If you need the strongest model and the full feature set for client work, go Plus. Either way the free Canva year comes with the order — the terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer). A similar budget pick is [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html), Rs 4,500 for 12 months.
+Go is the budget pick: Rs 2,200 covers six months. Plus is the power pick: Rs 2,800 a month for the full model range and tools. If your use is everyday chat, homework help and writing, Go is enough and the saving is large — six months of Go costs less than one month of Plus. If you need the strongest model and the full feature set for client work, go Plus. Either way the free Canva year comes with the order — the terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer). A similar budget pick is [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html), Rs 1,800 for 12 months.
 
 ## What to know before you pay
 

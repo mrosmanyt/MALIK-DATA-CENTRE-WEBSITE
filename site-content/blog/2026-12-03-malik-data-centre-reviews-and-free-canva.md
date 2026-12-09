@@ -42,7 +42,7 @@ The full terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tool
 
 ## What customers buy most
 
-The most-reviewed orders are the ones people ask about every day: [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html) at Rs 2,800, [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) at Rs 4,500 for 12 months, and Coursera Plus at Rs 4,400 for 12 months — see [Coursera Plus with free Canva](/blog/buy-coursera-plus-free-canva-offer.html). New buyers who want to start small can check [AI tools under Rs 2,000](/blog/best-ai-tools-under-2000-rupees-pakistan.html), where even a Rs 300 order carries the free Canva year.
+The most-reviewed orders are the ones people ask about every day: [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html) at Rs 2,800, [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) at Rs 1,800 for 12 months, and Coursera Plus at Rs 4,400 for 12 months — see [Coursera Plus with free Canva](/blog/buy-coursera-plus-free-canva-offer.html). New buyers who want to start small can check [AI tools under Rs 2,000](/blog/best-ai-tools-under-2000-rupees-pakistan.html), where even a Rs 300 order carries the free Canva year.
 
 ## What to know before you pay
 

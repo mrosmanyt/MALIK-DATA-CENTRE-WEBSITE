@@ -1,7 +1,7 @@
 ---
 title: Best AI Tools for NGOs in Pakistan — Plus Canva Free for 1 Year
 slug: ai-tools-for-ngos-pakistan-free-canva
-description: The best AI tools for NGOs in Pakistan — Coursera Plus Rs 4,400 a year, Gamma Pro from Rs 2,400, ChatGPT Plus Rs 2,800, Gemini Pro Rs 4,500 a year — plus Canva free for 1 year.
+description: The best AI tools for NGOs in Pakistan — Coursera Plus Rs 4,400 a year, Gamma Pro from Rs 2,400, ChatGPT Plus Rs 2,800, Gemini Pro Rs 1,800 a year — plus Canva free for 1 year.
 date: 2026-12-08
 updated: 2026-12-08
 category: Buying Guide
@@ -20,7 +20,7 @@ An NGO's week is donor reports, proposals, training, awareness posts and field u
 | Coursera Plus | Rs 4,400, 12 months | Staff training with certificates in each person's own name |
 | Gamma Pro | From Rs 2,400, 1 month; Rs 9,500, 12 months | Donor decks, annual reports and presentations |
 | ChatGPT Plus | Rs 2,800, 1 month | Proposals, donor emails, awareness posts and field reports |
-| Gemini Pro | Rs 4,500, 12 months | Research, planning and documents inside Google apps for a full year |
+| Gemini Pro | Rs 1,800, 12 months | Research, planning and documents inside Google apps for a full year |
 | Bonus on ANY of these | Canva free for 1 full year, on your own email | Donor posts, awareness flyers, banners and annual reports |
 
 Bonus conditions: join the WhatsApp Community + follow the WhatsApp Channel. Order route: WhatsApp +92 344 5739206. Payment: EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank, bank transfer; USDT abroad.
@@ -42,7 +42,7 @@ Coursera Plus is the trainer: Rs 4,400 for 12 months of courses with certificate
 - **ChatGPT Plus carries a 25-day warranty**: Rs 2,800 for 1 month. If the access we sold fails inside it, message the same number with a screenshot.
 - **Coursera Plus is Rs 4,400 for 12 months**, private activation on your own email, certificates in your own name, with a full 1-year warranty.
 - **Gamma Pro is Rs 2,400 for 1 month or Rs 9,500 for 12 months** on a private account, with PDF and PowerPoint export for donor decks.
-- **Gemini Pro is Rs 4,500 for 12 months** (or Rs 7,500 for 18 months) on your own Gmail — a year of AI help for research and planning.
+- **Gemini Pro is Rs 1,800 for 12 months** (or Rs 2,400 for 18 months) on your own Gmail — a year of AI help for research and planning.
 - The free Canva year is **separate** from any of these plans: it goes on any email you choose, and it runs a full 12 months regardless of the plan's length.
 - If you only want Canva, skip the rest: [Canva Pro](/tools/canva-pro/) is Rs 400 for 12 months on your own email.
 

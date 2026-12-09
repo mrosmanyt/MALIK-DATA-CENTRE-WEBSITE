@@ -1,7 +1,7 @@
 ---
 title: Best AI Tools for Engineers in Pakistan — Plus Canva Free for 1 Year
 slug: ai-tools-for-engineers-pakistan-free-canva
-description: The best AI tools for engineers in Pakistan — Cursor Pro Rs 4,200, Antigravity Rs 3,500 a year, Muse AI tokens from Rs 300, Gemini Pro Rs 4,500 a year — plus Canva free for 1 year.
+description: The best AI tools for engineers in Pakistan — Cursor Pro Rs 4,200, Antigravity Rs 3,500 a year, Muse AI tokens from Rs 300, Gemini Pro Rs 1,800 a year — plus Canva free for 1 year.
 date: 2026-12-06
 updated: 2026-12-06
 category: Buying Guide
@@ -20,7 +20,7 @@ An engineer's week is code, documentation, specs, reports and presentations — 
 | Cursor Pro | Rs 4,200, 1 month | AI code editor — write, debug and refactor in one place |
 | Antigravity | Rs 3,500, 12 months | Google's agentic coding platform — agents, missions, workflows |
 | Muse AI tokens | From Rs 300, 1B tokens | API credits for Claude — 1B Rs 300, 31B Rs 2,000, refill Rs 500/B |
-| Gemini Pro | Rs 4,500, 12 months | Research summaries and study help inside Google apps |
+| Gemini Pro | Rs 1,800, 12 months | Research summaries and study help inside Google apps |
 | Gamma Pro | From Rs 2,400, 1 month | Project decks and technical presentations |
 | Bonus on ANY of these | Canva free for 1 full year, on your own email | Diagrams, posters, decks and portfolio designs |
 
@@ -43,7 +43,7 @@ Cursor Pro is the daily driver: Rs 4,200 for a month of AI-assisted coding in a 
 - **Cursor Pro is a private account for 1 month**: Rs 4,200. Longer plans are on the store page.
 - **Antigravity is the year-long value pick**: Rs 3,500 for 12 months on your own setup.
 - **Muse AI tokens are API credits, not a subscription**: buy the pack you need, refill at Rs 500 per billion tokens.
-- **Gemini Pro is the year-long plan on your own Gmail**: Rs 4,500 for 12 months, or Rs 2,400 for 18 months.
+- **Gemini Pro is the year-long plan on your own Gmail**: Rs 1,800 for 12 months, or Rs 2,400 for 18 months.
 - The free Canva year is **separate** from any of these plans: it goes on any email you choose, and it runs a full 12 months regardless of the plan's length.
 - If you only want Canva, skip the rest: [Canva Pro](/tools/canva-pro/) is Rs 400 for 12 months on your own email.
 

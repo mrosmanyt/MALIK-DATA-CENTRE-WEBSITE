@@ -1,14 +1,14 @@
 ---
 title: Buy Gemini Pro in Pakistan and Get Canva Free for 1 Year
 slug: buy-gemini-pro-in-pakistan-free-canva
-description: Buy Gemini Pro (Google AI Pro) in Pakistan for Rs 4,500 for 12 months on your own Gmail — and get Canva free for 1 full year with the same order.
+description: Buy Gemini Pro (Google AI Pro) in Pakistan for Rs 1,800 for 12 months on your own Gmail — and get Canva free for 1 full year with the same order.
 date: 2026-12-02
 updated: 2026-12-02
 category: Buying Guide
 icon: fa-solid fa-star-of-life
 keywords: buy gemini pro pakistan free canva, gemini pro pakistan bonus, google ai pro pakistan price, gemini pro with free canva
 tools: gemini-pro, canva-pro
-answer: Gemini Pro (Google AI Pro) costs Rs 4,500 for 12 months at Malik Data Centre, activated on your own Gmail; the 18-month plan is Rs 7,500. Order on WhatsApp +92 344 5739206 and pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer. The same order qualifies for the store's bonus: Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
+answer: Gemini Pro (Google AI Pro) costs Rs 1,800 for 12 months at Malik Data Centre, activated on your own Gmail; the 18-month plan is Rs 2,400. Order on WhatsApp +92 344 5739206 and pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer. The same order qualifies for the store's bonus: Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
 ---
 
 Gemini Pro is the value buy in this catalog: a full year of Google AI Pro on your own Gmail for less than one month of the official dollar subscription. This post covers that purchase — and the bonus attached to it, a free year of Canva on your own email with the same order.
@@ -19,8 +19,8 @@ For the plain walkthrough, see [how to buy Gemini Pro in Pakistan](/blog/how-to-
 
 | Item | Detail |
 |---|---|
-| Gemini Pro (Google AI Pro) | 12 Months Plan, Rs 4,500 (≈ $16.20), activated on your own Gmail |
-| Longer plan | 18 Months Plan, Rs 7,500 (≈ $27), activated on your own Gmail |
+| Gemini Pro (Google AI Pro) | 12 Months Plan, Rs 1,800 (≈ $6.48), activated on your own Gmail |
+| Longer plan | 18 Months Plan, Rs 2,400 (≈ $8.64), activated on your own Gmail |
 | Bonus | Canva free for 1 full year, on your own email |
 | Bonus conditions | Join the WhatsApp Community + follow the WhatsApp Channel |
 | Order route | WhatsApp +92 344 5739206 |
@@ -29,7 +29,7 @@ For the plain walkthrough, see [how to buy Gemini Pro in Pakistan](/blog/how-to-
 ## How to buy and claim, step by step
 
 1. Do the free step first: join the [WhatsApp Community](https://chat.whatsapp.com/FA4CLYGdoZn1PXhENEAMGJ) and follow the [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8Hycp3gvWclMCHv02Z) — both are required to claim the Canva year.
-2. Message WhatsApp +92 344 5739206 with "Gemini Pro, 12 Months Plan, Rs 4,500" (or the 18-month plan) and the Gmail you want activated.
+2. Message WhatsApp +92 344 5739206 with "Gemini Pro, 12 Months Plan, Rs 1,800" (or the 18-month plan) and the Gmail you want activated.
 3. Pay with your wallet or bank and send the screenshot in the same chat.
 4. Activation lands on your own Gmail — most orders are ready in 5–30 minutes, per the [delivery policy](/delivery-policy/).
 5. Claim the bonus in the same chat: the email you want Canva on — it can be the same Gmail or a different one. It is set up free for 1 full year.
@@ -41,7 +41,7 @@ Gemini lives inside Gmail, Docs and Drive; Canva is where the output becomes a d
 ## What to know before you pay
 
 - Activation is on **your own Gmail** for both Gemini plans — not a shared account, not a ready-made login. Your Google account keeps its own history and files.
-- Pick the plan length by how you work: 12 months at Rs 4,500 is the standard buy; 18 months at Rs 7,500 covers you half a year longer if you know you will stay.
+- Pick the plan length by how you work: 12 months at Rs 1,800 is the standard buy; 18 months at Rs 2,400 covers you half a year longer if you know you will stay.
 - The free Canva year runs its own full 12 months from claim, on the email you choose.
 - If you only want Canva, buy it directly: [Canva Pro](/tools/canva-pro/) is Rs 400 for 12 months on your own email.
 
@@ -51,7 +51,7 @@ We are an independent reseller. Product names belong to their owners. Prices her
 
 ### How much is Gemini Pro in Pakistan?
 
-Rs 4,500 for 12 months, activated on your own Gmail, at Malik Data Centre. The 18-month plan is Rs 7,500. Live prices are on the [Gemini Pro page](/tools/gemini-pro/).
+Rs 1,800 for 12 months, activated on your own Gmail, at Malik Data Centre. The 18-month plan is Rs 2,400. Live prices are on the [Gemini Pro page](/tools/gemini-pro/).
 
 ### Do I get Canva free with Gemini Pro?
 

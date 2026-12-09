@@ -20,7 +20,7 @@ Canva is the design tool almost every Pakistani freelancer, student, shop owner 
 | Canva Pro on its own | Rs 400 for 12 months | Canva Pro on your own email for a full year |
 | Canva Pro Admin | Rs 9,000 for 12 months | Admin panel access for teams |
 | Gemini Plus + free Canva | Rs 3,500 for 12 months | Gemini Plus for a year AND Canva free for 1 year |
-| Gemini Pro + free Canva | Rs 4,500 for 12 months | Gemini Pro for a year AND Canva free for 1 year |
+| Gemini Pro + free Canva | Rs 1,800 for 12 months | Gemini Pro for a year AND Canva free for 1 year |
 | CapCut Pro + free Canva | From Rs 799 for 1 month | CapCut Pro for a month AND Canva free for 1 year |
 | ChatGPT Plus + free Canva | Rs 2,800 for 1 month | ChatGPT Plus for a month AND Canva free for 1 year |
 
@@ -43,7 +43,7 @@ If you only want Canva and nothing else, buy it on its own: Rs 400 for 12 months
 - **Canva Pro on its own is Rs 400 for 12 months**, activated on your own email. The Admin plan is Rs 9,000 for 12 months.
 - **The cheapest route to a free Canva year is Gemini Plus**: Rs 3,500 for 12 months, and Canva free for 1 year comes with it.
 - **ChatGPT Plus carries a 25-day warranty**: Rs 2,800 for 1 month. If the access we sold fails inside it, message the same number with a screenshot.
-- **Gemini Pro is the year-long plan on your own Gmail**: Rs 4,500 for 12 months, or Rs 2,400 for 18 months.
+- **Gemini Pro is the year-long plan on your own Gmail**: Rs 1,800 for 12 months, or Rs 2,400 for 18 months.
 - The free Canva year is **separate** from any of these plans: it goes on any email you choose, and it runs a full 12 months regardless of the plan's length.
 - Any paid order qualifies — even the cheapest one. There is no minimum spend beyond the tool itself.
 

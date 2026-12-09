@@ -23,7 +23,7 @@ Use it for work that is actually a poster:
 - A story size and a post size of the same design. Resize once. Do not rebuild it.
 - A simple menu or a Ramadan timing card. Canva is enough. You do not need Photoshop for text on a photo.
 
-There is also a Canva admin panel at Rs 4,500 for 12 months, listed with an original price of Rs 15,000, for up to 500 seats. That row is for someone allocating seats, not for a shop with one phone. Ignore it unless you already know you run a panel.
+There is also a Canva admin panel at Rs 1,800 for 12 months, listed with an original price of Rs 15,000, for up to 500 seats. That row is for someone allocating seats, not for a shop with one phone. Ignore it unless you already know you run a panel.
 
 If you retouch inside the Picsart app every day, that is a different editor, priced in the [Picsart Pro guide](/blog/picsart-pro-price-in-pakistan.html) at Rs 3,500 for 11 months on your email. Most shops should not start there. A clean poster in Canva sells the item. A heavy retouch does not, if the price and the size are missing.
 

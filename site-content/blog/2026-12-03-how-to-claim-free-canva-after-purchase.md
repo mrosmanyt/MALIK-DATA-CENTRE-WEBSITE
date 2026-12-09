@@ -25,7 +25,7 @@ Open the [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8Hycp3gvWclMCHv02
 
 Buy anything from malikdatacentre.store — any tool, any plan, any price. There is no minimum order value: a 12-month plan, a 1-month plan and the cheapest item in the catalog all qualify. Order on the site or directly on WhatsApp +92 344 5739206, pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer — USDT via Binance from other countries — and keep your payment screenshot. Most orders are ready in 5–30 minutes, per the [delivery policy](/delivery-policy/).
 
-Popular first orders that carry the bonus: [ChatGPT Plus Rs 2,800 a month](/tools/chatgpt-plus/), [Gemini Pro Rs 4,500 for 12 months](/tools/gemini-pro/), [CapCut Pro from Rs 799 a month](/tools/capcut-pro/) and [Coursera Plus Rs 4,400 for 12 months](/tools/coursera-plus/). The offer itself is published in the [homepage offer section](/#free-canva-offer).
+Popular first orders that carry the bonus: [ChatGPT Plus Rs 2,800 a month](/tools/chatgpt-plus/), [Gemini Pro Rs 1,800 for 12 months](/tools/gemini-pro/), [CapCut Pro from Rs 799 a month](/tools/capcut-pro/) and [Coursera Plus Rs 4,400 for 12 months](/tools/coursera-plus/). The offer itself is published in the [homepage offer section](/#free-canva-offer).
 
 ## Step 4 — Claim in the same WhatsApp chat
 

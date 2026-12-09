@@ -8,7 +8,7 @@ category: Buying Guide
 icon: fa-solid fa-palette
 keywords: canva pro price pakistan, canva pro rs 400, canva free 1 year pakistan, canva pro pakistan price, free canva vs paid canva
 tools: canva-pro
-answer: Canva Pro at Malik Data Centre is Rs 400 for 12 months, activated on your own email — or free for 1 full year with any other purchase. Buy any product — ChatGPT Go Rs 2,200 for 6 months, Gemini Pro Rs 4,500 for 12 months, CapCut Pro from Rs 799 a month — and the same 12-month Canva activation comes free. Order on WhatsApp +92 344 5739206; join the WhatsApp Community and follow the Channel to claim.
+answer: Canva Pro at Malik Data Centre is Rs 400 for 12 months, activated on your own email — or free for 1 full year with any other purchase. Buy any product — ChatGPT Go Rs 2,200 for 6 months, Gemini Pro Rs 1,800 for 12 months, CapCut Pro from Rs 799 a month — and the same 12-month Canva activation comes free. Order on WhatsApp +92 344 5739206; join the WhatsApp Community and follow the Channel to claim.
 ---
 
 Canva Pro is the cheapest design tool in the store — Rs 400 for a full 12 months on your own email. That makes the comparison in this post a simple one: pay Rs 400 for Canva alone, or buy something else you need and get the same 12 months of Canva free with it. Both routes end at the same activation, on the same kind of account, for the same year.
@@ -32,7 +32,7 @@ If Canva is genuinely the only tool you need, pay the Rs 400. It is 12 months on
 If you were going to buy another tool anyway, the free route wins by the full Rs 400. Three common examples:
 
 - **ChatGPT Go Rs 2,200 for 6 months** — writing, scripts and study help, plus Canva free for the year. The Canva year alone would have cost Rs 400; here it costs nothing extra.
-- **Gemini Pro Rs 4,500 for 12 months** — a year of Google AI, plus Canva free for the year. Two year-long tools for the price of one.
+- **Gemini Pro Rs 1,800 for 12 months** — a year of Google AI, plus Canva free for the year. Two year-long tools for the price of one.
 - **CapCut Pro from Rs 799 a month** — video editing, plus Canva free for thumbnails and covers.
 
 Any product qualifies — there is no minimum order value — so the maths works the same way for a Rs 799 tool as for a Rs 30,000 one. The step-by-step claim guide is [how to claim your free Canva](/blog/how-to-claim-free-canva-after-purchase.html), and the full questions page is the [free Canva offer FAQ](/blog/malik-data-centre-free-canva-offer-faq.html).

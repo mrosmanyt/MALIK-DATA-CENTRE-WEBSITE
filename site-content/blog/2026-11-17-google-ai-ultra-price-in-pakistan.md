@@ -72,12 +72,12 @@ Gemini Pro is the writing and Google-apps plan. The price and the lengths are in
 
 | Plan | Duration | Access | Price |
 |---|---|---|---|
-| Gemini Pro | 12 months | On your Gmail | Rs 4,500 |
-| Gemini Pro 18 Months | 18 months of Gemini Pro | On your email | Rs 7,500 |
+| Gemini Pro | 12 months | On your Gmail | Rs 1,800 |
+| Gemini Pro 18 Months | 18 months of Gemini Pro | On your email | Rs 2,400 |
 
-The 12-month Gemini listing's price and original price are both Rs 4,500. The side-by-side of the two families is on [Gemini Pro vs Google AI Ultra](/comparisons/gemini-pro-vs-google-ai-ultra/).
+The 12-month Gemini listing's price and original price are both Rs 1,800. The side-by-side of the two families is on [Gemini Pro vs Google AI Ultra](/comparisons/gemini-pro-vs-google-ai-ultra/).
 
-Buy the Rs 4,500 year if the work is Docs, Gmail, study notes and ordinary chat. Pro includes some image and video tools. The amount is whatever Google shows on that account. If the real job is generating video every week, Pro is the wrong row. A shared Ultra month at Rs 2,500 is the test. The Rs 26,000 and Rs 30,000 rows are for people who already know they need the slot or the Flow 20x plan.
+Buy the Rs 1,800 year if the work is Docs, Gmail, study notes and ordinary chat. Pro includes some image and video tools. The amount is whatever Google shows on that account. If the real job is generating video every week, Pro is the wrong row. A shared Ultra month at Rs 2,500 is the test. The Rs 26,000 and Rs 30,000 rows are for people who already know they need the slot or the Flow 20x plan.
 
 A student who needs a stronger Gemini model for essays should not pay Ultra prices to get there. The year of Pro on your own Gmail keeps the chats in the account you already use. Ultra shared does not.
 
@@ -121,4 +121,4 @@ No. The Rs 2,500 row is a shared account with a 25-day warranty line. Use it to 
 
 ### I only write in Docs. Which plan?
 
-Buy Gemini Pro. The 12-month plan on your Gmail is Rs 4,500. Ultra is the video and high-usage tier. The comparison page walks through that split without a made-up video quota.
+Buy Gemini Pro. The 12-month plan on your Gmail is Rs 1,800. Ultra is the video and high-usage tier. The comparison page walks through that split without a made-up video quota.

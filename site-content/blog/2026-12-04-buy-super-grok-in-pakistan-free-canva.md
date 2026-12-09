@@ -26,7 +26,7 @@ All plans are activated on your own email, so the account stays yours. The warra
 
 ## What SuperGrok gives you
 
-SuperGrok is Grok's top tier. You get the strongest Grok model for long reasoning and research, live search across X for breaking news and trends as they happen, image generation, and the X Premium+ perks — the blue checkmark, ad-free X, longer posts and boosted replies. If you follow news, trade crypto, run a social media account or research what people are actually saying right now, the live X search is the feature no other chatbot plan has. Compare it with the other flagship chats: [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html) is Rs 2,800 a month and [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) is Rs 4,500 for 12 months.
+SuperGrok is Grok's top tier. You get the strongest Grok model for long reasoning and research, live search across X for breaking news and trends as they happen, image generation, and the X Premium+ perks — the blue checkmark, ad-free X, longer posts and boosted replies. If you follow news, trade crypto, run a social media account or research what people are actually saying right now, the live X search is the feature no other chatbot plan has. Compare it with the other flagship chats: [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html) is Rs 2,800 a month and [Gemini Pro with free Canva](/blog/buy-gemini-pro-in-pakistan-free-canva.html) is Rs 1,800 for 12 months.
 
 ## How to buy SuperGrok and claim the free Canva year
 

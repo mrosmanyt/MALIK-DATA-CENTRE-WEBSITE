@@ -1,14 +1,14 @@
 ---
 title: Best AI Tools for Gym Trainers in Pakistan — Plus Canva Free for 1 Year
 slug: ai-tools-for-gym-trainers-pakistan-free-canva
-description: The best AI tools for gym trainers in Pakistan — CapCut Pro Rs 799, Kling AI Rs 1,800 a month, ChatGPT Plus Rs 2,800, Gemini Pro Rs 4,500 a year — plus Canva free for 1 year.
+description: The best AI tools for gym trainers in Pakistan — CapCut Pro Rs 799, Kling AI Rs 1,800 a month, ChatGPT Plus Rs 2,800, Gemini Pro Rs 1,800 a year — plus Canva free for 1 year.
 date: 2026-12-06
 updated: 2026-12-06
 category: Buying Guide
 icon: fa-solid fa-dumbbell
 keywords: ai tools for gym trainers pakistan free canva, best ai tools fitness trainers pakistan, gym trainer content tools pakistan, fitness ai tools pakistan
 tools: capcut-pro, kling-ai, chatgpt-plus, gemini-pro, canva-pro
-answer: The best AI tools for gym trainers in Pakistan at Malik Data Centre are CapCut Pro from Rs 799 a month, Kling AI from Rs 1,800 a month for 660 credits, ChatGPT Plus Rs 2,800 a month with a 25-day warranty, and Gemini Pro Rs 4,500 for 12 months on your own Gmail — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash, no card needed. Every order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
+answer: The best AI tools for gym trainers in Pakistan at Malik Data Centre are CapCut Pro from Rs 799 a month, Kling AI from Rs 1,800 a month for 660 credits, ChatGPT Plus Rs 2,800 a month with a 25-day warranty, and Gemini Pro Rs 1,800 for 12 months on your own Gmail — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash, no card needed. Every order also gets Canva free for 1 full year on your own email — join the WhatsApp Community, follow the Channel, and claim in the same chat.
 ---
 
 A gym trainer's week is workout videos, client plans, diet charts and class posts — and the tools that make that content faster are now cheap enough to buy in rupees. This post is the trainer stack at Malik Data Centre: the tools that actually help a gym trainer, fitness coach or online coach, at real PKR prices, all payable on WhatsApp — and every order also gets Canva free for 1 full year, which is the tool trainers use for workout cards, diet charts, class timetables and client posts.
@@ -20,7 +20,7 @@ A gym trainer's week is workout videos, client plans, diet charts and class post
 | CapCut Pro | From Rs 799, 1 month | Workout clips and client transformation videos |
 | Kling AI | From Rs 1,800 a month (660 credits) | AI video clips for reels and ads |
 | ChatGPT Plus | Rs 2,800, 1 month | Workout plans, diet charts, captions and client replies |
-| Gemini Pro | Rs 4,500, 12 months | Research, client plans and long documents in Google apps |
+| Gemini Pro | Rs 1,800, 12 months | Research, client plans and long documents in Google apps |
 | Veo 3 Ultra (premium) | 5X Rs 15,000 | Premium AI video for high-end gym promos |
 | Bonus on ANY of these | Canva free for 1 full year, on your own email | Workout cards, diet charts, timetables, client posts |
 
@@ -44,7 +44,7 @@ CapCut Pro is the editing tool: Rs 799 a month turns a workout session into a re
 - **CapCut Pro starts at Rs 799 for 1 month** (2-device login); 3 months is Rs 2,800 and 6 months is Rs 4,800.
 - **Kling AI is Rs 1,800 a month for 660 credits**, or Rs 2,400 for a 750-credit plan.
 - **Veo 3 Ultra 5X is Rs 15,000 with a 15-day warranty**; the 20X plan is Rs 30,000 and the Extension is Rs 1,990 with a 30-day warranty.
-- **Gemini Pro is the year-long plan on your own Gmail**: Rs 4,500 for 12 months, or Rs 2,400 for 18 months.
+- **Gemini Pro is the year-long plan on your own Gmail**: Rs 1,800 for 12 months, or Rs 2,400 for 18 months.
 - The free Canva year is **separate** from any of these plans: it goes on any email you choose, and it runs a full 12 months regardless of the plan's length.
 - If you only want Canva, skip the rest: [Canva Pro](/tools/canva-pro/) is Rs 400 for 12 months on your own email.
 
