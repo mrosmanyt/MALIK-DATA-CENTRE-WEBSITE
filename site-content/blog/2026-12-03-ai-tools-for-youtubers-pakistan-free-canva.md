@@ -1,14 +1,14 @@
 ---
 title: Best AI Tools for YouTubers in Pakistan — Plus Canva Free for 1 Year
 slug: ai-tools-for-youtubers-pakistan-free-canva
-description: The best AI tools for YouTubers in Pakistan — Veo 3 Ultra from Rs 15,000, vidIQ Max Rs 2,200, CapCut Pro from Rs 799 — plus Canva free for 1 year with every order.
+description: The best AI tools for YouTubers in Pakistan — Veo 3 Ultra from Rs 19,450, vidIQ Max Rs 2,200, CapCut Pro from Rs 799 — plus Canva free for 1 year with every order.
 date: 2026-12-03
 updated: 2026-12-03
 category: Buying Guide
 icon: fa-solid fa-video
 keywords: ai tools for youtubers pakistan free canva, best ai tools youtubers pakistan, youtube tools pakistan, veo 3 ultra youtubers pakistan, vidiq max pakistan
 tools: google-ai-ultra, vidiq-max, capcut-pro, heygen, canva-pro
-answer: The best AI tools for YouTubers in Pakistan at Malik Data Centre are Veo 3 Ultra from Rs 15,000, vidIQ Max Rs 2,200 a month, CapCut Pro from Rs 799 a month, and HeyGen 600 credits for Rs 5,400 — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash. Every order also gets Canva free for 1 full year on your own email — join the Community, follow the Channel, and claim in the same chat.
+answer: The best AI tools for YouTubers in Pakistan at Malik Data Centre are Veo 3 Ultra from Rs 19,450, vidIQ Max Rs 2,200 a month, CapCut Pro from Rs 799 a month, and HeyGen 600 credits for Rs 5,400 — all payable on WhatsApp +92 344 5739206 with EasyPaisa or JazzCash. Every order also gets Canva free for 1 full year on your own email — join the Community, follow the Channel, and claim in the same chat.
 ---
 
 A YouTube channel in Pakistan runs on four jobs: the idea, the video, the edit and the thumbnail. The first three need AI tools; the fourth is Canva — and that is exactly the pairing this post is about. Every tool below is sold at Malik Data Centre at a real PKR price, payable on WhatsApp, and every single order also gets Canva free for 1 full year, which is the tool YouTubers use for thumbnails anyway.
@@ -41,7 +41,7 @@ A video's click-through rate is decided by its thumbnail, and its watch time by 
 
 ## What to know before you pay
 
-- **Veo 3 Ultra is the video engine**: Flow Ultra 5x at Rs 15,000 or 20x at Rs 30,000, both with a 15-day warranty — see [Veo 3 Ultra with free Canva](/blog/buy-veo-3-ultra-in-pakistan-free-canva.html).
+- **Veo 3 Ultra is the video engine**: Flow Ultra 5x at Rs 19,450 or 20x at Rs 44,450, both with a 15-day warranty — see [Veo 3 Ultra with free Canva](/blog/buy-veo-3-ultra-in-pakistan-free-canva.html).
 - **vidIQ Max is the growth tool**: Rs 2,200 a month for research, titles and audits — see [vidIQ with free Canva](/blog/buy-vidiq-in-pakistan-free-canva.html).
 - **CapCut Pro is the cheapest editor**: from Rs 799 a month — see [CapCut Pro with free Canva](/blog/buy-capcut-pro-in-pakistan-free-canva.html).
 - **HeyGen makes faceless videos possible**: 600 credits for Rs 5,400 — see [HeyGen with free Canva](/blog/buy-heygen-in-pakistan-free-canva.html).

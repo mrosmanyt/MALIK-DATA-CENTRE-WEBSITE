@@ -1,7 +1,7 @@
 ---
-title: Buy Google AI Ultra in Pakistan — From Rs 1,990 + Canva Free for 1 Year
+title: Buy Google AI Ultra in Pakistan — From Rs 19,450 + Canva Free for 1 Year
 slug: buy-google-ai-ultra-pakistan-free-canva
-description: Buy Google AI Ultra in Pakistan from Rs 1,990 a month — Veo, Flow and Gemini Advanced — plus Canva FREE for 1 full year with your order.
+description: Buy Google AI Ultra in Pakistan from Rs 19,450 a month — Veo, Flow and Gemini Advanced — plus Canva FREE for 1 full year with your order.
 date: 2026-12-06
 updated: 2026-12-06
 category: Buying Guide
@@ -19,7 +19,7 @@ Google AI Ultra is Google's top AI tier: Gemini Advanced, Veo video generation, 
 |---|---|---|
 | Google AI Ultra, 1 month plan | Rs 1,990 | Delivered on WhatsApp |
 | Google AI Ultra, 1 month subscription | Rs 2,500 | Shared premium account |
-| Higher tiers | Rs 15,000 / Rs 26,000 / Rs 30,000 | Larger plans and dedicated slots — confirm on WhatsApp |
+| Higher tiers | Rs 19,450 / Rs 26,000 / Rs 44,450 | Larger plans and dedicated slots — confirm on WhatsApp |
 | Bonus on this order | Canva free for 1 full year, on your own email | Thumbnails, covers, posters and social designs |
 
 Bonus conditions: join the WhatsApp Community + follow the WhatsApp Channel. Order route: WhatsApp +92 344 5739206. Payment: EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank, bank transfer; USDT abroad.
@@ -38,7 +38,7 @@ Ultra bundles what Google's cheaper tiers split apart: Gemini Advanced for writi
 
 ## What to know before you pay
 
-- **Ultra starts from Rs 1,990 a month**: the Rs 1,990 plan is delivered on WhatsApp; the Rs 2,500 option is a shared premium subscription. Higher tiers (Rs 15,000, Rs 26,000, Rs 30,000) cover larger plans and dedicated slots — confirm the right one in the chat before paying.
+- **Ultra starts from Rs 1,990 a month**: the Rs 1,990 plan is delivered on WhatsApp; the Rs 2,500 option is a shared premium subscription. Higher tiers (Rs 19,450, Rs 26,000, Rs 44,450) cover larger plans and dedicated slots — confirm the right one in the chat before paying.
 - **No card needed**: pay with EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank or bank transfer in Pakistan; USDT via Binance from other countries.
 - **The free Canva year is separate** from the Ultra plan: it goes on any email you choose, and it runs a full 12 months regardless of the plan's length.
 - If you only want Canva, skip the rest: [Canva Pro](/tools/canva-pro/) is Rs 400 for 12 months on your own email.

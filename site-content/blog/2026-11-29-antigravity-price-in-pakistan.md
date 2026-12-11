@@ -26,7 +26,7 @@ The 18-month plan is the better rate: Rs 800 more than the yearly plan buys six 
 
 ## Standalone Antigravity vs the Ultra bundle
 
-Antigravity is also a feature inside Google AI Ultra. Our [Google AI Ultra page](/tools/google-ai-ultra/) lists five ways in, from the Veo 3 Extension Based plan at Rs 1,990 to the 20X Full Max Ultra Plan at Rs 30,000, and the Shared Base plan at Rs 2,500 for one month includes Antigravity too.
+Antigravity is also a feature inside Google AI Ultra. Our [Google AI Ultra page](/tools/google-ai-ultra/) lists five ways in, from the Veo 3 Extension Based plan at Rs 1,990 to the 20x Antigravity plan at Rs 44,450, and the Shared Base plan at Rs 2,500 for one month includes Antigravity too.
 
 The maths decides. If you want Veo 3, Flow and Gemini Ultra as well, a bundle is the right buy. If you only want Antigravity, paying a monthly bundle price for 12 or 18 months costs far more than Rs 3,500 or Rs 4,300 once. The standalone plan exists for exactly that case: one tool, one payment, long duration.
 

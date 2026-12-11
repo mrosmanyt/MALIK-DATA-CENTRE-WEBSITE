@@ -21,7 +21,7 @@ A gym trainer's week is workout videos, client plans, diet charts and class post
 | Kling AI | From Rs 1,800 a month (660 credits) | AI video clips for reels and ads |
 | ChatGPT Plus | Rs 2,800, 1 month | Workout plans, diet charts, captions and client replies |
 | Gemini Pro | Rs 1,800, 12 months | Research, client plans and long documents in Google apps |
-| Veo 3 Ultra (premium) | 5X Rs 15,000 | Premium AI video for high-end gym promos |
+| Veo 3 Ultra (premium) | 5X Rs 19,450 | Premium AI video for high-end gym promos |
 | Bonus on ANY of these | Canva free for 1 full year, on your own email | Workout cards, diet charts, timetables, client posts |
 
 Bonus conditions: join the WhatsApp Community + follow the WhatsApp Channel. Order route: WhatsApp +92 344 5739206. Payment: EasyPaisa, JazzCash, NayaPay, UPaisa, Meezan Bank, bank transfer; USDT abroad.
@@ -36,14 +36,14 @@ Bonus conditions: join the WhatsApp Community + follow the WhatsApp Channel. Ord
 
 ## Why this stack works for a trainer
 
-CapCut Pro is the editing tool: Rs 799 a month turns a workout session into a reel — see [CapCut Pro with free Canva](/blog/buy-capcut-pro-in-pakistan-free-canva.html). Kling AI makes AI video clips from a prompt: 660 credits for Rs 1,800 a month — see [Kling AI with free Canva](/blog/buy-kling-ai-in-pakistan-free-canva.html). ChatGPT Plus writes the plans: workout programs, diet charts and captions for Rs 2,800 a month — see [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html). Veo 3 Ultra is the premium option for a high-end gym promo: 5X for Rs 15,000 with a 15-day warranty — see [Veo 3 Ultra with free Canva](/blog/buy-veo-3-ultra-in-pakistan-free-canva.html). And Canva is the daily content layer: the workout card, the diet chart, the class timetable. The terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer). Trainers who post video should also see the [YouTuber AI tools guide with free Canva](/blog/ai-tools-for-youtubers-pakistan-free-canva.html).
+CapCut Pro is the editing tool: Rs 799 a month turns a workout session into a reel — see [CapCut Pro with free Canva](/blog/buy-capcut-pro-in-pakistan-free-canva.html). Kling AI makes AI video clips from a prompt: 660 credits for Rs 1,800 a month — see [Kling AI with free Canva](/blog/buy-kling-ai-in-pakistan-free-canva.html). ChatGPT Plus writes the plans: workout programs, diet charts and captions for Rs 2,800 a month — see [ChatGPT Plus with free Canva](/blog/buy-chatgpt-plus-in-pakistan-free-canva.html). Veo 3 Ultra is the premium option for a high-end gym promo: 5X for Rs 19,450 with a 15-day warranty — see [Veo 3 Ultra with free Canva](/blog/buy-veo-3-ultra-in-pakistan-free-canva.html). And Canva is the daily content layer: the workout card, the diet chart, the class timetable. The terms are in the [free Canva offer guide](/blog/free-canva-with-ai-tools-pakistan.html) and the [offer section](/#free-canva-offer). Trainers who post video should also see the [YouTuber AI tools guide with free Canva](/blog/ai-tools-for-youtubers-pakistan-free-canva.html).
 
 ## What to know before you pay
 
 - **ChatGPT Plus carries a 25-day warranty**: Rs 2,800 for 1 month. If the access we sold fails inside it, message the same number with a screenshot.
 - **CapCut Pro starts at Rs 799 for 1 month** (2-device login); 3 months is Rs 2,800 and 6 months is Rs 4,800.
 - **Kling AI is Rs 1,800 a month for 660 credits**, or Rs 2,400 for a 750-credit plan.
-- **Veo 3 Ultra 5X is Rs 15,000 with a 15-day warranty**; the 20X plan is Rs 30,000 and the Extension is Rs 1,990 with a 30-day warranty.
+- **Veo 3 Ultra 5X is Rs 19,450 with a 15-day warranty**; the 20X plan is Rs 44,450 and the Extension is Rs 1,990 with a 30-day warranty.
 - **Gemini Pro is the year-long plan on your own Gmail**: Rs 1,800 for 12 months, or Rs 2,400 for 18 months.
 - The free Canva year is **separate** from any of these plans: it goes on any email you choose, and it runs a full 12 months regardless of the plan's length.
 - If you only want Canva, skip the rest: [Canva Pro](/tools/canva-pro/) is Rs 400 for 12 months on your own email.

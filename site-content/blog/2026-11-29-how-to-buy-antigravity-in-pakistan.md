@@ -41,7 +41,7 @@ Send the payment screenshot in the same chat. The [delivery policy](/delivery-po
 
 ## Standalone or bundle: the one-minute check
 
-Buy standalone Antigravity if Antigravity is the tool you will actually open every day. Buy a [Google AI Ultra](/tools/google-ai-ultra/) plan instead if you also need Veo 3 video, Flow and Gemini Ultra — the bundle rows run from Rs 1,990 to Rs 30,000 depending on the tier and duration. Do not buy the bundle for one feature and do not buy standalone Antigravity expecting Veo 3 inside it.
+Buy standalone Antigravity if Antigravity is the tool you will actually open every day. Buy a [Google AI Ultra](/tools/google-ai-ultra/) plan instead if you also need Veo 3 video, Flow and Gemini Ultra — the bundle rows run from Rs 19,450 to Rs 44,450 depending on the tier and duration. Do not buy the bundle for one feature and do not buy standalone Antigravity expecting Veo 3 inside it.
 
 ## FAQ
 
