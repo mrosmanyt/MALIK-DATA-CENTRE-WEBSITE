@@ -76,7 +76,13 @@ const endSession = res => setCookie(res, "", 0);
 async function current(req) {
   const t = readToken(cookies(req)[COOKIE]);
   if (!t) return null;
-  const user = await getUser(t.u);
+  let user = null;
+  try { user = await getUser(t.u); } catch (e) {
+    // Database outage (e.g. Redis quota exhausted): a validly signed Owner
+    // session stays usable; other accounts wait for the database.
+    if (t.u === "admin") return { u: "admin", name: "Owner", role: "owner", v: t.v };
+    return null;
+  }
   if (!user || user.disabled || (user.v || 1) !== t.v) return null;
   return user;
 }

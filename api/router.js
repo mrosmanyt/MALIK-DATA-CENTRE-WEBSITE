@@ -30,11 +30,23 @@ const SECTIONS = {
 const MAX_SECTION = { blog: 1500000, reviews: 400000, tools: 400000 };
 
 /* ---------------- small helpers ---------------- */
-// fixed-window rate limit: true when this IP/user did more than `max` calls in the window
+// fixed-window rate limit: true when this IP/user did more than `max` calls in the window.
+// Fail-open: if Redis is down or its quota is exhausted, fall back to a small
+// in-memory counter instead of breaking login/forms/track for everyone.
+const memLimit = new Map();
 async function limit(key, max, seconds) {
   const k = key + ":" + Math.floor(Date.now() / (seconds * 1000));
-  const [n] = await pipe([["INCR", k], ["EXPIRE", k, seconds]]);
-  return n > max;
+  try {
+    const [n] = await pipe([["INCR", k], ["EXPIRE", k, seconds]]);
+    return n > max;
+  } catch (e) {
+    const now = Date.now();
+    if (memLimit.size > 5000) { for (const [kk, v] of memLimit) if (v.exp < now) memLimit.delete(kk); }
+    const cur = memLimit.get(k);
+    if (!cur || cur.exp < now) { memLimit.set(k, { n: 1, exp: now + seconds * 1000 }); return false; }
+    cur.n += 1;
+    return cur.n > max;
+  }
 }
 async function log(user, action, detail) {
   try { await pipe([["LPUSH", "log", JSON.stringify({ t: Date.now(), u: user ? user.u : "-", a: action, d: String(detail || "").slice(0, 300) })], ["LTRIM", "log", 0, 1999]]); } catch (e) {}
@@ -117,12 +129,17 @@ async function track(req, res) {
   const now = Date.now(), hour = String(new Date(now).getUTCHours());
   const ttl = 400 * DAY, cmds = [["HINCRBY", "pv:" + day, p, 1], ["INCR", "pvt:" + day], ["PFADD", "uv:" + day, visitor], ["HINCRBY", "dev:" + day, device, 1],
     ["HINCRBY", "cty:" + day, country, 1], ["HINCRBY", "brw:" + day, browser, 1], ["HINCRBY", "os:" + day, os, 1], ["HINCRBY", "hr:" + day, hour, 1],
-    ["EXPIRE", "pv:" + day, ttl], ["EXPIRE", "pvt:" + day, ttl], ["EXPIRE", "uv:" + day, ttl], ["EXPIRE", "dev:" + day, ttl],
-    ["EXPIRE", "cty:" + day, ttl], ["EXPIRE", "brw:" + day, ttl], ["EXPIRE", "os:" + day, ttl], ["EXPIRE", "hr:" + day, ttl],
     ["LPUSH", "hits", JSON.stringify({ t: now, p: p, c: country, d: device, b: browser, r: ref })], ["LTRIM", "hits", 0, 199],
     ["ZADD", "online", now, visitor], ["ZREMRANGEBYSCORE", "online", 0, now - 10 * 60 * 1000]];
-  if (ref) cmds.push(["HINCRBY", "ref:" + day, ref, 1], ["EXPIRE", "ref:" + day, ttl]);
-  await pipe(cmds);
+  if (ref) cmds.push(["HINCRBY", "ref:" + day, ref, 1]);
+  try {
+    const r = await pipe(cmds);
+    // set the 400-day TTLs only on the day's first hit, not on every hit
+    if (Number(r[1]) === 1) {
+      const keys = ["pv:", "pvt:", "uv:", "dev:", "cty:", "brw:", "os:", "hr:", "ref:"];
+      try { await pipe(keys.map(k => ["EXPIRE", k + day, ttl])); } catch (e) {}
+    }
+  } catch (e) { /* analytics must never break the site (e.g. Redis quota exhausted) */ }
   return H.json(res, 200, { ok: true });
 }
 
@@ -461,19 +478,26 @@ async function adminRoute(req, res, parts) {
 async function login(req, res) {
   const b = await H.body(req), ip = H.ip(req), u = H.clean(b.u, 30).toLowerCase(), pw = String(b.p || "");
   if (await limit("rl:l:" + ip, 10, 900) || await limit("rl:lu:" + u, 20, 3600)) return fail(res, 429, "Too many tries. Wait 15 minutes and try again.");
-  let user = await A.getUser(u);
+  let user = null, dbDown = false;
+  try { user = await A.getUser(u); } catch (e) { dbDown = true; }
   // first sign-in: "admin" + the ADMIN_PASSWORD from Vercel creates the first Owner
   // emergency recovery: ADMIN_RECOVERY=1 in Vercel lets "admin" + ADMIN_PASSWORD reset the admin Owner account
   const recovery = process.env.ADMIN_RECOVERY === "1" && u === "admin";
-  if ((!user || recovery) && u === "admin" && process.env.ADMIN_PASSWORD && (recovery || Number(await redis("HLEN", "users")) === 0)) {
+  let noUsers = false;
+  if (!user && !recovery && !dbDown) { try { noUsers = Number(await redis("HLEN", "users")) === 0; } catch (e) { dbDown = true; } }
+  if ((!user || recovery) && u === "admin" && process.env.ADMIN_PASSWORD && (recovery || noUsers || dbDown)) {
     const a = Buffer.from(crypto.createHash("sha256").update(pw).digest("hex")), c = Buffer.from(crypto.createHash("sha256").update(process.env.ADMIN_PASSWORD).digest("hex"));
     if (crypto.timingSafeEqual(a, c)) {
-      user = await A.saveUser(Object.assign({ u: "admin", name: (user && user.name) || "Owner", role: "owner", v: ((user && user.v) || 0) + 1, mustChange: true, created: (user && user.created) || Date.now() }, A.hashPassword(pw)));
-      await log(user, recovery ? "Owner account recovered with ADMIN_PASSWORD" : "First sign-in (Owner account created)");
+      user = Object.assign({ u: "admin", name: (user && user.name) || "Owner", role: "owner", v: ((user && user.v) || 0) + 1, mustChange: true, created: (user && user.created) || Date.now() }, A.hashPassword(pw));
+      try { user = await A.saveUser(user); } catch (e) { /* DB down: session below still works for the Owner */ }
+      await log(user, recovery ? "Owner account recovered with ADMIN_PASSWORD" : dbDown ? "Owner sign-in during database outage" : "First sign-in (Owner account created)");
+      A.startSession(res, user);
+      return H.json(res, 200, { user: A.publicUser(user) });
     }
   }
+  if (dbDown && !user) return fail(res, 503, "Database is temporarily unavailable. Please try again later.");
   if (!user || user.disabled || !A.checkPassword(pw, user)) { await log(null, "Failed sign-in", u + " from " + ip); return fail(res, 401, "Wrong username or password."); }
-  user.lastLogin = Date.now(); await A.saveUser(user);
+  user.lastLogin = Date.now(); try { await A.saveUser(user); } catch (e) {}
   A.startSession(res, user); await log(user, "Signed in");
   return H.json(res, 200, { user: A.publicUser(user) });
 }
