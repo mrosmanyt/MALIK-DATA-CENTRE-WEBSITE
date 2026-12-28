@@ -120,6 +120,66 @@ window.currencyConverter = {
 // Comprehensive 34-item AI Tools & Premium Software Subscriptions Database
 const TOOLS_DATABASE = [
     {
+        id: "tom-ai-starter",
+        name: "Tom AI Starter",
+        category: "video-audio",
+        duration: "200 Credits Plan",
+        price: 1650,
+        originalPrice: 2750,
+        setup: "Activated on Your Email",
+        desc: "Tom AI Starter plan with 200 credits for AI video, image and voice generation ($5.99/month official price, launch offer). 1 credit = one 10-second Muse video, so up to 200 Muse videos, plus Seedance and other premium models. Activated on your own email, no international credit card needed.",
+        specs: ["200 Credits Included", "Up to 200 Muse 10-Second Videos", "3 Parallel Generations", "AI Video, Image & Voice Models"],
+        icon: `<img src="/assets/logos/tom-ai.png" alt="Tom AI Starter logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
+    },
+    {
+        id: "tom-ai-basic",
+        name: "Tom AI Basic",
+        category: "video-audio",
+        duration: "400 Credits Plan",
+        price: 3300,
+        originalPrice: 5550,
+        setup: "Activated on Your Email",
+        desc: "Tom AI Basic plan with 400 credits for AI video, image and voice generation ($11.99/month official price, launch offer). 1 credit = one 10-second Muse video, so up to 400 Muse videos, plus Seedance and other premium models. Activated on your own email, no international credit card needed.",
+        specs: ["400 Credits Included", "Up to 400 Muse 10-Second Videos", "3 Parallel Generations", "AI Video, Image & Voice Models"],
+        icon: `<img src="/assets/logos/tom-ai.png" alt="Tom AI Basic logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
+    },
+    {
+        id: "tom-ai-pro",
+        name: "Tom AI Pro",
+        category: "video-audio",
+        duration: "800 Credits Plan",
+        price: 6350,
+        originalPrice: 10000,
+        setup: "Activated on Your Email",
+        desc: "Tom AI Pro plan with 800 credits for AI video, image and voice generation ($22.99/month official price, launch offer). 1 credit = one 10-second Muse video, so up to 800 Muse videos, plus Seedance and other premium models. Activated on your own email, no international credit card needed. Includes 2 days Unlimited Muse Video.",
+        specs: ["800 Credits Included", "Up to 800 Muse 10-Second Videos", "3 Parallel Generations", "AI Video, Image & Voice Models", "2 Days Unlimited Muse Video"],
+        icon: `<img src="/assets/logos/tom-ai.png" alt="Tom AI Pro logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
+    },
+    {
+        id: "tom-ai-max",
+        name: "Tom AI Max",
+        category: "video-audio",
+        duration: "1,200 Credits Plan",
+        price: 9400,
+        originalPrice: 14700,
+        setup: "Activated on Your Email",
+        desc: "Tom AI Max plan with 1,200 credits for AI video, image and voice generation ($33.99/month official price, launch offer). 1 credit = one 10-second Muse video, so up to 1,200 Muse videos, plus Seedance and other premium models. Activated on your own email, no international credit card needed. Includes 5 days Unlimited Muse Video.",
+        specs: ["1,200 Credits Included", "Up to 1,200 Muse 10-Second Videos", "5 Parallel Generations", "AI Video, Image & Voice Models", "5 Days Unlimited Muse Video"],
+        icon: `<img src="/assets/logos/tom-ai.png" alt="Tom AI Max logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
+    },
+    {
+        id: "tom-ai-ultra",
+        name: "Tom AI Ultra",
+        category: "video-audio",
+        duration: "4,000 Credits Plan",
+        price: 29700,
+        originalPrice: 45850,
+        setup: "Activated on Your Email",
+        desc: "Tom AI Ultra plan with 4,000 credits for AI video, image and voice generation ($106.99/month official price, launch offer). 1 credit = one 10-second Muse video, so up to 4,000 Muse videos, plus Seedance and other premium models. Activated on your own email, no international credit card needed. Includes 7 days Unlimited Muse Video.",
+        specs: ["4,000 Credits Included", "Up to 4,000 Muse 10-Second Videos", "10 Parallel Generations", "AI Video, Image & Voice Models", "7 Days Unlimited Muse Video"],
+        icon: `<img src="/assets/logos/tom-ai.png" alt="Tom AI Ultra logo" width="24" height="24" loading="lazy" style="width:24px;height:24px;object-fit:contain;border-radius:5px">`
+    },
+    {
         id: "chatgpt-go-6m",
         name: "ChatGPT Go",
         category: "ai-chat",
